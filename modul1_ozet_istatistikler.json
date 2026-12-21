@@ -1,0 +1,182 @@
+{
+  "tablo_satir_sayilari": {
+    "doktor_calisma_saatleri": 1344,
+    "doktorlar": 24,
+    "hasta_noshow_gecmisi": 1000,
+    "hastalar": 1000,
+    "poliklinikler": 12,
+    "randevular": 2000,
+    "sikayetler": 3000
+  },
+  "hasta_demografisi": {
+    "toplam_hasta": 1000,
+    "cinsiyet": {
+      "E": 515,
+      "K": 485
+    },
+    "yas_istatistik": {
+      "min": 18,
+      "ortalama": 47.08,
+      "medyan": 47.0,
+      "maks": 90
+    },
+    "yas_gruplari": {
+      "18-29": 156,
+      "30-44": 296,
+      "45-64": 390,
+      "65+": 158
+    },
+    "en_yogun_10_il": [
+      {
+        "il": "İstanbul",
+        "hasta_sayisi": 192
+      },
+      {
+        "il": "Ankara",
+        "hasta_sayisi": 84
+      },
+      {
+        "il": "İzmir",
+        "hasta_sayisi": 46
+      },
+      {
+        "il": "Konya",
+        "hasta_sayisi": 36
+      },
+      {
+        "il": "Bursa",
+        "hasta_sayisi": 30
+      },
+      {
+        "il": "Diyarbakır",
+        "hasta_sayisi": 30
+      },
+      {
+        "il": "Gaziantep",
+        "hasta_sayisi": 28
+      },
+      {
+        "il": "Antalya",
+        "hasta_sayisi": 27
+      },
+      {
+        "il": "Kocaeli",
+        "hasta_sayisi": 24
+      },
+      {
+        "il": "Şanlıurfa",
+        "hasta_sayisi": 23
+      }
+    ],
+    "tercih_zaman": {
+      "Sabah": 316,
+      "Farketmez": 355,
+      "Öğleden Sonra": 329
+    }
+  },
+  "bonus2_kronik_aciliyet": {
+    "kronik_hastalikli_hasta": 449,
+    "kronik_hastalik_orani_yuzde": 44.9,
+    "hastalik_dagilimi": {
+      "Hipertansiyon": 121,
+      "Tip 2 Diyabet": 105,
+      "Koroner Arter Hastalığı": 85,
+      "Astım": 66,
+      "Kronik Böbrek Hastalığı": 58,
+      "Migren": 55,
+      "Hipotiroidi": 48,
+      "KOAH": 46
+    },
+    "yas_grubu_ort_aciliyet_katsayisi": {
+      "18-29": 1.04,
+      "30-44": 1.13,
+      "45-64": 1.31,
+      "65+": 1.84
+    }
+  },
+  "randevu_ozeti": {
+    "toplam_randevu": 2000,
+    "durum_dagilimi": {
+      "Tamamlandı": 641,
+      "Gelmedi": 158,
+      "İptal Edildi": 464,
+      "Onaylandı": 455,
+      "Beklemede": 282
+    },
+    "iptal_orani_yuzde": 23.2,
+    "zaman_dilimi": {
+      "Sabah": 954,
+      "Öğleden Sonra": 1046
+    },
+    "doktor_basina_ort_randevu": 83.3,
+    "poliklinik_dagilimi": {
+      "Kardiyoloji": 190,
+      "Nöroloji": 190,
+      "Üroloji": 187,
+      "Dahiliye": 180,
+      "Göğüs Hastalıkları": 180,
+      "Gastroenteroloji": 176,
+      "Göz Hastalıkları": 173,
+      "Dermatoloji": 169,
+      "Ortopedi": 161,
+      "Psikiyatri": 160,
+      "Kulak Burun Boğaz": 159,
+      "Kadın Hastalıkları ve Doğum": 75
+    }
+  },
+  "sikayet_triyaj_ozeti": {
+    "toplam_sikayet": 3000,
+    "kanal_dagilimi": {
+      "ALO 182 Telefon": 783,
+      "Mobil Uygulama": 744,
+      "Chatbot": 738,
+      "Web": 735
+    },
+    "aciliyet_dagilimi": {
+      "Normal": 2236,
+      "Öncelikli": 628,
+      "Acil": 136
+    },
+    "poliklinik_dagilimi": {
+      "Psikiyatri": 297,
+      "Kulak Burun Boğaz": 293,
+      "Ortopedi": 283,
+      "Kardiyoloji": 282,
+      "Göz Hastalıkları": 272,
+      "Dahiliye": 268,
+      "Dermatoloji": 227,
+      "Nöroloji": 222,
+      "Göğüs Hastalıkları": 218,
+      "Üroloji": 216,
+      "Gastroenteroloji": 206,
+      "Acil Servis": 136,
+      "Kadın Hastalıkları ve Doğum": 80
+    },
+    "ort_etkin_aciliyet_skoru": 1.68
+  },
+  "noshow_analizi": {
+    "risk_sinifi_dagilimi": {
+      "Orta": 182,
+      "Düşük": 515,
+      "Yüksek": 285,
+      "Veri Yok": 18
+    },
+    "genel_24ay_noshow_orani_yuzde": 19.1,
+    "yas_grubu_noshow_orani_yuzde": {
+      "18-29": 26.9,
+      "30-44": 19.0,
+      "45-64": 20.6,
+      "65+": 13.4
+    },
+    "risk_sinifi_gercek_gelmedi_orani_yuzde": {
+      "Düşük": 0.0,
+      "Orta": 7.8,
+      "Yüksek": 53.7
+    }
+  },
+  "cekirdek3_kapasite": {
+    "poliklinik_sayisi": 12,
+    "aktif_hafta_ici_slot": 960,
+    "pasif_hafta_sonu_slot": 384
+  }
+}

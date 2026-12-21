@@ -1,0 +1,1001 @@
+﻿hasta_id,yas,cinsiyet,sehir,tercih_zaman,kronik_hastalik,kronik_hastalik_sayisi,aciliyet_katsayisi
+H00001,45,E,Çanakkale,Sabah,Hipertansiyon,1,1.30
+H00002,44,K,Kocaeli,Farketmez,Yok,0,1.00
+H00003,62,K,Ankara,Sabah,Yok,0,1.15
+H00004,56,K,İstanbul,Farketmez,KOAH; Hipotiroidi,2,1.80
+H00005,34,K,İstanbul,Öğleden Sonra,Yok,0,1.00
+H00006,30,K,Kahramanmaraş,Sabah,Yok,0,1.00
+H00007,42,K,Bursa,Öğleden Sonra,Yok,0,1.00
+H00008,32,K,Ankara,Sabah,Yok,0,1.00
+H00009,37,E,Ordu,Farketmez,Yok,0,1.00
+H00010,59,E,İstanbul,Öğleden Sonra,Yok,0,1.15
+H00011,59,E,İstanbul,Farketmez,Yok,0,1.15
+H00012,54,K,Ağrı,Sabah,Astım,1,1.25
+H00013,54,K,Tekirdağ,Öğleden Sonra,Yok,0,1.00
+H00014,18,E,İstanbul,Öğleden Sonra,Yok,0,1.00
+H00015,55,E,Konya,Farketmez,Hipertansiyon; Astım,2,1.70
+H00016,61,K,İzmir,Sabah,Tip 2 Diyabet,1,1.50
+H00017,35,E,Mersin,Farketmez,Yok,0,1.00
+H00018,44,K,Kocaeli,Sabah,Tip 2 Diyabet; Hipertansiyon,2,1.65
+H00019,48,E,Mersin,Sabah,Yok,0,1.00
+H00020,51,K,Şanlıurfa,Farketmez,Astım,1,1.25
+H00021,58,E,Mersin,Farketmez,Kronik Böbrek Hastalığı; Koroner Arter Hastalığı,2,2.30
+H00022,37,E,Antalya,Sabah,Tip 2 Diyabet; Astım,2,1.60
+H00023,47,E,Manisa,Öğleden Sonra,Astım,1,1.25
+H00024,69,E,Hatay,Sabah,Koroner Arter Hastalığı; Kronik Böbrek Hastalığı,2,2.50
+H00025,40,K,Tekirdağ,Sabah,Yok,0,1.00
+H00026,47,K,Muş,Öğleden Sonra,Yok,0,1.00
+H00027,33,E,İstanbul,Farketmez,Yok,0,1.00
+H00028,37,K,Kocaeli,Sabah,Yok,0,1.00
+H00029,38,E,Mardin,Öğleden Sonra,Yok,0,1.00
+H00030,28,K,Elazığ,Sabah,Yok,0,1.00
+H00031,18,E,Şırnak,Sabah,Yok,0,1.00
+H00032,59,K,Tekirdağ,Öğleden Sonra,Tip 2 Diyabet,1,1.50
+H00033,58,K,Artvin,Sabah,Hipertansiyon,1,1.45
+H00034,30,K,İzmir,Öğleden Sonra,Yok,0,1.00
+H00035,86,E,Çanakkale,Sabah,KOAH; Koroner Arter Hastalığı,2,2.65
+H00036,52,K,Ankara,Öğleden Sonra,Yok,0,1.00
+H00037,66,K,Antalya,Öğleden Sonra,Hipertansiyon; Koroner Arter Hastalığı,2,2.25
+H00038,18,K,Denizli,Farketmez,Hipotiroidi,1,1.15
+H00039,37,K,Konya,Öğleden Sonra,Yok,0,1.00
+H00040,52,E,İstanbul,Farketmez,Koroner Arter Hastalığı,1,1.60
+H00041,35,K,Gaziantep,Farketmez,Tip 2 Diyabet,1,1.35
+H00042,51,K,İzmir,Sabah,Yok,0,1.00
+H00043,69,K,Ankara,Sabah,Tip 2 Diyabet,1,1.70
+H00044,57,E,Ankara,Sabah,Yok,0,1.15
+H00045,44,K,Kütahya,Farketmez,KOAH; Tip 2 Diyabet,2,1.85
+H00046,66,E,Çanakkale,Öğleden Sonra,Tip 2 Diyabet,1,1.70
+H00047,51,K,Kayseri,Öğleden Sonra,Migren,1,1.10
+H00048,37,E,İstanbul,Farketmez,Yok,0,1.00
+H00049,70,K,Ankara,Farketmez,Yok,0,1.35
+H00050,55,E,Niğde,Sabah,Tip 2 Diyabet,1,1.50
+H00051,47,E,Antalya,Sabah,Yok,0,1.00
+H00052,58,E,İstanbul,Sabah,Tip 2 Diyabet; Hipertansiyon,2,1.80
+H00053,18,K,Amasya,Farketmez,Astım,1,1.25
+H00054,59,K,Şırnak,Sabah,Yok,0,1.15
+H00055,57,K,Tekirdağ,Sabah,Yok,0,1.15
+H00056,64,K,Isparta,Öğleden Sonra,Yok,0,1.15
+H00057,44,E,Diyarbakır,Farketmez,Koroner Arter Hastalığı,1,1.60
+H00058,77,E,Aydın,Öğleden Sonra,Hipertansiyon,1,1.85
+H00059,48,K,Manisa,Sabah,Yok,0,1.00
+H00060,53,K,İstanbul,Farketmez,Migren; Kronik Böbrek Hastalığı,2,1.65
+H00061,65,K,Batman,Sabah,Hipertansiyon; Kronik Böbrek Hastalığı,2,2.20
+H00062,37,K,Ankara,Sabah,Migren,1,1.10
+H00063,41,K,Zonguldak,Farketmez,Yok,0,1.00
+H00064,36,K,İstanbul,Sabah,Hipertansiyon,1,1.30
+H00065,34,E,Van,Sabah,Yok,0,1.00
+H00066,35,E,Çanakkale,Öğleden Sonra,Yok,0,1.00
+H00067,64,E,Eskişehir,Sabah,Astım; Tip 2 Diyabet,2,1.75
+H00068,65,K,İstanbul,Farketmez,Hipertansiyon,1,1.65
+H00069,54,K,İstanbul,Sabah,Koroner Arter Hastalığı,1,1.60
+H00070,47,E,Tokat,Sabah,Yok,0,1.00
+H00071,40,E,İzmir,Farketmez,Astım,1,1.25
+H00072,54,K,Kırşehir,Farketmez,Yok,0,1.00
+H00073,39,K,Denizli,Sabah,Migren,1,1.10
+H00074,71,K,Diyarbakır,Farketmez,Koroner Arter Hastalığı; Hipertansiyon,2,2.25
+H00075,51,E,İstanbul,Öğleden Sonra,Yok,0,1.00
+H00076,62,K,Ankara,Öğleden Sonra,Yok,0,1.15
+H00077,49,E,Mardin,Farketmez,KOAH; Hipotiroidi,2,1.65
+H00078,43,E,Aydın,Öğleden Sonra,Yok,0,1.00
+H00079,30,K,Ankara,Farketmez,Yok,0,1.00
+H00080,41,K,İstanbul,Öğleden Sonra,Kronik Böbrek Hastalığı,1,1.55
+H00081,39,K,Afyonkarahisar,Öğleden Sonra,Yok,0,1.00
+H00082,42,K,Şanlıurfa,Sabah,Yok,0,1.00
+H00083,37,E,Muğla,Öğleden Sonra,Yok,0,1.00
+H00084,24,K,Van,Sabah,Yok,0,1.00
+H00085,78,K,Trabzon,Sabah,Hipertansiyon; Koroner Arter Hastalığı,2,2.45
+H00086,18,K,Malatya,Öğleden Sonra,Yok,0,1.00
+H00087,51,K,Diyarbakır,Farketmez,Yok,0,1.00
+H00088,30,K,Mersin,Sabah,Astım,1,1.25
+H00089,55,E,Giresun,Sabah,Yok,0,1.15
+H00090,38,K,Adana,Sabah,Yok,0,1.00
+H00091,36,K,Batman,Öğleden Sonra,Hipertansiyon,1,1.30
+H00092,55,E,Kars,Öğleden Sonra,Migren,1,1.25
+H00093,33,E,Yozgat,Sabah,Yok,0,1.00
+H00094,18,E,Balıkesir,Öğleden Sonra,Yok,0,1.00
+H00095,69,E,Kütahya,Öğleden Sonra,Hipertansiyon,1,1.65
+H00096,52,E,İzmir,Farketmez,Yok,0,1.00
+H00097,74,K,Denizli,Farketmez,Koroner Arter Hastalığı,1,1.95
+H00098,71,E,Adana,Farketmez,Yok,0,1.35
+H00099,31,K,Hatay,Sabah,Yok,0,1.00
+H00100,18,E,İzmir,Farketmez,Yok,0,1.00
+H00101,63,E,İstanbul,Farketmez,Hipertansiyon,1,1.45
+H00102,25,E,Gaziantep,Farketmez,Hipertansiyon,1,1.30
+H00103,44,E,Kırklareli,Öğleden Sonra,Yok,0,1.00
+H00104,56,K,İzmir,Öğleden Sonra,Yok,0,1.15
+H00105,20,E,Edirne,Öğleden Sonra,Yok,0,1.00
+H00106,65,E,İstanbul,Öğleden Sonra,Yok,0,1.35
+H00107,38,K,Kayseri,Öğleden Sonra,Yok,0,1.00
+H00108,29,E,Ankara,Sabah,Astım,1,1.25
+H00109,41,K,Antalya,Sabah,Yok,0,1.00
+H00110,36,K,Karabük,Farketmez,Koroner Arter Hastalığı,1,1.60
+H00111,51,E,Trabzon,Farketmez,Yok,0,1.00
+H00112,42,K,Konya,Öğleden Sonra,Yok,0,1.00
+H00113,34,K,Şanlıurfa,Sabah,Yok,0,1.00
+H00114,47,E,Bursa,Farketmez,Yok,0,1.00
+H00115,42,K,Şanlıurfa,Sabah,Yok,0,1.00
+H00116,46,E,Antalya,Öğleden Sonra,Hipotiroidi,1,1.15
+H00117,22,E,Aksaray,Öğleden Sonra,Migren,1,1.10
+H00118,18,E,Samsun,Farketmez,Yok,0,1.00
+H00119,38,E,İstanbul,Sabah,Yok,0,1.00
+H00120,50,E,Kahramanmaraş,Farketmez,Tip 2 Diyabet,1,1.35
+H00121,34,E,Ankara,Öğleden Sonra,Yok,0,1.00
+H00122,48,K,Diyarbakır,Öğleden Sonra,Yok,0,1.00
+H00123,52,K,Bursa,Farketmez,Yok,0,1.00
+H00124,43,K,Konya,Sabah,Yok,0,1.00
+H00125,34,E,İstanbul,Sabah,Yok,0,1.00
+H00126,55,E,Mersin,Farketmez,Koroner Arter Hastalığı; Astım,2,2.00
+H00127,50,E,İstanbul,Öğleden Sonra,Yok,0,1.00
+H00128,46,E,Manisa,Öğleden Sonra,Yok,0,1.00
+H00129,20,K,İstanbul,Öğleden Sonra,Hipertansiyon,1,1.30
+H00130,40,E,İstanbul,Öğleden Sonra,KOAH; Koroner Arter Hastalığı,2,2.10
+H00131,34,E,Kütahya,Öğleden Sonra,Yok,0,1.00
+H00132,69,K,Yalova,Farketmez,Hipertansiyon,1,1.65
+H00133,64,K,Ankara,Öğleden Sonra,Hipertansiyon,1,1.45
+H00134,50,K,Tekirdağ,Sabah,Yok,0,1.00
+H00135,63,K,İstanbul,Öğleden Sonra,Tip 2 Diyabet; Kronik Böbrek Hastalığı,2,2.05
+H00136,52,E,Diyarbakır,Öğleden Sonra,Yok,0,1.00
+H00137,47,K,Manisa,Sabah,Yok,0,1.00
+H00138,54,E,Bursa,Sabah,Kronik Böbrek Hastalığı; Migren,2,1.65
+H00139,52,K,Aksaray,Sabah,Hipertansiyon,1,1.30
+H00140,23,K,İzmir,Sabah,Yok,0,1.00
+H00141,65,K,İstanbul,Öğleden Sonra,Koroner Arter Hastalığı; KOAH,2,2.45
+H00142,65,E,Aydın,Farketmez,Hipertansiyon; KOAH,2,2.15
+H00143,73,K,Batman,Sabah,Astım,1,1.60
+H00144,41,K,Van,Farketmez,Yok,0,1.00
+H00145,28,E,Zonguldak,Sabah,Migren,1,1.10
+H00146,18,K,İzmir,Farketmez,Yok,0,1.00
+H00147,48,E,Sinop,Farketmez,Yok,0,1.00
+H00148,73,K,Nevşehir,Farketmez,Hipertansiyon,1,1.65
+H00149,50,E,Kayseri,Sabah,Yok,0,1.00
+H00150,32,E,Adana,Öğleden Sonra,Migren,1,1.10
+H00151,51,E,İzmir,Öğleden Sonra,Yok,0,1.00
+H00152,40,K,İstanbul,Farketmez,Migren,1,1.10
+H00153,23,E,İstanbul,Farketmez,Yok,0,1.00
+H00154,44,E,Gaziantep,Sabah,Yok,0,1.00
+H00155,51,E,Çanakkale,Öğleden Sonra,Hipertansiyon; Hipotiroidi,2,1.45
+H00156,41,E,Gaziantep,Öğleden Sonra,Yok,0,1.00
+H00157,53,K,Hakkari,Öğleden Sonra,Yok,0,1.00
+H00158,38,E,Diyarbakır,Farketmez,Tip 2 Diyabet,1,1.35
+H00159,43,K,İstanbul,Sabah,Yok,0,1.00
+H00160,34,K,Çanakkale,Öğleden Sonra,Yok,0,1.00
+H00161,18,E,Kastamonu,Öğleden Sonra,Yok,0,1.00
+H00162,49,E,Muş,Sabah,Yok,0,1.00
+H00163,42,K,Erzurum,Farketmez,Kronik Böbrek Hastalığı; Hipertansiyon,2,1.85
+H00164,64,E,İstanbul,Farketmez,Yok,0,1.15
+H00165,18,E,Gümüşhane,Öğleden Sonra,Yok,0,1.00
+H00166,90,E,Erzurum,Sabah,Astım; Kronik Böbrek Hastalığı,2,2.35
+H00167,55,K,Manisa,Farketmez,Hipertansiyon,1,1.45
+H00168,55,K,Bitlis,Farketmez,KOAH; Koroner Arter Hastalığı,2,2.25
+H00169,20,E,Yalova,Sabah,Hipotiroidi,1,1.15
+H00170,50,E,Bursa,Sabah,Yok,0,1.00
+H00171,38,K,Diyarbakır,Sabah,Tip 2 Diyabet,1,1.35
+H00172,72,E,Konya,Sabah,Hipotiroidi,1,1.50
+H00173,29,K,Tekirdağ,Farketmez,Yok,0,1.00
+H00174,25,E,İstanbul,Öğleden Sonra,Yok,0,1.00
+H00175,23,E,Zonguldak,Öğleden Sonra,Yok,0,1.00
+H00176,84,K,Sakarya,Öğleden Sonra,Tip 2 Diyabet,1,1.90
+H00177,25,K,Antalya,Farketmez,Yok,0,1.00
+H00178,48,E,Ankara,Sabah,Hipertansiyon,1,1.30
+H00179,68,K,Mardin,Öğleden Sonra,Tip 2 Diyabet,1,1.70
+H00180,67,E,Şanlıurfa,Öğleden Sonra,Hipotiroidi,1,1.50
+H00181,80,E,İstanbul,Sabah,Hipertansiyon; Koroner Arter Hastalığı,2,2.45
+H00182,18,K,Aksaray,Sabah,Yok,0,1.00
+H00183,38,K,Aydın,Sabah,Yok,0,1.00
+H00184,38,K,Aydın,Öğleden Sonra,Astım,1,1.25
+H00185,25,E,Adıyaman,Öğleden Sonra,Yok,0,1.00
+H00186,54,E,Konya,Öğleden Sonra,Astım,1,1.25
+H00187,58,E,Muğla,Farketmez,Hipertansiyon,1,1.45
+H00188,52,K,İstanbul,Farketmez,Yok,0,1.00
+H00189,49,E,Sakarya,Sabah,KOAH,1,1.50
+H00190,57,K,Aydın,Öğleden Sonra,Kronik Böbrek Hastalığı,1,1.70
+H00191,21,E,İstanbul,Öğleden Sonra,Yok,0,1.00
+H00192,29,E,Konya,Öğleden Sonra,Yok,0,1.00
+H00193,27,K,İzmir,Öğleden Sonra,Yok,0,1.00
+H00194,47,E,İzmir,Sabah,Yok,0,1.00
+H00195,83,K,Düzce,Farketmez,Kronik Böbrek Hastalığı; Astım,2,2.35
+H00196,71,E,İstanbul,Sabah,Hipertansiyon; Tip 2 Diyabet,2,2.00
+H00197,23,E,Balıkesir,Farketmez,Yok,0,1.00
+H00198,52,E,İzmir,Öğleden Sonra,KOAH,1,1.50
+H00199,66,E,Gaziantep,Farketmez,KOAH,1,1.85
+H00200,43,K,Sivas,Öğleden Sonra,Yok,0,1.00
+H00201,30,E,Rize,Farketmez,Hipertansiyon,1,1.30
+H00202,57,K,İstanbul,Öğleden Sonra,Kronik Böbrek Hastalığı; Astım,2,1.95
+H00203,47,E,Tekirdağ,Sabah,Yok,0,1.00
+H00204,55,E,İstanbul,Sabah,Tip 2 Diyabet; Hipotiroidi,2,1.65
+H00205,23,E,İzmir,Sabah,Yok,0,1.00
+H00206,44,K,Diyarbakır,Sabah,Koroner Arter Hastalığı,1,1.60
+H00207,63,E,Antalya,Farketmez,Yok,0,1.15
+H00208,39,K,Konya,Öğleden Sonra,Hipertansiyon,1,1.30
+H00209,27,K,Bursa,Sabah,Hipertansiyon,1,1.30
+H00210,40,E,Zonguldak,Farketmez,Yok,0,1.00
+H00211,57,E,İstanbul,Öğleden Sonra,Koroner Arter Hastalığı; Tip 2 Diyabet,2,2.10
+H00212,30,E,Samsun,Öğleden Sonra,Yok,0,1.00
+H00213,48,E,Bitlis,Farketmez,Yok,0,1.00
+H00214,69,K,Tekirdağ,Öğleden Sonra,Yok,0,1.35
+H00215,52,E,Van,Farketmez,Yok,0,1.00
+H00216,18,E,Sakarya,Öğleden Sonra,Yok,0,1.00
+H00217,42,E,Tekirdağ,Öğleden Sonra,Kronik Böbrek Hastalığı,1,1.55
+H00218,18,E,Gaziantep,Farketmez,Yok,0,1.00
+H00219,48,E,Tekirdağ,Farketmez,Migren,1,1.10
+H00220,31,K,İstanbul,Sabah,Astım,1,1.25
+H00221,58,E,Manisa,Farketmez,Hipertansiyon; Migren,2,1.55
+H00222,33,E,Mersin,Farketmez,Yok,0,1.00
+H00223,54,K,İstanbul,Sabah,Tip 2 Diyabet; Hipertansiyon,2,1.65
+H00224,23,K,İstanbul,Farketmez,Yok,0,1.00
+H00225,43,E,Ankara,Öğleden Sonra,Tip 2 Diyabet,1,1.35
+H00226,54,K,Konya,Öğleden Sonra,Migren,1,1.10
+H00227,78,K,İstanbul,Öğleden Sonra,Koroner Arter Hastalığı,1,2.15
+H00228,18,E,İzmir,Öğleden Sonra,Yok,0,1.00
+H00229,27,E,Karaman,Farketmez,Yok,0,1.00
+H00230,20,E,Tekirdağ,Sabah,Yok,0,1.00
+H00231,38,E,Düzce,Farketmez,Migren; Hipotiroidi,2,1.25
+H00232,39,K,İstanbul,Sabah,Hipotiroidi,1,1.15
+H00233,49,K,İstanbul,Farketmez,Yok,0,1.00
+H00234,21,E,Şanlıurfa,Sabah,Yok,0,1.00
+H00235,44,E,Isparta,Sabah,Tip 2 Diyabet,1,1.35
+H00236,52,K,İstanbul,Farketmez,Yok,0,1.00
+H00237,43,K,Ankara,Öğleden Sonra,Hipotiroidi,1,1.15
+H00238,37,K,İstanbul,Farketmez,Yok,0,1.00
+H00239,59,E,İstanbul,Farketmez,Tip 2 Diyabet,1,1.50
+H00240,62,K,Şanlıurfa,Öğleden Sonra,Tip 2 Diyabet,1,1.50
+H00241,68,K,Ankara,Öğleden Sonra,Yok,0,1.35
+H00242,32,E,Kars,Öğleden Sonra,Yok,0,1.00
+H00243,40,E,Burdur,Öğleden Sonra,Hipotiroidi; KOAH,2,1.65
+H00244,30,E,Ankara,Öğleden Sonra,Yok,0,1.00
+H00245,27,E,Adana,Farketmez,Yok,0,1.00
+H00246,37,E,Diyarbakır,Farketmez,Yok,0,1.00
+H00247,67,K,Şanlıurfa,Farketmez,Yok,0,1.35
+H00248,25,E,Samsun,Öğleden Sonra,Yok,0,1.00
+H00249,49,E,Bursa,Sabah,Yok,0,1.00
+H00250,35,E,Kocaeli,Farketmez,Yok,0,1.00
+H00251,50,K,İzmir,Farketmez,Migren,1,1.10
+H00252,21,K,Erzurum,Öğleden Sonra,Yok,0,1.00
+H00253,63,K,Ankara,Öğleden Sonra,Yok,0,1.15
+H00254,50,E,Manisa,Sabah,Yok,0,1.00
+H00255,56,E,İstanbul,Öğleden Sonra,Kronik Böbrek Hastalığı; Hipertansiyon,2,2.00
+H00256,75,K,Denizli,Öğleden Sonra,Yok,0,1.55
+H00257,61,E,Ordu,Öğleden Sonra,KOAH,1,1.65
+H00258,44,K,Antalya,Sabah,Yok,0,1.00
+H00259,64,E,Şırnak,Farketmez,Kronik Böbrek Hastalığı; Koroner Arter Hastalığı,2,2.30
+H00260,26,E,Ankara,Öğleden Sonra,Yok,0,1.00
+H00261,68,E,Hatay,Farketmez,Yok,0,1.35
+H00262,49,E,İstanbul,Farketmez,Yok,0,1.00
+H00263,55,K,İstanbul,Farketmez,Yok,0,1.15
+H00264,44,E,Şanlıurfa,Sabah,Yok,0,1.00
+H00265,33,E,Şanlıurfa,Öğleden Sonra,Migren,1,1.10
+H00266,28,E,Ankara,Sabah,Yok,0,1.00
+H00267,61,E,Ankara,Sabah,Hipertansiyon,1,1.45
+H00268,42,K,Mersin,Öğleden Sonra,Migren,1,1.10
+H00269,34,E,İzmir,Farketmez,Yok,0,1.00
+H00270,22,K,Trabzon,Farketmez,Yok,0,1.00
+H00271,63,E,Yozgat,Öğleden Sonra,Yok,0,1.15
+H00272,58,K,Kocaeli,Sabah,Kronik Böbrek Hastalığı; Hipertansiyon,2,2.00
+H00273,18,E,Ankara,Farketmez,Yok,0,1.00
+H00274,62,E,İstanbul,Farketmez,Yok,0,1.15
+H00275,36,K,Şırnak,Öğleden Sonra,Migren; Hipertansiyon,2,1.40
+H00276,60,K,Kayseri,Farketmez,Yok,0,1.15
+H00277,18,K,Muğla,Sabah,Astım,1,1.25
+H00278,18,K,Muğla,Sabah,Yok,0,1.00
+H00279,73,K,İstanbul,Sabah,Migren,1,1.45
+H00280,59,E,Mardin,Farketmez,Hipotiroidi,1,1.30
+H00281,81,K,Kilis,Farketmez,KOAH; Kronik Böbrek Hastalığı,2,2.60
+H00282,48,E,Nevşehir,Sabah,Yok,0,1.00
+H00283,45,K,Hatay,Sabah,Astım,1,1.25
+H00284,44,E,Adana,Öğleden Sonra,Hipotiroidi,1,1.15
+H00285,73,K,Manisa,Öğleden Sonra,Tip 2 Diyabet,1,1.70
+H00286,56,E,Mardin,Farketmez,Yok,0,1.15
+H00287,31,K,Zonguldak,Sabah,Yok,0,1.00
+H00288,37,E,İstanbul,Sabah,Migren,1,1.10
+H00289,65,E,İstanbul,Sabah,Tip 2 Diyabet,1,1.70
+H00290,54,E,Konya,Öğleden Sonra,Yok,0,1.00
+H00291,53,K,Ankara,Öğleden Sonra,Yok,0,1.00
+H00292,50,E,Mersin,Farketmez,Yok,0,1.00
+H00293,29,E,Ankara,Farketmez,Yok,0,1.00
+H00294,43,K,Sivas,Farketmez,Yok,0,1.00
+H00295,62,K,İstanbul,Sabah,Yok,0,1.15
+H00296,32,E,Gaziantep,Öğleden Sonra,Yok,0,1.00
+H00297,25,E,İstanbul,Farketmez,Yok,0,1.00
+H00298,63,E,Isparta,Sabah,Hipertansiyon,1,1.45
+H00299,40,K,Samsun,Sabah,Yok,0,1.00
+H00300,29,E,Ankara,Farketmez,Yok,0,1.00
+H00301,41,K,İstanbul,Farketmez,Yok,0,1.00
+H00302,53,E,Kırşehir,Öğleden Sonra,Yok,0,1.00
+H00303,32,E,Tekirdağ,Farketmez,Yok,0,1.00
+H00304,67,K,Şırnak,Farketmez,Koroner Arter Hastalığı; Kronik Böbrek Hastalığı,2,2.50
+H00305,44,K,Aydın,Öğleden Sonra,Hipotiroidi,1,1.15
+H00306,54,K,Siirt,Öğleden Sonra,Yok,0,1.00
+H00307,56,E,İstanbul,Öğleden Sonra,Yok,0,1.15
+H00308,34,K,İzmir,Farketmez,Yok,0,1.00
+H00309,53,K,Diyarbakır,Öğleden Sonra,Koroner Arter Hastalığı,1,1.60
+H00310,35,E,Giresun,Sabah,Migren; Hipotiroidi,2,1.25
+H00311,62,E,Ankara,Farketmez,Koroner Arter Hastalığı,1,1.75
+H00312,31,K,Ankara,Farketmez,Yok,0,1.00
+H00313,51,E,Aydın,Öğleden Sonra,Yok,0,1.00
+H00314,64,E,Mardin,Farketmez,Hipertansiyon,1,1.45
+H00315,18,K,Aydın,Farketmez,Yok,0,1.00
+H00316,27,K,Kocaeli,Öğleden Sonra,Yok,0,1.00
+H00317,30,E,İstanbul,Sabah,Yok,0,1.00
+H00318,53,K,Gaziantep,Sabah,Yok,0,1.00
+H00319,42,E,İstanbul,Öğleden Sonra,Yok,0,1.00
+H00320,72,K,Bursa,Farketmez,Yok,0,1.35
+H00321,58,K,Kahramanmaraş,Öğleden Sonra,Hipertansiyon,1,1.45
+H00322,51,E,Gaziantep,Sabah,Yok,0,1.00
+H00323,29,K,Mersin,Farketmez,Yok,0,1.00
+H00324,47,K,İstanbul,Farketmez,Yok,0,1.00
+H00325,49,K,İstanbul,Öğleden Sonra,Hipertansiyon,1,1.30
+H00326,41,K,Tekirdağ,Farketmez,Yok,0,1.00
+H00327,31,E,Edirne,Öğleden Sonra,Yok,0,1.00
+H00328,54,K,Batman,Sabah,Yok,0,1.00
+H00329,54,E,Ankara,Sabah,Yok,0,1.00
+H00330,25,K,İstanbul,Öğleden Sonra,Yok,0,1.00
+H00331,30,E,Manisa,Sabah,Yok,0,1.00
+H00332,44,E,Muğla,Sabah,Yok,0,1.00
+H00333,39,K,Şanlıurfa,Öğleden Sonra,Koroner Arter Hastalığı,1,1.60
+H00334,46,E,Kütahya,Farketmez,Yok,0,1.00
+H00335,52,K,Denizli,Sabah,Yok,0,1.00
+H00336,36,K,Kahramanmaraş,Farketmez,Yok,0,1.00
+H00337,84,E,İstanbul,Farketmez,Migren,1,1.65
+H00338,66,E,Kocaeli,Farketmez,KOAH,1,1.85
+H00339,18,E,Tekirdağ,Farketmez,Yok,0,1.00
+H00340,18,E,Antalya,Sabah,Yok,0,1.00
+H00341,23,E,İzmir,Öğleden Sonra,Yok,0,1.00
+H00342,52,K,Eskişehir,Öğleden Sonra,Hipertansiyon; Tip 2 Diyabet,2,1.65
+H00343,63,E,Ankara,Sabah,Yok,0,1.15
+H00344,51,E,İstanbul,Farketmez,Yok,0,1.00
+H00345,74,K,İstanbul,Farketmez,Koroner Arter Hastalığı,1,1.95
+H00346,39,K,Gaziantep,Öğleden Sonra,Yok,0,1.00
+H00347,18,E,Ankara,Öğleden Sonra,Yok,0,1.00
+H00348,47,K,İstanbul,Sabah,Hipertansiyon,1,1.30
+H00349,73,E,İstanbul,Farketmez,Kronik Böbrek Hastalığı,1,1.90
+H00350,53,K,Hatay,Öğleden Sonra,Yok,0,1.00
+H00351,25,K,Muğla,Farketmez,Yok,0,1.00
+H00352,66,E,Ankara,Sabah,Hipertansiyon; Tip 2 Diyabet,2,2.00
+H00353,31,E,Kütahya,Farketmez,Yok,0,1.00
+H00354,41,K,Gaziantep,Farketmez,Kronik Böbrek Hastalığı,1,1.55
+H00355,27,E,Şırnak,Farketmez,Yok,0,1.00
+H00356,18,E,Antalya,Farketmez,Yok,0,1.00
+H00357,61,E,Kastamonu,Öğleden Sonra,Yok,0,1.15
+H00358,41,K,Kırşehir,Farketmez,Astım,1,1.25
+H00359,85,K,Kastamonu,Öğleden Sonra,Yok,0,1.55
+H00360,46,E,Adana,Öğleden Sonra,Koroner Arter Hastalığı,1,1.60
+H00361,52,E,Bitlis,Sabah,Hipertansiyon,1,1.30
+H00362,58,K,Ankara,Sabah,Kronik Böbrek Hastalığı; Tip 2 Diyabet,2,2.05
+H00363,26,K,Kayseri,Farketmez,Yok,0,1.00
+H00364,46,K,İzmir,Sabah,Yok,0,1.00
+H00365,64,K,Konya,Sabah,Tip 2 Diyabet,1,1.50
+H00366,74,E,Hatay,Farketmez,Kronik Böbrek Hastalığı; Hipertansiyon,2,2.20
+H00367,48,E,Manisa,Öğleden Sonra,Astım; Koroner Arter Hastalığı,2,1.85
+H00368,65,K,İstanbul,Öğleden Sonra,Tip 2 Diyabet,1,1.70
+H00369,76,K,Hatay,Farketmez,Migren; Tip 2 Diyabet,2,2.00
+H00370,41,E,İstanbul,Öğleden Sonra,Migren,1,1.10
+H00371,51,E,Batman,Sabah,Yok,0,1.00
+H00372,27,K,Tekirdağ,Sabah,Yok,0,1.00
+H00373,25,K,Konya,Farketmez,Yok,0,1.00
+H00374,20,K,Diyarbakır,Sabah,Yok,0,1.00
+H00375,42,K,Samsun,Sabah,Koroner Arter Hastalığı,1,1.60
+H00376,84,K,Sakarya,Öğleden Sonra,Yok,0,1.55
+H00377,63,E,İstanbul,Sabah,Tip 2 Diyabet; Koroner Arter Hastalığı,2,2.10
+H00378,40,E,Osmaniye,Öğleden Sonra,Tip 2 Diyabet,1,1.35
+H00379,49,K,Samsun,Farketmez,Yok,0,1.00
+H00380,62,E,Muş,Sabah,Hipertansiyon; Tip 2 Diyabet,2,1.80
+H00381,84,E,Konya,Sabah,Tip 2 Diyabet; Hipotiroidi,2,2.05
+H00382,56,E,İstanbul,Sabah,Tip 2 Diyabet,1,1.50
+H00383,50,K,Samsun,Farketmez,Yok,0,1.00
+H00384,45,E,Ankara,Öğleden Sonra,Hipertansiyon; Hipotiroidi,2,1.45
+H00385,48,K,İstanbul,Farketmez,Yok,0,1.00
+H00386,56,E,Ankara,Öğleden Sonra,KOAH; Koroner Arter Hastalığı,2,2.25
+H00387,44,K,Konya,Öğleden Sonra,Yok,0,1.00
+H00388,45,E,Adana,Öğleden Sonra,Hipertansiyon,1,1.30
+H00389,48,K,İstanbul,Öğleden Sonra,Yok,0,1.00
+H00390,65,K,Karaman,Farketmez,Tip 2 Diyabet,1,1.70
+H00391,18,K,Mersin,Öğleden Sonra,Yok,0,1.00
+H00392,45,K,İzmir,Öğleden Sonra,Yok,0,1.00
+H00393,47,K,Gaziantep,Farketmez,Yok,0,1.00
+H00394,50,K,Mardin,Farketmez,Yok,0,1.00
+H00395,47,E,İstanbul,Farketmez,Tip 2 Diyabet,1,1.35
+H00396,38,K,Samsun,Farketmez,Tip 2 Diyabet,1,1.35
+H00397,21,K,Ordu,Sabah,Yok,0,1.00
+H00398,53,E,Afyonkarahisar,Sabah,Yok,0,1.00
+H00399,58,K,Eskişehir,Öğleden Sonra,Yok,0,1.15
+H00400,50,E,Osmaniye,Farketmez,Yok,0,1.00
+H00401,42,K,Diyarbakır,Sabah,Yok,0,1.00
+H00402,48,E,Diyarbakır,Öğleden Sonra,Hipertansiyon,1,1.30
+H00403,31,E,Şanlıurfa,Öğleden Sonra,Yok,0,1.00
+H00404,54,E,Şırnak,Öğleden Sonra,Yok,0,1.00
+H00405,41,E,Niğde,Farketmez,Kronik Böbrek Hastalığı,1,1.55
+H00406,32,E,Ankara,Farketmez,Yok,0,1.00
+H00407,58,E,Eskişehir,Sabah,Hipertansiyon,1,1.45
+H00408,47,E,Kayseri,Öğleden Sonra,Yok,0,1.00
+H00409,22,K,Kocaeli,Öğleden Sonra,Yok,0,1.00
+H00410,56,E,Afyonkarahisar,Öğleden Sonra,Yok,0,1.15
+H00411,33,K,Ankara,Farketmez,Yok,0,1.00
+H00412,35,E,Hatay,Farketmez,Yok,0,1.00
+H00413,29,K,Siirt,Farketmez,Yok,0,1.00
+H00414,18,E,Afyonkarahisar,Sabah,Astım,1,1.25
+H00415,49,E,Mersin,Farketmez,Hipertansiyon,1,1.30
+H00416,71,K,İzmir,Farketmez,Koroner Arter Hastalığı; Astım,2,2.20
+H00417,31,E,Kahramanmaraş,Farketmez,Yok,0,1.00
+H00418,52,K,İstanbul,Öğleden Sonra,Yok,0,1.00
+H00419,42,K,Adana,Sabah,Yok,0,1.00
+H00420,60,E,İstanbul,Farketmez,Yok,0,1.15
+H00421,69,E,Bursa,Farketmez,Yok,0,1.35
+H00422,67,E,Kocaeli,Öğleden Sonra,Koroner Arter Hastalığı; Astım,2,2.20
+H00423,50,K,İstanbul,Farketmez,Yok,0,1.00
+H00424,56,E,Düzce,Farketmez,Yok,0,1.15
+H00425,90,E,Konya,Farketmez,Hipertansiyon,1,1.85
+H00426,37,E,Tunceli,Sabah,Yok,0,1.00
+H00427,38,K,Muş,Farketmez,Yok,0,1.00
+H00428,18,K,Antalya,Sabah,Yok,0,1.00
+H00429,50,E,Adana,Farketmez,Hipertansiyon; Koroner Arter Hastalığı,2,1.90
+H00430,35,E,İstanbul,Farketmez,Hipotiroidi,1,1.15
+H00431,71,K,Erzurum,Farketmez,Yok,0,1.35
+H00432,73,E,İstanbul,Öğleden Sonra,Koroner Arter Hastalığı,1,1.95
+H00433,50,E,Kastamonu,Öğleden Sonra,Yok,0,1.00
+H00434,41,E,Kocaeli,Öğleden Sonra,Kronik Böbrek Hastalığı,1,1.55
+H00435,69,K,Kahramanmaraş,Sabah,KOAH,1,1.85
+H00436,70,E,İstanbul,Sabah,Kronik Böbrek Hastalığı,1,1.90
+H00437,57,E,Aydın,Öğleden Sonra,Hipertansiyon; Tip 2 Diyabet,2,1.80
+H00438,29,K,Gaziantep,Farketmez,Yok,0,1.00
+H00439,73,E,Bolu,Farketmez,Yok,0,1.35
+H00440,27,E,Antalya,Öğleden Sonra,Yok,0,1.00
+H00441,41,K,İzmir,Farketmez,Yok,0,1.00
+H00442,42,K,Balıkesir,Farketmez,Yok,0,1.00
+H00443,43,K,Sakarya,Sabah,Yok,0,1.00
+H00444,24,K,Ağrı,Farketmez,Yok,0,1.00
+H00445,49,K,Kahramanmaraş,Öğleden Sonra,Yok,0,1.00
+H00446,34,K,İstanbul,Farketmez,Yok,0,1.00
+H00447,24,E,İstanbul,Farketmez,Yok,0,1.00
+H00448,40,E,Elazığ,Sabah,Migren,1,1.10
+H00449,43,E,İstanbul,Sabah,KOAH,1,1.50
+H00450,38,E,İzmir,Öğleden Sonra,Astım,1,1.25
+H00451,57,E,Bartın,Sabah,Hipotiroidi,1,1.30
+H00452,36,E,İstanbul,Sabah,Yok,0,1.00
+H00453,39,E,İstanbul,Sabah,Yok,0,1.00
+H00454,64,K,Amasya,Öğleden Sonra,Hipotiroidi,1,1.30
+H00455,59,K,Rize,Farketmez,Hipertansiyon; Tip 2 Diyabet,2,1.80
+H00456,34,E,Bitlis,Sabah,Yok,0,1.00
+H00457,27,E,Tokat,Öğleden Sonra,Yok,0,1.00
+H00458,47,K,Ankara,Öğleden Sonra,Yok,0,1.00
+H00459,18,K,İstanbul,Sabah,Yok,0,1.00
+H00460,45,K,Diyarbakır,Farketmez,Yok,0,1.00
+H00461,65,E,Diyarbakır,Sabah,KOAH,1,1.85
+H00462,30,K,İstanbul,Öğleden Sonra,Astım,1,1.25
+H00463,43,E,Ağrı,Sabah,Yok,0,1.00
+H00464,18,K,Hatay,Öğleden Sonra,Yok,0,1.00
+H00465,65,E,Sakarya,Farketmez,Yok,0,1.35
+H00466,56,K,Antalya,Sabah,Tip 2 Diyabet,1,1.50
+H00467,23,E,İstanbul,Öğleden Sonra,Yok,0,1.00
+H00468,66,K,Burdur,Farketmez,Yok,0,1.35
+H00469,43,K,Antalya,Öğleden Sonra,Koroner Arter Hastalığı; Migren,2,1.70
+H00470,50,E,İstanbul,Sabah,Kronik Böbrek Hastalığı; Astım,2,1.80
+H00471,31,E,Van,Öğleden Sonra,Yok,0,1.00
+H00472,34,K,Mersin,Farketmez,Yok,0,1.00
+H00473,46,E,İstanbul,Farketmez,Migren,1,1.10
+H00474,33,E,Konya,Öğleden Sonra,Yok,0,1.00
+H00475,44,E,Kocaeli,Öğleden Sonra,Hipertansiyon,1,1.30
+H00476,47,E,Nevşehir,Farketmez,Yok,0,1.00
+H00477,64,E,Diyarbakır,Farketmez,Koroner Arter Hastalığı,1,1.75
+H00478,30,K,Konya,Farketmez,Yok,0,1.00
+H00479,26,E,Antalya,Farketmez,Yok,0,1.00
+H00480,50,K,Adıyaman,Farketmez,Yok,0,1.00
+H00481,50,E,İstanbul,Öğleden Sonra,Koroner Arter Hastalığı,1,1.60
+H00482,49,K,İstanbul,Farketmez,Yok,0,1.00
+H00483,77,K,Konya,Farketmez,Tip 2 Diyabet,1,1.90
+H00484,30,K,İstanbul,Farketmez,Hipotiroidi,1,1.15
+H00485,31,K,İstanbul,Farketmez,Yok,0,1.00
+H00486,49,E,İstanbul,Farketmez,Yok,0,1.00
+H00487,51,E,İzmir,Sabah,Yok,0,1.00
+H00488,20,K,Diyarbakır,Öğleden Sonra,Yok,0,1.00
+H00489,54,E,Mardin,Farketmez,Migren; Astım,2,1.35
+H00490,90,K,Kocaeli,Öğleden Sonra,KOAH; Koroner Arter Hastalığı,2,2.65
+H00491,41,E,Edirne,Farketmez,Yok,0,1.00
+H00492,61,E,Şanlıurfa,Öğleden Sonra,Yok,0,1.15
+H00493,65,K,Edirne,Öğleden Sonra,Kronik Böbrek Hastalığı,1,1.90
+H00494,18,K,Giresun,Öğleden Sonra,Yok,0,1.00
+H00495,31,K,Bursa,Farketmez,Yok,0,1.00
+H00496,24,E,Van,Farketmez,Yok,0,1.00
+H00497,46,K,Çanakkale,Farketmez,Yok,0,1.00
+H00498,55,K,İzmir,Sabah,Koroner Arter Hastalığı; Kronik Böbrek Hastalığı,2,2.30
+H00499,59,E,Ankara,Sabah,Yok,0,1.15
+H00500,56,K,Batman,Sabah,KOAH; Hipertansiyon,2,1.95
+H00501,18,E,İstanbul,Sabah,Yok,0,1.00
+H00502,69,E,Eskişehir,Farketmez,Koroner Arter Hastalığı,1,1.95
+H00503,74,K,İstanbul,Farketmez,Yok,0,1.35
+H00504,58,K,Şanlıurfa,Sabah,Hipotiroidi; Tip 2 Diyabet,2,1.65
+H00505,19,K,Düzce,Öğleden Sonra,Yok,0,1.00
+H00506,63,E,Bilecik,Farketmez,Koroner Arter Hastalığı; Kronik Böbrek Hastalığı,2,2.30
+H00507,85,K,Adana,Farketmez,Tip 2 Diyabet,1,1.90
+H00508,38,K,Van,Öğleden Sonra,Kronik Böbrek Hastalığı,1,1.55
+H00509,36,E,Trabzon,Sabah,Yok,0,1.00
+H00510,90,E,Diyarbakır,Sabah,Tip 2 Diyabet,1,1.90
+H00511,34,E,Konya,Sabah,Astım,1,1.25
+H00512,71,E,Muş,Farketmez,Astım; Tip 2 Diyabet,2,1.95
+H00513,42,E,Sakarya,Farketmez,Migren,1,1.10
+H00514,37,E,Ankara,Farketmez,Migren; Koroner Arter Hastalığı,2,1.70
+H00515,87,E,Gaziantep,Sabah,Tip 2 Diyabet,1,1.90
+H00516,74,K,Denizli,Sabah,Migren,1,1.45
+H00517,34,E,Erzurum,Farketmez,Yok,0,1.00
+H00518,51,K,Denizli,Öğleden Sonra,Yok,0,1.00
+H00519,45,K,İstanbul,Sabah,Yok,0,1.00
+H00520,41,E,Kocaeli,Farketmez,Yok,0,1.00
+H00521,50,E,Hatay,Sabah,Yok,0,1.00
+H00522,21,K,Kırıkkale,Öğleden Sonra,Yok,0,1.00
+H00523,63,E,İstanbul,Farketmez,Tip 2 Diyabet,1,1.50
+H00524,70,E,Kahramanmaraş,Farketmez,Yok,0,1.35
+H00525,60,K,İstanbul,Farketmez,Koroner Arter Hastalığı,1,1.75
+H00526,21,E,Ankara,Farketmez,Yok,0,1.00
+H00527,71,K,İstanbul,Sabah,Hipertansiyon; Kronik Böbrek Hastalığı,2,2.20
+H00528,68,K,Gaziantep,Farketmez,Kronik Böbrek Hastalığı,1,1.90
+H00529,23,E,Ankara,Farketmez,Yok,0,1.00
+H00530,56,E,Ordu,Öğleden Sonra,Kronik Böbrek Hastalığı,1,1.70
+H00531,59,K,İstanbul,Farketmez,Koroner Arter Hastalığı; Hipertansiyon,2,2.05
+H00532,60,E,Kütahya,Öğleden Sonra,Koroner Arter Hastalığı,1,1.75
+H00533,47,K,İstanbul,Sabah,Koroner Arter Hastalığı,1,1.60
+H00534,48,E,Gaziantep,Sabah,Yok,0,1.00
+H00535,41,K,Kilis,Öğleden Sonra,Yok,0,1.00
+H00536,45,K,Edirne,Sabah,Yok,0,1.00
+H00537,50,E,Isparta,Öğleden Sonra,Migren,1,1.10
+H00538,18,E,Tekirdağ,Öğleden Sonra,Yok,0,1.00
+H00539,29,K,Kayseri,Öğleden Sonra,Yok,0,1.00
+H00540,65,K,Balıkesir,Farketmez,Migren,1,1.45
+H00541,40,K,Samsun,Sabah,Yok,0,1.00
+H00542,53,E,İstanbul,Farketmez,Astım,1,1.25
+H00543,27,K,Çorum,Öğleden Sonra,Hipertansiyon,1,1.30
+H00544,41,K,Diyarbakır,Farketmez,Tip 2 Diyabet,1,1.35
+H00545,47,E,İzmir,Sabah,Yok,0,1.00
+H00546,43,K,Bursa,Sabah,Hipotiroidi,1,1.15
+H00547,32,K,Çanakkale,Sabah,Migren,1,1.10
+H00548,37,E,İstanbul,Farketmez,Yok,0,1.00
+H00549,54,K,Antalya,Öğleden Sonra,KOAH,1,1.50
+H00550,80,K,Rize,Farketmez,Kronik Böbrek Hastalığı; Tip 2 Diyabet,2,2.45
+H00551,27,E,Bursa,Sabah,Yok,0,1.00
+H00552,37,K,İstanbul,Öğleden Sonra,Koroner Arter Hastalığı,1,1.60
+H00553,85,K,İzmir,Öğleden Sonra,KOAH,1,2.05
+H00554,62,E,Ağrı,Öğleden Sonra,Hipertansiyon; Astım,2,1.70
+H00555,71,E,Konya,Öğleden Sonra,Tip 2 Diyabet,1,1.70
+H00556,38,K,Erzincan,Sabah,Yok,0,1.00
+H00557,48,K,Erzincan,Farketmez,Yok,0,1.00
+H00558,28,K,Ordu,Sabah,Yok,0,1.00
+H00559,18,K,Mersin,Öğleden Sonra,Yok,0,1.00
+H00560,30,K,Gaziantep,Sabah,Yok,0,1.00
+H00561,76,K,İstanbul,Sabah,Yok,0,1.55
+H00562,32,K,Diyarbakır,Farketmez,Hipotiroidi,1,1.15
+H00563,43,K,Bingöl,Farketmez,Yok,0,1.00
+H00564,44,K,İstanbul,Öğleden Sonra,Hipertansiyon,1,1.30
+H00565,35,K,Yozgat,Farketmez,Yok,0,1.00
+H00566,82,K,Manisa,Öğleden Sonra,Yok,0,1.55
+H00567,70,K,Mersin,Sabah,Yok,0,1.35
+H00568,34,E,Mardin,Öğleden Sonra,Yok,0,1.00
+H00569,23,E,Denizli,Farketmez,Yok,0,1.00
+H00570,52,E,İstanbul,Farketmez,Hipotiroidi,1,1.15
+H00571,18,K,Hatay,Öğleden Sonra,Yok,0,1.00
+H00572,53,K,İstanbul,Sabah,Yok,0,1.00
+H00573,47,E,Elazığ,Sabah,Yok,0,1.00
+H00574,44,E,Bursa,Farketmez,Yok,0,1.00
+H00575,57,E,Denizli,Öğleden Sonra,Tip 2 Diyabet,1,1.50
+H00576,30,E,İstanbul,Farketmez,Yok,0,1.00
+H00577,50,E,Bilecik,Farketmez,Hipertansiyon,1,1.30
+H00578,37,K,İstanbul,Sabah,Yok,0,1.00
+H00579,71,K,İstanbul,Farketmez,Hipertansiyon,1,1.65
+H00580,38,K,Ankara,Sabah,Yok,0,1.00
+H00581,67,E,Ankara,Farketmez,Migren,1,1.45
+H00582,48,E,Kayseri,Sabah,Yok,0,1.00
+H00583,69,K,Adana,Farketmez,KOAH; Hipertansiyon,2,2.15
+H00584,48,E,İstanbul,Öğleden Sonra,Yok,0,1.00
+H00585,78,E,Ordu,Sabah,Kronik Böbrek Hastalığı,1,2.10
+H00586,50,K,Şanlıurfa,Farketmez,Yok,0,1.00
+H00587,54,E,Rize,Öğleden Sonra,Migren,1,1.10
+H00588,56,E,Ankara,Öğleden Sonra,Tip 2 Diyabet; Kronik Böbrek Hastalığı,2,2.05
+H00589,35,K,Erzincan,Sabah,Tip 2 Diyabet,1,1.35
+H00590,50,K,Ankara,Öğleden Sonra,Astım,1,1.25
+H00591,33,K,Konya,Sabah,Yok,0,1.00
+H00592,60,E,Siirt,Farketmez,KOAH; Astım,2,1.90
+H00593,52,K,Şanlıurfa,Sabah,KOAH,1,1.50
+H00594,26,K,Bursa,Farketmez,Yok,0,1.00
+H00595,62,K,Van,Farketmez,Koroner Arter Hastalığı,1,1.75
+H00596,34,E,Şanlıurfa,Farketmez,Yok,0,1.00
+H00597,41,E,Adana,Sabah,Hipertansiyon,1,1.30
+H00598,38,K,Manisa,Farketmez,Yok,0,1.00
+H00599,64,E,Aydın,Sabah,Hipertansiyon; Tip 2 Diyabet,2,1.80
+H00600,18,E,Kocaeli,Farketmez,Yok,0,1.00
+H00601,33,K,Muş,Farketmez,Astım,1,1.25
+H00602,72,K,İstanbul,Öğleden Sonra,Kronik Böbrek Hastalığı; Hipertansiyon,2,2.20
+H00603,64,K,Gaziantep,Farketmez,Koroner Arter Hastalığı; Kronik Böbrek Hastalığı,2,2.30
+H00604,53,E,Şırnak,Öğleden Sonra,Tip 2 Diyabet,1,1.35
+H00605,60,E,İstanbul,Öğleden Sonra,Yok,0,1.15
+H00606,50,E,İstanbul,Farketmez,Hipertansiyon; Kronik Böbrek Hastalığı,2,1.85
+H00607,33,E,Nevşehir,Farketmez,Hipotiroidi,1,1.15
+H00608,38,K,Ankara,Sabah,Kronik Böbrek Hastalığı; Hipotiroidi,2,1.70
+H00609,25,K,Manisa,Öğleden Sonra,Yok,0,1.00
+H00610,67,E,Ankara,Sabah,Hipertansiyon; KOAH,2,2.15
+H00611,64,E,Ankara,Sabah,KOAH,1,1.65
+H00612,41,K,İstanbul,Farketmez,Astım,1,1.25
+H00613,31,K,Ankara,Farketmez,Tip 2 Diyabet,1,1.35
+H00614,41,K,İzmir,Öğleden Sonra,Yok,0,1.00
+H00615,49,E,Mersin,Sabah,Yok,0,1.00
+H00616,45,K,İstanbul,Sabah,Yok,0,1.00
+H00617,43,E,Erzincan,Öğleden Sonra,Astım,1,1.25
+H00618,37,K,Ankara,Öğleden Sonra,Tip 2 Diyabet,1,1.35
+H00619,45,K,Hatay,Sabah,Yok,0,1.00
+H00620,61,E,İzmir,Sabah,Hipotiroidi; Tip 2 Diyabet,2,1.65
+H00621,38,K,Aksaray,Öğleden Sonra,Yok,0,1.00
+H00622,49,E,Ordu,Öğleden Sonra,Yok,0,1.00
+H00623,30,K,Erzincan,Farketmez,Migren,1,1.10
+H00624,54,K,İstanbul,Sabah,Yok,0,1.00
+H00625,90,E,Malatya,Farketmez,Yok,0,1.55
+H00626,37,E,Şırnak,Sabah,Hipertansiyon,1,1.30
+H00627,41,E,Hatay,Farketmez,Yok,0,1.00
+H00628,59,K,İzmir,Farketmez,Kronik Böbrek Hastalığı,1,1.70
+H00629,59,K,Bayburt,Öğleden Sonra,Tip 2 Diyabet; Kronik Böbrek Hastalığı,2,2.05
+H00630,73,K,İstanbul,Öğleden Sonra,Yok,0,1.35
+H00631,50,E,Kocaeli,Sabah,Yok,0,1.00
+H00632,41,E,Çanakkale,Farketmez,Yok,0,1.00
+H00633,57,E,Ankara,Farketmez,Tip 2 Diyabet,1,1.50
+H00634,62,E,İstanbul,Farketmez,Hipertansiyon; Koroner Arter Hastalığı,2,2.05
+H00635,18,E,İstanbul,Öğleden Sonra,Yok,0,1.00
+H00636,45,K,Ankara,Sabah,Koroner Arter Hastalığı; Hipertansiyon,2,1.90
+H00637,38,K,İstanbul,Farketmez,Astım,1,1.25
+H00638,34,E,Batman,Öğleden Sonra,Astım,1,1.25
+H00639,65,K,Ankara,Sabah,Hipertansiyon,1,1.65
+H00640,43,K,İstanbul,Öğleden Sonra,Yok,0,1.00
+H00641,22,K,Gaziantep,Sabah,Astım,1,1.25
+H00642,53,E,Ankara,Öğleden Sonra,Astım,1,1.25
+H00643,53,K,Giresun,Öğleden Sonra,Yok,0,1.00
+H00644,44,E,Muğla,Farketmez,Yok,0,1.00
+H00645,28,E,Konya,Öğleden Sonra,Yok,0,1.00
+H00646,49,E,Ankara,Sabah,Yok,0,1.00
+H00647,50,E,Kayseri,Farketmez,Yok,0,1.00
+H00648,39,K,Van,Farketmez,Yok,0,1.00
+H00649,47,K,Gaziantep,Öğleden Sonra,Yok,0,1.00
+H00650,58,E,Bursa,Öğleden Sonra,Hipertansiyon; Tip 2 Diyabet,2,1.80
+H00651,40,E,Mersin,Farketmez,Tip 2 Diyabet,1,1.35
+H00652,39,K,İstanbul,Öğleden Sonra,Yok,0,1.00
+H00653,27,K,Diyarbakır,Farketmez,Migren,1,1.10
+H00654,64,K,İstanbul,Farketmez,Hipertansiyon; Tip 2 Diyabet,2,1.80
+H00655,53,E,Ankara,Farketmez,Yok,0,1.00
+H00656,61,E,İstanbul,Farketmez,Yok,0,1.15
+H00657,40,E,İzmir,Öğleden Sonra,Hipertansiyon,1,1.30
+H00658,63,E,Siirt,Farketmez,Yok,0,1.15
+H00659,59,E,Uşak,Farketmez,Hipertansiyon; Koroner Arter Hastalığı,2,2.05
+H00660,69,K,Kocaeli,Öğleden Sonra,Yok,0,1.35
+H00661,58,K,Hatay,Sabah,Yok,0,1.15
+H00662,57,E,İstanbul,Sabah,Koroner Arter Hastalığı; Kronik Böbrek Hastalığı,2,2.30
+H00663,31,E,İzmir,Farketmez,Yok,0,1.00
+H00664,39,K,İstanbul,Öğleden Sonra,Migren,1,1.10
+H00665,44,E,İzmir,Öğleden Sonra,Yok,0,1.00
+H00666,58,K,İstanbul,Sabah,Hipotiroidi,1,1.30
+H00667,64,E,İstanbul,Öğleden Sonra,Yok,0,1.15
+H00668,18,E,Konya,Öğleden Sonra,Yok,0,1.00
+H00669,40,K,Nevşehir,Sabah,Migren,1,1.10
+H00670,48,E,Adıyaman,Sabah,Yok,0,1.00
+H00671,37,E,İstanbul,Öğleden Sonra,Hipertansiyon; Astım,2,1.55
+H00672,45,K,İstanbul,Öğleden Sonra,Yok,0,1.00
+H00673,52,E,İstanbul,Sabah,Migren,1,1.10
+H00674,18,E,İstanbul,Öğleden Sonra,Migren,1,1.10
+H00675,73,K,Elazığ,Sabah,Yok,0,1.35
+H00676,66,E,Denizli,Sabah,Hipertansiyon,1,1.65
+H00677,18,K,Bursa,Farketmez,Yok,0,1.00
+H00678,67,E,Tekirdağ,Farketmez,Koroner Arter Hastalığı,1,1.95
+H00679,40,K,Muğla,Sabah,Yok,0,1.00
+H00680,39,K,İstanbul,Farketmez,Migren; Tip 2 Diyabet,2,1.45
+H00681,43,E,Iğdır,Öğleden Sonra,Hipertansiyon,1,1.30
+H00682,68,E,İstanbul,Farketmez,Astım,1,1.60
+H00683,73,K,Antalya,Öğleden Sonra,Kronik Böbrek Hastalığı,1,1.90
+H00684,45,K,Osmaniye,Farketmez,Tip 2 Diyabet,1,1.35
+H00685,71,K,Antalya,Öğleden Sonra,Hipertansiyon,1,1.65
+H00686,71,K,Kahramanmaraş,Farketmez,Koroner Arter Hastalığı,1,1.95
+H00687,40,E,İzmir,Öğleden Sonra,Yok,0,1.00
+H00688,53,E,Ankara,Sabah,Yok,0,1.00
+H00689,24,E,İstanbul,Öğleden Sonra,Yok,0,1.00
+H00690,63,E,İstanbul,Farketmez,Tip 2 Diyabet,1,1.50
+H00691,85,E,Sinop,Farketmez,Yok,0,1.55
+H00692,72,E,Bursa,Öğleden Sonra,Hipertansiyon; Astım,2,1.90
+H00693,56,E,Sakarya,Öğleden Sonra,Yok,0,1.15
+H00694,29,K,İstanbul,Öğleden Sonra,Yok,0,1.00
+H00695,56,K,Ağrı,Farketmez,Kronik Böbrek Hastalığı; Koroner Arter Hastalığı,2,2.30
+H00696,18,E,Adana,Sabah,Yok,0,1.00
+H00697,46,E,Bursa,Farketmez,Yok,0,1.00
+H00698,47,K,Trabzon,Öğleden Sonra,Yok,0,1.00
+H00699,68,E,Ankara,Öğleden Sonra,Yok,0,1.35
+H00700,80,E,Ankara,Farketmez,KOAH,1,2.05
+H00701,55,E,İzmir,Farketmez,Astım; KOAH,2,1.90
+H00702,41,K,İstanbul,Sabah,Astım; Tip 2 Diyabet,2,1.60
+H00703,47,E,Ankara,Farketmez,Yok,0,1.00
+H00704,46,K,İstanbul,Öğleden Sonra,Yok,0,1.00
+H00705,73,K,Osmaniye,Öğleden Sonra,Hipertansiyon,1,1.65
+H00706,49,K,İstanbul,Sabah,Yok,0,1.00
+H00707,27,K,Ankara,Öğleden Sonra,Astım,1,1.25
+H00708,65,E,Antalya,Sabah,Koroner Arter Hastalığı; Kronik Böbrek Hastalığı,2,2.50
+H00709,31,K,İstanbul,Sabah,Kronik Böbrek Hastalığı,1,1.55
+H00710,27,K,İstanbul,Farketmez,Yok,0,1.00
+H00711,53,E,İzmir,Öğleden Sonra,Astım,1,1.25
+H00712,74,K,Ankara,Sabah,Yok,0,1.35
+H00713,53,E,Gümüşhane,Öğleden Sonra,Koroner Arter Hastalığı; Tip 2 Diyabet,2,1.95
+H00714,54,E,Muş,Sabah,Yok,0,1.00
+H00715,46,E,Muğla,Farketmez,Tip 2 Diyabet,1,1.35
+H00716,54,K,Siirt,Farketmez,Yok,0,1.00
+H00717,55,K,Manisa,Öğleden Sonra,Yok,0,1.15
+H00718,39,K,Muğla,Sabah,Astım,1,1.25
+H00719,39,E,İzmir,Sabah,Yok,0,1.00
+H00720,47,K,Kilis,Öğleden Sonra,Yok,0,1.00
+H00721,70,E,Hatay,Farketmez,Hipertansiyon,1,1.65
+H00722,72,K,Kahramanmaraş,Sabah,Hipertansiyon; Koroner Arter Hastalığı,2,2.25
+H00723,53,E,Bursa,Sabah,Yok,0,1.00
+H00724,48,E,İstanbul,Farketmez,Yok,0,1.00
+H00725,40,E,Konya,Sabah,Hipotiroidi,1,1.15
+H00726,19,K,Diyarbakır,Öğleden Sonra,Yok,0,1.00
+H00727,81,K,İstanbul,Öğleden Sonra,Yok,0,1.55
+H00728,65,K,Erzurum,Öğleden Sonra,Yok,0,1.35
+H00729,43,K,Çanakkale,Öğleden Sonra,Yok,0,1.00
+H00730,18,K,İstanbul,Farketmez,Yok,0,1.00
+H00731,71,K,Ankara,Farketmez,Tip 2 Diyabet,1,1.70
+H00732,56,K,Konya,Sabah,Koroner Arter Hastalığı,1,1.75
+H00733,31,E,Aydın,Sabah,Yok,0,1.00
+H00734,47,E,Malatya,Sabah,Yok,0,1.00
+H00735,48,E,Diyarbakır,Sabah,Hipertansiyon,1,1.30
+H00736,43,E,Konya,Farketmez,Yok,0,1.00
+H00737,33,E,Ankara,Farketmez,Yok,0,1.00
+H00738,33,K,Hatay,Öğleden Sonra,Yok,0,1.00
+H00739,52,K,Bursa,Farketmez,Yok,0,1.00
+H00740,18,K,Ağrı,Sabah,Yok,0,1.00
+H00741,48,E,Uşak,Sabah,Yok,0,1.00
+H00742,66,K,İstanbul,Farketmez,Koroner Arter Hastalığı,1,1.95
+H00743,46,E,Çorum,Farketmez,Yok,0,1.00
+H00744,29,E,Diyarbakır,Sabah,Yok,0,1.00
+H00745,39,K,Balıkesir,Farketmez,Yok,0,1.00
+H00746,43,K,Karaman,Sabah,Yok,0,1.00
+H00747,71,E,Gaziantep,Farketmez,Yok,0,1.35
+H00748,23,E,Adana,Sabah,Yok,0,1.00
+H00749,39,K,İstanbul,Farketmez,Yok,0,1.00
+H00750,76,E,Düzce,Sabah,Hipertansiyon; Koroner Arter Hastalığı,2,2.45
+H00751,45,K,Antalya,Öğleden Sonra,Migren,1,1.10
+H00752,26,K,Bursa,Öğleden Sonra,Hipotiroidi,1,1.15
+H00753,30,K,Aksaray,Sabah,Yok,0,1.00
+H00754,27,E,Siirt,Farketmez,Migren,1,1.10
+H00755,43,K,İstanbul,Sabah,Yok,0,1.00
+H00756,58,K,Konya,Sabah,Astım; Koroner Arter Hastalığı,2,2.00
+H00757,59,E,Konya,Öğleden Sonra,KOAH,1,1.65
+H00758,50,E,Bartın,Sabah,Yok,0,1.00
+H00759,29,E,Ankara,Farketmez,Yok,0,1.00
+H00760,37,K,İstanbul,Sabah,Yok,0,1.00
+H00761,48,E,Van,Öğleden Sonra,Yok,0,1.00
+H00762,60,E,Eskişehir,Öğleden Sonra,KOAH; Astım,2,1.90
+H00763,51,K,Muğla,Farketmez,Hipertansiyon,1,1.30
+H00764,88,K,Aydın,Sabah,Tip 2 Diyabet; KOAH,2,2.40
+H00765,33,K,İstanbul,Sabah,Yok,0,1.00
+H00766,52,E,Erzurum,Öğleden Sonra,Yok,0,1.00
+H00767,51,E,Sakarya,Farketmez,Yok,0,1.00
+H00768,41,K,Bursa,Öğleden Sonra,Yok,0,1.00
+H00769,63,E,Mersin,Sabah,Hipertansiyon,1,1.45
+H00770,69,E,Denizli,Sabah,Hipertansiyon,1,1.65
+H00771,64,E,İstanbul,Farketmez,Hipotiroidi,1,1.30
+H00772,50,K,Ankara,Sabah,Yok,0,1.00
+H00773,50,K,Ankara,Sabah,Koroner Arter Hastalığı,1,1.60
+H00774,38,K,Burdur,Öğleden Sonra,Tip 2 Diyabet,1,1.35
+H00775,30,K,İstanbul,Öğleden Sonra,Yok,0,1.00
+H00776,64,K,Adana,Sabah,Yok,0,1.15
+H00777,55,K,Ankara,Öğleden Sonra,Kronik Böbrek Hastalığı,1,1.70
+H00778,70,K,Afyonkarahisar,Öğleden Sonra,Hipertansiyon,1,1.65
+H00779,84,E,Sakarya,Öğleden Sonra,Koroner Arter Hastalığı; Kronik Böbrek Hastalığı,2,2.70
+H00780,59,E,Adıyaman,Farketmez,Koroner Arter Hastalığı; Hipotiroidi,2,1.90
+H00781,33,K,Diyarbakır,Öğleden Sonra,Yok,0,1.00
+H00782,54,K,Afyonkarahisar,Farketmez,Astım,1,1.25
+H00783,29,E,İstanbul,Farketmez,Hipotiroidi,1,1.15
+H00784,31,E,Ankara,Öğleden Sonra,Yok,0,1.00
+H00785,34,K,İzmir,Farketmez,Yok,0,1.00
+H00786,59,K,Osmaniye,Farketmez,Tip 2 Diyabet,1,1.50
+H00787,34,E,Gaziantep,Farketmez,Yok,0,1.00
+H00788,64,E,Mersin,Sabah,Yok,0,1.15
+H00789,70,K,Şanlıurfa,Öğleden Sonra,Tip 2 Diyabet,1,1.70
+H00790,51,K,Ordu,Öğleden Sonra,Yok,0,1.00
+H00791,18,K,Şırnak,Sabah,Yok,0,1.00
+H00792,42,K,Kayseri,Öğleden Sonra,Hipertansiyon,1,1.30
+H00793,18,K,Kahramanmaraş,Sabah,Hipertansiyon,1,1.30
+H00794,41,E,Hakkari,Sabah,Migren,1,1.10
+H00795,57,E,Şanlıurfa,Sabah,Koroner Arter Hastalığı,1,1.75
+H00796,67,E,Aksaray,Farketmez,Astım; Tip 2 Diyabet,2,1.95
+H00797,73,E,İstanbul,Sabah,KOAH; Tip 2 Diyabet,2,2.20
+H00798,79,E,Afyonkarahisar,Sabah,Hipertansiyon,1,1.85
+H00799,48,E,Adana,Farketmez,Yok,0,1.00
+H00800,59,K,Ordu,Öğleden Sonra,Yok,0,1.15
+H00801,39,E,Ankara,Sabah,Tip 2 Diyabet,1,1.35
+H00802,18,K,Mardin,Farketmez,Yok,0,1.00
+H00803,75,E,Konya,Farketmez,Hipertansiyon,1,1.85
+H00804,18,E,İstanbul,Öğleden Sonra,Yok,0,1.00
+H00805,44,K,Malatya,Öğleden Sonra,Yok,0,1.00
+H00806,56,E,Kayseri,Sabah,Koroner Arter Hastalığı,1,1.75
+H00807,41,E,Bursa,Farketmez,Yok,0,1.00
+H00808,26,K,Isparta,Farketmez,Yok,0,1.00
+H00809,44,K,Aksaray,Farketmez,Yok,0,1.00
+H00810,39,E,Sinop,Farketmez,Yok,0,1.00
+H00811,70,K,Kars,Sabah,Koroner Arter Hastalığı,1,1.95
+H00812,52,E,Antalya,Farketmez,Astım,1,1.25
+H00813,61,E,Aydın,Sabah,Yok,0,1.15
+H00814,54,E,İstanbul,Öğleden Sonra,Yok,0,1.00
+H00815,54,E,Denizli,Sabah,Tip 2 Diyabet,1,1.35
+H00816,72,K,Ağrı,Öğleden Sonra,KOAH; Hipotiroidi,2,2.00
+H00817,42,E,İstanbul,Öğleden Sonra,Tip 2 Diyabet,1,1.35
+H00818,18,E,İstanbul,Sabah,Yok,0,1.00
+H00819,61,K,Aydın,Sabah,Yok,0,1.15
+H00820,21,K,Elazığ,Öğleden Sonra,Yok,0,1.00
+H00821,46,E,Balıkesir,Öğleden Sonra,Hipotiroidi; Tip 2 Diyabet,2,1.50
+H00822,55,K,Malatya,Farketmez,Hipotiroidi,1,1.30
+H00823,90,E,İzmir,Farketmez,Tip 2 Diyabet,1,1.90
+H00824,30,E,Konya,Öğleden Sonra,Yok,0,1.00
+H00825,57,E,Aydın,Sabah,KOAH; Astım,2,1.90
+H00826,43,E,Bursa,Sabah,Hipotiroidi,1,1.15
+H00827,29,E,Kayseri,Öğleden Sonra,Yok,0,1.00
+H00828,59,K,Ankara,Öğleden Sonra,Tip 2 Diyabet,1,1.50
+H00829,18,K,Ankara,Sabah,Yok,0,1.00
+H00830,33,E,Ankara,Farketmez,Yok,0,1.00
+H00831,33,K,Adana,Sabah,Yok,0,1.00
+H00832,33,E,Iğdır,Öğleden Sonra,Yok,0,1.00
+H00833,55,E,İstanbul,Farketmez,Koroner Arter Hastalığı; Hipertansiyon,2,2.05
+H00834,35,E,Ankara,Farketmez,Yok,0,1.00
+H00835,35,E,Hatay,Öğleden Sonra,Yok,0,1.00
+H00836,58,K,Denizli,Öğleden Sonra,Hipertansiyon; Kronik Böbrek Hastalığı,2,2.00
+H00837,44,K,Antalya,Farketmez,KOAH,1,1.50
+H00838,79,K,Ankara,Öğleden Sonra,Yok,0,1.55
+H00839,53,K,İstanbul,Öğleden Sonra,Yok,0,1.00
+H00840,31,E,Batman,Farketmez,Yok,0,1.00
+H00841,60,K,İstanbul,Sabah,Yok,0,1.15
+H00842,33,E,Şanlıurfa,Farketmez,Yok,0,1.00
+H00843,69,K,Ankara,Öğleden Sonra,Yok,0,1.35
+H00844,52,K,Aksaray,Sabah,Hipotiroidi,1,1.15
+H00845,77,K,Afyonkarahisar,Sabah,Hipertansiyon; Koroner Arter Hastalığı,2,2.45
+H00846,42,E,Bursa,Farketmez,Yok,0,1.00
+H00847,61,E,Şanlıurfa,Sabah,Hipertansiyon,1,1.45
+H00848,65,K,Mersin,Öğleden Sonra,Tip 2 Diyabet,1,1.70
+H00849,18,E,Şanlıurfa,Sabah,Yok,0,1.00
+H00850,36,E,Ankara,Sabah,Yok,0,1.00
+H00851,61,K,Van,Farketmez,Tip 2 Diyabet,1,1.50
+H00852,65,K,Muğla,Farketmez,Koroner Arter Hastalığı; Astım,2,2.20
+H00853,72,E,Mersin,Öğleden Sonra,Hipotiroidi,1,1.50
+H00854,23,E,Afyonkarahisar,Öğleden Sonra,Astım,1,1.25
+H00855,28,E,Afyonkarahisar,Öğleden Sonra,Yok,0,1.00
+H00856,61,K,Amasya,Öğleden Sonra,Koroner Arter Hastalığı,1,1.75
+H00857,79,K,Gaziantep,Öğleden Sonra,Kronik Böbrek Hastalığı; KOAH,2,2.60
+H00858,30,E,Diyarbakır,Öğleden Sonra,Yok,0,1.00
+H00859,63,K,Antalya,Farketmez,Yok,0,1.15
+H00860,27,E,Mardin,Öğleden Sonra,Yok,0,1.00
+H00861,45,K,Bingöl,Sabah,Astım,1,1.25
+H00862,65,E,Manisa,Farketmez,Yok,0,1.35
+H00863,68,K,Ankara,Farketmez,Astım; Tip 2 Diyabet,2,1.95
+H00864,24,E,Antalya,Farketmez,Yok,0,1.00
+H00865,50,K,Tokat,Sabah,Yok,0,1.00
+H00866,44,K,Çorum,Öğleden Sonra,Hipertansiyon,1,1.30
+H00867,62,K,Diyarbakır,Öğleden Sonra,Hipotiroidi,1,1.30
+H00868,52,E,İzmir,Sabah,Yok,0,1.00
+H00869,42,E,İzmir,Sabah,Yok,0,1.00
+H00870,36,E,İzmir,Öğleden Sonra,Yok,0,1.00
+H00871,29,E,Manisa,Farketmez,Yok,0,1.00
+H00872,74,K,Diyarbakır,Öğleden Sonra,Yok,0,1.35
+H00873,79,K,Sivas,Farketmez,Hipertansiyon,1,1.85
+H00874,57,K,Kocaeli,Öğleden Sonra,Tip 2 Diyabet; Hipertansiyon,2,1.80
+H00875,35,K,İstanbul,Sabah,Koroner Arter Hastalığı; Astım,2,1.85
+H00876,30,K,İzmir,Sabah,Yok,0,1.00
+H00877,51,E,Konya,Farketmez,Yok,0,1.00
+H00878,70,E,İstanbul,Öğleden Sonra,Kronik Böbrek Hastalığı,1,1.90
+H00879,58,K,İstanbul,Farketmez,Hipertansiyon,1,1.45
+H00880,32,E,İstanbul,Sabah,Yok,0,1.00
+H00881,22,E,İstanbul,Farketmez,Yok,0,1.00
+H00882,45,E,Erzincan,Sabah,Yok,0,1.00
+H00883,32,E,Kars,Öğleden Sonra,Yok,0,1.00
+H00884,49,E,Kayseri,Farketmez,Yok,0,1.00
+H00885,44,K,Şanlıurfa,Farketmez,Astım,1,1.25
+H00886,56,E,Kayseri,Farketmez,Koroner Arter Hastalığı; Hipertansiyon,2,2.05
+H00887,49,E,Düzce,Öğleden Sonra,Yok,0,1.00
+H00888,50,E,İstanbul,Farketmez,Yok,0,1.00
+H00889,73,K,Gaziantep,Farketmez,Yok,0,1.35
+H00890,53,K,Kocaeli,Farketmez,Yok,0,1.00
+H00891,55,E,İstanbul,Sabah,Koroner Arter Hastalığı; Hipertansiyon,2,2.05
+H00892,18,K,Elazığ,Öğleden Sonra,Astım,1,1.25
+H00893,56,K,Zonguldak,Öğleden Sonra,Yok,0,1.15
+H00894,56,K,Bursa,Sabah,Hipertansiyon,1,1.45
+H00895,46,E,Hatay,Farketmez,Yok,0,1.00
+H00896,32,E,İstanbul,Sabah,Yok,0,1.00
+H00897,18,K,İstanbul,Sabah,Yok,0,1.00
+H00898,53,K,Tekirdağ,Öğleden Sonra,Yok,0,1.00
+H00899,30,K,Antalya,Sabah,Yok,0,1.00
+H00900,44,E,İstanbul,Farketmez,Hipertansiyon,1,1.30
+H00901,86,K,Eskişehir,Farketmez,Hipertansiyon; KOAH,2,2.35
+H00902,18,K,Muğla,Öğleden Sonra,Yok,0,1.00
+H00903,22,E,İzmir,Sabah,Astım,1,1.25
+H00904,90,E,Diyarbakır,Sabah,Koroner Arter Hastalığı,1,2.15
+H00905,38,K,Antalya,Öğleden Sonra,Kronik Böbrek Hastalığı,1,1.55
+H00906,42,E,İstanbul,Öğleden Sonra,Yok,0,1.00
+H00907,43,K,Malatya,Sabah,Yok,0,1.00
+H00908,50,E,Kahramanmaraş,Farketmez,Tip 2 Diyabet,1,1.35
+H00909,56,K,Bursa,Öğleden Sonra,KOAH; Kronik Böbrek Hastalığı,2,2.20
+H00910,71,E,Antalya,Öğleden Sonra,Tip 2 Diyabet; Hipertansiyon,2,2.00
+H00911,32,K,Sakarya,Öğleden Sonra,Yok,0,1.00
+H00912,47,E,İstanbul,Farketmez,Hipertansiyon,1,1.30
+H00913,34,K,Gaziantep,Öğleden Sonra,Yok,0,1.00
+H00914,38,E,Manisa,Sabah,Yok,0,1.00
+H00915,83,E,Adana,Sabah,KOAH,1,2.05
+H00916,35,K,Bursa,Sabah,Hipertansiyon,1,1.30
+H00917,38,E,Konya,Sabah,Migren,1,1.10
+H00918,41,E,Tokat,Öğleden Sonra,Yok,0,1.00
+H00919,50,K,Kayseri,Farketmez,Yok,0,1.00
+H00920,23,K,Ağrı,Sabah,Yok,0,1.00
+H00921,33,E,İstanbul,Sabah,Yok,0,1.00
+H00922,55,K,Kocaeli,Farketmez,Koroner Arter Hastalığı; Migren,2,1.85
+H00923,65,K,Kayseri,Öğleden Sonra,Tip 2 Diyabet,1,1.70
+H00924,48,K,İstanbul,Sabah,Hipertansiyon,1,1.30
+H00925,23,E,Ankara,Sabah,Yok,0,1.00
+H00926,45,E,Burdur,Sabah,Koroner Arter Hastalığı,1,1.60
+H00927,53,K,Hatay,Öğleden Sonra,Yok,0,1.00
+H00928,18,E,Aydın,Farketmez,Yok,0,1.00
+H00929,35,E,Gaziantep,Sabah,Yok,0,1.00
+H00930,47,K,Kocaeli,Sabah,Hipotiroidi,1,1.15
+H00931,60,K,Aksaray,Farketmez,Tip 2 Diyabet; Migren,2,1.60
+H00932,25,K,Kütahya,Sabah,Yok,0,1.00
+H00933,67,E,Osmaniye,Öğleden Sonra,Hipotiroidi,1,1.50
+H00934,33,E,İstanbul,Sabah,Yok,0,1.00
+H00935,60,E,Hatay,Farketmez,KOAH; Hipertansiyon,2,1.95
+H00936,18,E,İstanbul,Sabah,Yok,0,1.00
+H00937,71,K,Adana,Sabah,Koroner Arter Hastalığı; Tip 2 Diyabet,2,2.30
+H00938,63,K,Gaziantep,Öğleden Sonra,Yok,0,1.15
+H00939,60,K,Hatay,Öğleden Sonra,Tip 2 Diyabet,1,1.50
+H00940,43,K,Ankara,Öğleden Sonra,Migren,1,1.10
+H00941,60,E,Kocaeli,Öğleden Sonra,Tip 2 Diyabet,1,1.50
+H00942,44,E,Kayseri,Sabah,Yok,0,1.00
+H00943,67,K,Yalova,Sabah,Tip 2 Diyabet; Migren,2,1.80
+H00944,64,K,İstanbul,Farketmez,Yok,0,1.15
+H00945,25,E,Balıkesir,Öğleden Sonra,Tip 2 Diyabet,1,1.35
+H00946,49,E,İzmir,Farketmez,Yok,0,1.00
+H00947,67,K,İstanbul,Öğleden Sonra,Tip 2 Diyabet,1,1.70
+H00948,28,K,Trabzon,Öğleden Sonra,Yok,0,1.00
+H00949,60,E,Adana,Farketmez,Hipotiroidi,1,1.30
+H00950,51,K,Iğdır,Farketmez,Yok,0,1.00
+H00951,61,K,İstanbul,Farketmez,Kronik Böbrek Hastalığı,1,1.70
+H00952,32,K,İstanbul,Farketmez,Yok,0,1.00
+H00953,40,K,Adana,Sabah,Yok,0,1.00
+H00954,32,E,Sinop,Sabah,Yok,0,1.00
+H00955,65,K,Gaziantep,Öğleden Sonra,Tip 2 Diyabet,1,1.70
+H00956,56,K,İstanbul,Farketmez,KOAH,1,1.65
+H00957,36,K,Ankara,Öğleden Sonra,Kronik Böbrek Hastalığı,1,1.55
+H00958,33,E,Ankara,Öğleden Sonra,Yok,0,1.00
+H00959,39,E,Manisa,Sabah,Astım,1,1.25
+H00960,50,K,İstanbul,Sabah,Yok,0,1.00
+H00961,47,K,Muş,Farketmez,Yok,0,1.00
+H00962,47,E,Trabzon,Farketmez,Tip 2 Diyabet,1,1.35
+H00963,54,E,Hatay,Sabah,Yok,0,1.00
+H00964,71,K,Samsun,Öğleden Sonra,Koroner Arter Hastalığı; Tip 2 Diyabet,2,2.30
+H00965,25,E,Konya,Öğleden Sonra,Yok,0,1.00
+H00966,38,E,Ankara,Farketmez,Yok,0,1.00
+H00967,50,E,İstanbul,Öğleden Sonra,Yok,0,1.00
+H00968,62,K,Ağrı,Sabah,Migren,1,1.25
+H00969,18,E,Ankara,Farketmez,Yok,0,1.00
+H00970,49,K,Bingöl,Öğleden Sonra,Migren,1,1.10
+H00971,54,K,Konya,Sabah,Yok,0,1.00
+H00972,78,E,Ağrı,Farketmez,Koroner Arter Hastalığı; Hipotiroidi,2,2.30
+H00973,59,E,İstanbul,Farketmez,Hipertansiyon,1,1.45
+H00974,28,K,Batman,Sabah,Yok,0,1.00
+H00975,42,E,Samsun,Öğleden Sonra,Tip 2 Diyabet,1,1.35
+H00976,46,K,Kocaeli,Sabah,Yok,0,1.00
+H00977,46,E,Kayseri,Farketmez,Yok,0,1.00
+H00978,38,E,İstanbul,Öğleden Sonra,Yok,0,1.00
+H00979,27,K,Diyarbakır,Öğleden Sonra,Hipertansiyon,1,1.30
+H00980,58,E,İstanbul,Sabah,Hipotiroidi,1,1.30
+H00981,62,E,Samsun,Farketmez,Kronik Böbrek Hastalığı,1,1.70
+H00982,65,E,Konya,Farketmez,Hipertansiyon,1,1.65
+H00983,39,E,Kocaeli,Farketmez,Yok,0,1.00
+H00984,39,K,Yalova,Farketmez,Yok,0,1.00
+H00985,58,E,Konya,Öğleden Sonra,Hipertansiyon; KOAH,2,1.95
+H00986,45,E,İstanbul,Farketmez,Yok,0,1.00
+H00987,41,E,Tokat,Öğleden Sonra,Astım,1,1.25
+H00988,22,K,İstanbul,Sabah,Yok,0,1.00
+H00989,43,K,Burdur,Sabah,Yok,0,1.00
+H00990,51,E,Kocaeli,Sabah,Yok,0,1.00
+H00991,61,E,Bursa,Farketmez,KOAH; Koroner Arter Hastalığı,2,2.25
+H00992,25,K,Hatay,Öğleden Sonra,Yok,0,1.00
+H00993,74,K,Manisa,Farketmez,Hipertansiyon; Migren,2,1.75
+H00994,68,E,Bursa,Farketmez,Koroner Arter Hastalığı,1,1.95
+H00995,41,E,Mersin,Farketmez,Tip 2 Diyabet,1,1.35
+H00996,71,E,Batman,Sabah,Kronik Böbrek Hastalığı; Koroner Arter Hastalığı,2,2.50
+H00997,60,E,Samsun,Farketmez,Yok,0,1.15
+H00998,48,E,Manisa,Farketmez,Migren; KOAH,2,1.60
+H00999,46,K,Elazığ,Sabah,Yok,0,1.00
+H01000,36,K,Bingöl,Sabah,Yok,0,1.00

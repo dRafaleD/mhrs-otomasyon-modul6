@@ -1,0 +1,13 @@
+﻿poliklinik_id,poliklinik,blok_kat,calisma_gunleri,hafta_sonu_acik_mi,sabah_baslangic,sabah_bitis,ogle_arasi,ogleden_sonra_baslangic,ogleden_sonra_bitis,gunluk_slot_sayisi,doktor_sayisi,aktif_mi
+P001,Dahiliye,A Blok - 1. Kat,Pazartesi - Cuma,0,09:00,12:00,12:00 - 13:30,13:30,17:00,8,2,1
+P002,Kardiyoloji,A Blok - 2. Kat,Pazartesi - Cuma,0,09:00,12:00,12:00 - 13:30,13:30,17:00,8,2,1
+P003,Gastroenteroloji,A Blok - 3. Kat,Pazartesi - Cuma,0,09:00,12:00,12:00 - 13:30,13:30,17:00,8,2,1
+P004,Göz Hastalıkları,B Blok - 1. Kat,Pazartesi - Cuma,0,09:00,12:00,12:00 - 13:30,13:30,17:00,8,2,1
+P005,Kulak Burun Boğaz,B Blok - 2. Kat,Pazartesi - Cuma,0,09:00,12:00,12:00 - 13:30,13:30,17:00,8,2,1
+P006,Ortopedi,C Blok - Zemin Kat,Pazartesi - Cuma,0,09:00,12:00,12:00 - 13:30,13:30,17:00,8,2,1
+P007,Nöroloji,C Blok - 1. Kat,Pazartesi - Cuma,0,09:00,12:00,12:00 - 13:30,13:30,17:00,8,2,1
+P008,Dermatoloji,B Blok - 3. Kat,Pazartesi - Cuma,0,09:00,12:00,12:00 - 13:30,13:30,17:00,8,2,1
+P009,Göğüs Hastalıkları,C Blok - 2. Kat,Pazartesi - Cuma,0,09:00,12:00,12:00 - 13:30,13:30,17:00,8,2,1
+P010,Üroloji,D Blok - 1. Kat,Pazartesi - Cuma,0,09:00,12:00,12:00 - 13:30,13:30,17:00,8,2,1
+P011,Kadın Hastalıkları ve Doğum,D Blok - 2. Kat,Pazartesi - Cuma,0,09:00,12:00,12:00 - 13:30,13:30,17:00,8,2,1
+P012,Psikiyatri,D Blok - 3. Kat,Pazartesi - Cuma,0,09:00,12:00,12:00 - 13:30,13:30,17:00,8,2,1

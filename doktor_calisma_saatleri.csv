@@ -1,0 +1,1345 @@
+﻿calisma_id,poliklinik_id,poliklinik,doktor_id,doktor,gun_no,gun_adi,vardiya_turu,zaman_dilimi,saat,slot_suresi_dk,aktif_mi
+CS0001,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,1,Pazartesi,Normal Poliklinik,Sabah,09:00,30,1
+CS0002,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,1,Pazartesi,Normal Poliklinik,Sabah,09:30,30,1
+CS0003,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,1,Pazartesi,Normal Poliklinik,Sabah,10:30,30,1
+CS0004,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,1,Pazartesi,Normal Poliklinik,Sabah,11:30,30,1
+CS0005,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0006,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0007,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0008,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0009,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,2,Salı,Normal Poliklinik,Sabah,09:00,30,1
+CS0010,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,2,Salı,Normal Poliklinik,Sabah,09:30,30,1
+CS0011,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,2,Salı,Normal Poliklinik,Sabah,10:30,30,1
+CS0012,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,2,Salı,Normal Poliklinik,Sabah,11:30,30,1
+CS0013,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,2,Salı,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0014,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,2,Salı,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0015,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,2,Salı,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0016,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,2,Salı,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0017,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,3,Çarşamba,Normal Poliklinik,Sabah,09:00,30,1
+CS0018,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,3,Çarşamba,Normal Poliklinik,Sabah,09:30,30,1
+CS0019,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,3,Çarşamba,Normal Poliklinik,Sabah,10:30,30,1
+CS0020,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,3,Çarşamba,Normal Poliklinik,Sabah,11:30,30,1
+CS0021,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0022,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0023,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0024,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0025,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,4,Perşembe,Normal Poliklinik,Sabah,09:00,30,1
+CS0026,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,4,Perşembe,Normal Poliklinik,Sabah,09:30,30,1
+CS0027,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,4,Perşembe,Normal Poliklinik,Sabah,10:30,30,1
+CS0028,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,4,Perşembe,Normal Poliklinik,Sabah,11:30,30,1
+CS0029,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,4,Perşembe,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0030,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,4,Perşembe,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0031,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,4,Perşembe,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0032,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,4,Perşembe,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0033,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,5,Cuma,Normal Poliklinik,Sabah,09:00,30,1
+CS0034,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,5,Cuma,Normal Poliklinik,Sabah,09:30,30,1
+CS0035,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,5,Cuma,Normal Poliklinik,Sabah,10:30,30,1
+CS0036,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,5,Cuma,Normal Poliklinik,Sabah,11:30,30,1
+CS0037,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,5,Cuma,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0038,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,5,Cuma,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0039,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,5,Cuma,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0040,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,5,Cuma,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0041,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0042,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0043,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0044,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0045,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0046,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0047,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0048,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0049,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0050,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0051,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,7,Pazar,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0052,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,7,Pazar,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0053,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0054,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0055,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0056,P001,Dahiliye,D001,Dr. Ahmet Yılmaz,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0057,P001,Dahiliye,D002,Dr. Elif Kaya,1,Pazartesi,Normal Poliklinik,Sabah,09:00,30,1
+CS0058,P001,Dahiliye,D002,Dr. Elif Kaya,1,Pazartesi,Normal Poliklinik,Sabah,09:30,30,1
+CS0059,P001,Dahiliye,D002,Dr. Elif Kaya,1,Pazartesi,Normal Poliklinik,Sabah,10:30,30,1
+CS0060,P001,Dahiliye,D002,Dr. Elif Kaya,1,Pazartesi,Normal Poliklinik,Sabah,11:30,30,1
+CS0061,P001,Dahiliye,D002,Dr. Elif Kaya,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0062,P001,Dahiliye,D002,Dr. Elif Kaya,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0063,P001,Dahiliye,D002,Dr. Elif Kaya,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0064,P001,Dahiliye,D002,Dr. Elif Kaya,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0065,P001,Dahiliye,D002,Dr. Elif Kaya,2,Salı,Normal Poliklinik,Sabah,09:00,30,1
+CS0066,P001,Dahiliye,D002,Dr. Elif Kaya,2,Salı,Normal Poliklinik,Sabah,09:30,30,1
+CS0067,P001,Dahiliye,D002,Dr. Elif Kaya,2,Salı,Normal Poliklinik,Sabah,10:30,30,1
+CS0068,P001,Dahiliye,D002,Dr. Elif Kaya,2,Salı,Normal Poliklinik,Sabah,11:30,30,1
+CS0069,P001,Dahiliye,D002,Dr. Elif Kaya,2,Salı,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0070,P001,Dahiliye,D002,Dr. Elif Kaya,2,Salı,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0071,P001,Dahiliye,D002,Dr. Elif Kaya,2,Salı,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0072,P001,Dahiliye,D002,Dr. Elif Kaya,2,Salı,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0073,P001,Dahiliye,D002,Dr. Elif Kaya,3,Çarşamba,Normal Poliklinik,Sabah,09:00,30,1
+CS0074,P001,Dahiliye,D002,Dr. Elif Kaya,3,Çarşamba,Normal Poliklinik,Sabah,09:30,30,1
+CS0075,P001,Dahiliye,D002,Dr. Elif Kaya,3,Çarşamba,Normal Poliklinik,Sabah,10:30,30,1
+CS0076,P001,Dahiliye,D002,Dr. Elif Kaya,3,Çarşamba,Normal Poliklinik,Sabah,11:30,30,1
+CS0077,P001,Dahiliye,D002,Dr. Elif Kaya,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0078,P001,Dahiliye,D002,Dr. Elif Kaya,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0079,P001,Dahiliye,D002,Dr. Elif Kaya,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0080,P001,Dahiliye,D002,Dr. Elif Kaya,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0081,P001,Dahiliye,D002,Dr. Elif Kaya,4,Perşembe,Normal Poliklinik,Sabah,09:00,30,1
+CS0082,P001,Dahiliye,D002,Dr. Elif Kaya,4,Perşembe,Normal Poliklinik,Sabah,09:30,30,1
+CS0083,P001,Dahiliye,D002,Dr. Elif Kaya,4,Perşembe,Normal Poliklinik,Sabah,10:30,30,1
+CS0084,P001,Dahiliye,D002,Dr. Elif Kaya,4,Perşembe,Normal Poliklinik,Sabah,11:30,30,1
+CS0085,P001,Dahiliye,D002,Dr. Elif Kaya,4,Perşembe,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0086,P001,Dahiliye,D002,Dr. Elif Kaya,4,Perşembe,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0087,P001,Dahiliye,D002,Dr. Elif Kaya,4,Perşembe,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0088,P001,Dahiliye,D002,Dr. Elif Kaya,4,Perşembe,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0089,P001,Dahiliye,D002,Dr. Elif Kaya,5,Cuma,Normal Poliklinik,Sabah,09:00,30,1
+CS0090,P001,Dahiliye,D002,Dr. Elif Kaya,5,Cuma,Normal Poliklinik,Sabah,09:30,30,1
+CS0091,P001,Dahiliye,D002,Dr. Elif Kaya,5,Cuma,Normal Poliklinik,Sabah,10:30,30,1
+CS0092,P001,Dahiliye,D002,Dr. Elif Kaya,5,Cuma,Normal Poliklinik,Sabah,11:30,30,1
+CS0093,P001,Dahiliye,D002,Dr. Elif Kaya,5,Cuma,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0094,P001,Dahiliye,D002,Dr. Elif Kaya,5,Cuma,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0095,P001,Dahiliye,D002,Dr. Elif Kaya,5,Cuma,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0096,P001,Dahiliye,D002,Dr. Elif Kaya,5,Cuma,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0097,P001,Dahiliye,D002,Dr. Elif Kaya,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0098,P001,Dahiliye,D002,Dr. Elif Kaya,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0099,P001,Dahiliye,D002,Dr. Elif Kaya,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0100,P001,Dahiliye,D002,Dr. Elif Kaya,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0101,P001,Dahiliye,D002,Dr. Elif Kaya,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0102,P001,Dahiliye,D002,Dr. Elif Kaya,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0103,P001,Dahiliye,D002,Dr. Elif Kaya,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0104,P001,Dahiliye,D002,Dr. Elif Kaya,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0105,P001,Dahiliye,D002,Dr. Elif Kaya,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0106,P001,Dahiliye,D002,Dr. Elif Kaya,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0107,P001,Dahiliye,D002,Dr. Elif Kaya,7,Pazar,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0108,P001,Dahiliye,D002,Dr. Elif Kaya,7,Pazar,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0109,P001,Dahiliye,D002,Dr. Elif Kaya,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0110,P001,Dahiliye,D002,Dr. Elif Kaya,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0111,P001,Dahiliye,D002,Dr. Elif Kaya,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0112,P001,Dahiliye,D002,Dr. Elif Kaya,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0113,P002,Kardiyoloji,D003,Dr. Mehmet Demir,1,Pazartesi,Normal Poliklinik,Sabah,09:00,30,1
+CS0114,P002,Kardiyoloji,D003,Dr. Mehmet Demir,1,Pazartesi,Normal Poliklinik,Sabah,09:30,30,1
+CS0115,P002,Kardiyoloji,D003,Dr. Mehmet Demir,1,Pazartesi,Normal Poliklinik,Sabah,10:30,30,1
+CS0116,P002,Kardiyoloji,D003,Dr. Mehmet Demir,1,Pazartesi,Normal Poliklinik,Sabah,11:30,30,1
+CS0117,P002,Kardiyoloji,D003,Dr. Mehmet Demir,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0118,P002,Kardiyoloji,D003,Dr. Mehmet Demir,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0119,P002,Kardiyoloji,D003,Dr. Mehmet Demir,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0120,P002,Kardiyoloji,D003,Dr. Mehmet Demir,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0121,P002,Kardiyoloji,D003,Dr. Mehmet Demir,2,Salı,Normal Poliklinik,Sabah,09:00,30,1
+CS0122,P002,Kardiyoloji,D003,Dr. Mehmet Demir,2,Salı,Normal Poliklinik,Sabah,09:30,30,1
+CS0123,P002,Kardiyoloji,D003,Dr. Mehmet Demir,2,Salı,Normal Poliklinik,Sabah,10:30,30,1
+CS0124,P002,Kardiyoloji,D003,Dr. Mehmet Demir,2,Salı,Normal Poliklinik,Sabah,11:30,30,1
+CS0125,P002,Kardiyoloji,D003,Dr. Mehmet Demir,2,Salı,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0126,P002,Kardiyoloji,D003,Dr. Mehmet Demir,2,Salı,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0127,P002,Kardiyoloji,D003,Dr. Mehmet Demir,2,Salı,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0128,P002,Kardiyoloji,D003,Dr. Mehmet Demir,2,Salı,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0129,P002,Kardiyoloji,D003,Dr. Mehmet Demir,3,Çarşamba,Normal Poliklinik,Sabah,09:00,30,1
+CS0130,P002,Kardiyoloji,D003,Dr. Mehmet Demir,3,Çarşamba,Normal Poliklinik,Sabah,09:30,30,1
+CS0131,P002,Kardiyoloji,D003,Dr. Mehmet Demir,3,Çarşamba,Normal Poliklinik,Sabah,10:30,30,1
+CS0132,P002,Kardiyoloji,D003,Dr. Mehmet Demir,3,Çarşamba,Normal Poliklinik,Sabah,11:30,30,1
+CS0133,P002,Kardiyoloji,D003,Dr. Mehmet Demir,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0134,P002,Kardiyoloji,D003,Dr. Mehmet Demir,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0135,P002,Kardiyoloji,D003,Dr. Mehmet Demir,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0136,P002,Kardiyoloji,D003,Dr. Mehmet Demir,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0137,P002,Kardiyoloji,D003,Dr. Mehmet Demir,4,Perşembe,Normal Poliklinik,Sabah,09:00,30,1
+CS0138,P002,Kardiyoloji,D003,Dr. Mehmet Demir,4,Perşembe,Normal Poliklinik,Sabah,09:30,30,1
+CS0139,P002,Kardiyoloji,D003,Dr. Mehmet Demir,4,Perşembe,Normal Poliklinik,Sabah,10:30,30,1
+CS0140,P002,Kardiyoloji,D003,Dr. Mehmet Demir,4,Perşembe,Normal Poliklinik,Sabah,11:30,30,1
+CS0141,P002,Kardiyoloji,D003,Dr. Mehmet Demir,4,Perşembe,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0142,P002,Kardiyoloji,D003,Dr. Mehmet Demir,4,Perşembe,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0143,P002,Kardiyoloji,D003,Dr. Mehmet Demir,4,Perşembe,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0144,P002,Kardiyoloji,D003,Dr. Mehmet Demir,4,Perşembe,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0145,P002,Kardiyoloji,D003,Dr. Mehmet Demir,5,Cuma,Normal Poliklinik,Sabah,09:00,30,1
+CS0146,P002,Kardiyoloji,D003,Dr. Mehmet Demir,5,Cuma,Normal Poliklinik,Sabah,09:30,30,1
+CS0147,P002,Kardiyoloji,D003,Dr. Mehmet Demir,5,Cuma,Normal Poliklinik,Sabah,10:30,30,1
+CS0148,P002,Kardiyoloji,D003,Dr. Mehmet Demir,5,Cuma,Normal Poliklinik,Sabah,11:30,30,1
+CS0149,P002,Kardiyoloji,D003,Dr. Mehmet Demir,5,Cuma,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0150,P002,Kardiyoloji,D003,Dr. Mehmet Demir,5,Cuma,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0151,P002,Kardiyoloji,D003,Dr. Mehmet Demir,5,Cuma,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0152,P002,Kardiyoloji,D003,Dr. Mehmet Demir,5,Cuma,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0153,P002,Kardiyoloji,D003,Dr. Mehmet Demir,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0154,P002,Kardiyoloji,D003,Dr. Mehmet Demir,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0155,P002,Kardiyoloji,D003,Dr. Mehmet Demir,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0156,P002,Kardiyoloji,D003,Dr. Mehmet Demir,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0157,P002,Kardiyoloji,D003,Dr. Mehmet Demir,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0158,P002,Kardiyoloji,D003,Dr. Mehmet Demir,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0159,P002,Kardiyoloji,D003,Dr. Mehmet Demir,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0160,P002,Kardiyoloji,D003,Dr. Mehmet Demir,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0161,P002,Kardiyoloji,D003,Dr. Mehmet Demir,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0162,P002,Kardiyoloji,D003,Dr. Mehmet Demir,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0163,P002,Kardiyoloji,D003,Dr. Mehmet Demir,7,Pazar,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0164,P002,Kardiyoloji,D003,Dr. Mehmet Demir,7,Pazar,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0165,P002,Kardiyoloji,D003,Dr. Mehmet Demir,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0166,P002,Kardiyoloji,D003,Dr. Mehmet Demir,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0167,P002,Kardiyoloji,D003,Dr. Mehmet Demir,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0168,P002,Kardiyoloji,D003,Dr. Mehmet Demir,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0169,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,1,Pazartesi,Normal Poliklinik,Sabah,09:00,30,1
+CS0170,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,1,Pazartesi,Normal Poliklinik,Sabah,09:30,30,1
+CS0171,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,1,Pazartesi,Normal Poliklinik,Sabah,10:30,30,1
+CS0172,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,1,Pazartesi,Normal Poliklinik,Sabah,11:30,30,1
+CS0173,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0174,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0175,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0176,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0177,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,2,Salı,Normal Poliklinik,Sabah,09:00,30,1
+CS0178,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,2,Salı,Normal Poliklinik,Sabah,09:30,30,1
+CS0179,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,2,Salı,Normal Poliklinik,Sabah,10:30,30,1
+CS0180,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,2,Salı,Normal Poliklinik,Sabah,11:30,30,1
+CS0181,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,2,Salı,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0182,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,2,Salı,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0183,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,2,Salı,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0184,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,2,Salı,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0185,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,3,Çarşamba,Normal Poliklinik,Sabah,09:00,30,1
+CS0186,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,3,Çarşamba,Normal Poliklinik,Sabah,09:30,30,1
+CS0187,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,3,Çarşamba,Normal Poliklinik,Sabah,10:30,30,1
+CS0188,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,3,Çarşamba,Normal Poliklinik,Sabah,11:30,30,1
+CS0189,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0190,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0191,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0192,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0193,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,4,Perşembe,Normal Poliklinik,Sabah,09:00,30,1
+CS0194,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,4,Perşembe,Normal Poliklinik,Sabah,09:30,30,1
+CS0195,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,4,Perşembe,Normal Poliklinik,Sabah,10:30,30,1
+CS0196,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,4,Perşembe,Normal Poliklinik,Sabah,11:30,30,1
+CS0197,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,4,Perşembe,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0198,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,4,Perşembe,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0199,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,4,Perşembe,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0200,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,4,Perşembe,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0201,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,5,Cuma,Normal Poliklinik,Sabah,09:00,30,1
+CS0202,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,5,Cuma,Normal Poliklinik,Sabah,09:30,30,1
+CS0203,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,5,Cuma,Normal Poliklinik,Sabah,10:30,30,1
+CS0204,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,5,Cuma,Normal Poliklinik,Sabah,11:30,30,1
+CS0205,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,5,Cuma,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0206,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,5,Cuma,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0207,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,5,Cuma,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0208,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,5,Cuma,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0209,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0210,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0211,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0212,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0213,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0214,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0215,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0216,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0217,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0218,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0219,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,7,Pazar,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0220,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,7,Pazar,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0221,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0222,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0223,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0224,P002,Kardiyoloji,D004,Dr. Zeynep Çelik,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0225,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,1,Pazartesi,Normal Poliklinik,Sabah,09:00,30,1
+CS0226,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,1,Pazartesi,Normal Poliklinik,Sabah,09:30,30,1
+CS0227,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,1,Pazartesi,Normal Poliklinik,Sabah,10:30,30,1
+CS0228,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,1,Pazartesi,Normal Poliklinik,Sabah,11:30,30,1
+CS0229,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0230,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0231,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0232,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0233,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,2,Salı,Normal Poliklinik,Sabah,09:00,30,1
+CS0234,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,2,Salı,Normal Poliklinik,Sabah,09:30,30,1
+CS0235,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,2,Salı,Normal Poliklinik,Sabah,10:30,30,1
+CS0236,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,2,Salı,Normal Poliklinik,Sabah,11:30,30,1
+CS0237,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,2,Salı,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0238,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,2,Salı,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0239,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,2,Salı,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0240,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,2,Salı,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0241,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,3,Çarşamba,Normal Poliklinik,Sabah,09:00,30,1
+CS0242,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,3,Çarşamba,Normal Poliklinik,Sabah,09:30,30,1
+CS0243,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,3,Çarşamba,Normal Poliklinik,Sabah,10:30,30,1
+CS0244,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,3,Çarşamba,Normal Poliklinik,Sabah,11:30,30,1
+CS0245,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0246,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0247,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0248,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0249,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,4,Perşembe,Normal Poliklinik,Sabah,09:00,30,1
+CS0250,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,4,Perşembe,Normal Poliklinik,Sabah,09:30,30,1
+CS0251,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,4,Perşembe,Normal Poliklinik,Sabah,10:30,30,1
+CS0252,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,4,Perşembe,Normal Poliklinik,Sabah,11:30,30,1
+CS0253,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,4,Perşembe,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0254,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,4,Perşembe,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0255,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,4,Perşembe,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0256,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,4,Perşembe,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0257,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,5,Cuma,Normal Poliklinik,Sabah,09:00,30,1
+CS0258,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,5,Cuma,Normal Poliklinik,Sabah,09:30,30,1
+CS0259,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,5,Cuma,Normal Poliklinik,Sabah,10:30,30,1
+CS0260,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,5,Cuma,Normal Poliklinik,Sabah,11:30,30,1
+CS0261,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,5,Cuma,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0262,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,5,Cuma,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0263,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,5,Cuma,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0264,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,5,Cuma,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0265,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0266,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0267,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0268,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0269,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0270,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0271,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0272,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0273,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0274,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0275,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,7,Pazar,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0276,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,7,Pazar,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0277,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0278,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0279,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0280,P003,Gastroenteroloji,D005,Dr. Kemal Öztürk,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0281,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,1,Pazartesi,Normal Poliklinik,Sabah,09:00,30,1
+CS0282,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,1,Pazartesi,Normal Poliklinik,Sabah,09:30,30,1
+CS0283,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,1,Pazartesi,Normal Poliklinik,Sabah,10:30,30,1
+CS0284,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,1,Pazartesi,Normal Poliklinik,Sabah,11:30,30,1
+CS0285,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0286,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0287,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0288,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0289,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,2,Salı,Normal Poliklinik,Sabah,09:00,30,1
+CS0290,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,2,Salı,Normal Poliklinik,Sabah,09:30,30,1
+CS0291,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,2,Salı,Normal Poliklinik,Sabah,10:30,30,1
+CS0292,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,2,Salı,Normal Poliklinik,Sabah,11:30,30,1
+CS0293,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,2,Salı,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0294,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,2,Salı,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0295,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,2,Salı,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0296,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,2,Salı,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0297,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,3,Çarşamba,Normal Poliklinik,Sabah,09:00,30,1
+CS0298,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,3,Çarşamba,Normal Poliklinik,Sabah,09:30,30,1
+CS0299,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,3,Çarşamba,Normal Poliklinik,Sabah,10:30,30,1
+CS0300,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,3,Çarşamba,Normal Poliklinik,Sabah,11:30,30,1
+CS0301,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0302,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0303,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0304,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0305,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,4,Perşembe,Normal Poliklinik,Sabah,09:00,30,1
+CS0306,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,4,Perşembe,Normal Poliklinik,Sabah,09:30,30,1
+CS0307,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,4,Perşembe,Normal Poliklinik,Sabah,10:30,30,1
+CS0308,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,4,Perşembe,Normal Poliklinik,Sabah,11:30,30,1
+CS0309,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,4,Perşembe,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0310,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,4,Perşembe,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0311,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,4,Perşembe,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0312,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,4,Perşembe,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0313,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,5,Cuma,Normal Poliklinik,Sabah,09:00,30,1
+CS0314,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,5,Cuma,Normal Poliklinik,Sabah,09:30,30,1
+CS0315,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,5,Cuma,Normal Poliklinik,Sabah,10:30,30,1
+CS0316,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,5,Cuma,Normal Poliklinik,Sabah,11:30,30,1
+CS0317,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,5,Cuma,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0318,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,5,Cuma,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0319,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,5,Cuma,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0320,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,5,Cuma,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0321,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0322,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0323,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0324,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0325,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0326,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0327,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0328,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0329,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0330,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0331,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,7,Pazar,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0332,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,7,Pazar,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0333,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0334,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0335,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0336,P003,Gastroenteroloji,D006,Dr. Seda Aksoy,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0337,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,1,Pazartesi,Normal Poliklinik,Sabah,09:00,30,1
+CS0338,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,1,Pazartesi,Normal Poliklinik,Sabah,09:30,30,1
+CS0339,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,1,Pazartesi,Normal Poliklinik,Sabah,10:30,30,1
+CS0340,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,1,Pazartesi,Normal Poliklinik,Sabah,11:30,30,1
+CS0341,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0342,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0343,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0344,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0345,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,2,Salı,Normal Poliklinik,Sabah,09:00,30,1
+CS0346,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,2,Salı,Normal Poliklinik,Sabah,09:30,30,1
+CS0347,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,2,Salı,Normal Poliklinik,Sabah,10:30,30,1
+CS0348,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,2,Salı,Normal Poliklinik,Sabah,11:30,30,1
+CS0349,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,2,Salı,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0350,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,2,Salı,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0351,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,2,Salı,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0352,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,2,Salı,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0353,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,3,Çarşamba,Normal Poliklinik,Sabah,09:00,30,1
+CS0354,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,3,Çarşamba,Normal Poliklinik,Sabah,09:30,30,1
+CS0355,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,3,Çarşamba,Normal Poliklinik,Sabah,10:30,30,1
+CS0356,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,3,Çarşamba,Normal Poliklinik,Sabah,11:30,30,1
+CS0357,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0358,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0359,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0360,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0361,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,4,Perşembe,Normal Poliklinik,Sabah,09:00,30,1
+CS0362,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,4,Perşembe,Normal Poliklinik,Sabah,09:30,30,1
+CS0363,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,4,Perşembe,Normal Poliklinik,Sabah,10:30,30,1
+CS0364,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,4,Perşembe,Normal Poliklinik,Sabah,11:30,30,1
+CS0365,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,4,Perşembe,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0366,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,4,Perşembe,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0367,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,4,Perşembe,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0368,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,4,Perşembe,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0369,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,5,Cuma,Normal Poliklinik,Sabah,09:00,30,1
+CS0370,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,5,Cuma,Normal Poliklinik,Sabah,09:30,30,1
+CS0371,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,5,Cuma,Normal Poliklinik,Sabah,10:30,30,1
+CS0372,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,5,Cuma,Normal Poliklinik,Sabah,11:30,30,1
+CS0373,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,5,Cuma,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0374,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,5,Cuma,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0375,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,5,Cuma,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0376,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,5,Cuma,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0377,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0378,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0379,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0380,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0381,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0382,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0383,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0384,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0385,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0386,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0387,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,7,Pazar,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0388,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,7,Pazar,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0389,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0390,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0391,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0392,P004,Göz Hastalıkları,D007,Dr. Canan Aydın,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0393,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,1,Pazartesi,Normal Poliklinik,Sabah,09:00,30,1
+CS0394,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,1,Pazartesi,Normal Poliklinik,Sabah,09:30,30,1
+CS0395,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,1,Pazartesi,Normal Poliklinik,Sabah,10:30,30,1
+CS0396,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,1,Pazartesi,Normal Poliklinik,Sabah,11:30,30,1
+CS0397,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0398,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0399,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0400,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0401,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,2,Salı,Normal Poliklinik,Sabah,09:00,30,1
+CS0402,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,2,Salı,Normal Poliklinik,Sabah,09:30,30,1
+CS0403,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,2,Salı,Normal Poliklinik,Sabah,10:30,30,1
+CS0404,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,2,Salı,Normal Poliklinik,Sabah,11:30,30,1
+CS0405,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,2,Salı,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0406,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,2,Salı,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0407,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,2,Salı,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0408,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,2,Salı,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0409,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,3,Çarşamba,Normal Poliklinik,Sabah,09:00,30,1
+CS0410,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,3,Çarşamba,Normal Poliklinik,Sabah,09:30,30,1
+CS0411,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,3,Çarşamba,Normal Poliklinik,Sabah,10:30,30,1
+CS0412,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,3,Çarşamba,Normal Poliklinik,Sabah,11:30,30,1
+CS0413,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0414,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0415,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0416,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0417,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,4,Perşembe,Normal Poliklinik,Sabah,09:00,30,1
+CS0418,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,4,Perşembe,Normal Poliklinik,Sabah,09:30,30,1
+CS0419,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,4,Perşembe,Normal Poliklinik,Sabah,10:30,30,1
+CS0420,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,4,Perşembe,Normal Poliklinik,Sabah,11:30,30,1
+CS0421,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,4,Perşembe,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0422,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,4,Perşembe,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0423,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,4,Perşembe,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0424,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,4,Perşembe,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0425,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,5,Cuma,Normal Poliklinik,Sabah,09:00,30,1
+CS0426,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,5,Cuma,Normal Poliklinik,Sabah,09:30,30,1
+CS0427,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,5,Cuma,Normal Poliklinik,Sabah,10:30,30,1
+CS0428,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,5,Cuma,Normal Poliklinik,Sabah,11:30,30,1
+CS0429,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,5,Cuma,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0430,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,5,Cuma,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0431,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,5,Cuma,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0432,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,5,Cuma,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0433,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0434,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0435,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0436,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0437,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0438,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0439,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0440,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0441,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0442,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0443,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,7,Pazar,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0444,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,7,Pazar,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0445,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0446,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0447,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0448,P004,Göz Hastalıkları,D008,Dr. Burak Şahin,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0449,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,1,Pazartesi,Normal Poliklinik,Sabah,09:00,30,1
+CS0450,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,1,Pazartesi,Normal Poliklinik,Sabah,09:30,30,1
+CS0451,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,1,Pazartesi,Normal Poliklinik,Sabah,10:30,30,1
+CS0452,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,1,Pazartesi,Normal Poliklinik,Sabah,11:30,30,1
+CS0453,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0454,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0455,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0456,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0457,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,2,Salı,Normal Poliklinik,Sabah,09:00,30,1
+CS0458,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,2,Salı,Normal Poliklinik,Sabah,09:30,30,1
+CS0459,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,2,Salı,Normal Poliklinik,Sabah,10:30,30,1
+CS0460,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,2,Salı,Normal Poliklinik,Sabah,11:30,30,1
+CS0461,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,2,Salı,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0462,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,2,Salı,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0463,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,2,Salı,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0464,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,2,Salı,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0465,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,3,Çarşamba,Normal Poliklinik,Sabah,09:00,30,1
+CS0466,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,3,Çarşamba,Normal Poliklinik,Sabah,09:30,30,1
+CS0467,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,3,Çarşamba,Normal Poliklinik,Sabah,10:30,30,1
+CS0468,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,3,Çarşamba,Normal Poliklinik,Sabah,11:30,30,1
+CS0469,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0470,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0471,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0472,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0473,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,4,Perşembe,Normal Poliklinik,Sabah,09:00,30,1
+CS0474,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,4,Perşembe,Normal Poliklinik,Sabah,09:30,30,1
+CS0475,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,4,Perşembe,Normal Poliklinik,Sabah,10:30,30,1
+CS0476,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,4,Perşembe,Normal Poliklinik,Sabah,11:30,30,1
+CS0477,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,4,Perşembe,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0478,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,4,Perşembe,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0479,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,4,Perşembe,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0480,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,4,Perşembe,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0481,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,5,Cuma,Normal Poliklinik,Sabah,09:00,30,1
+CS0482,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,5,Cuma,Normal Poliklinik,Sabah,09:30,30,1
+CS0483,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,5,Cuma,Normal Poliklinik,Sabah,10:30,30,1
+CS0484,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,5,Cuma,Normal Poliklinik,Sabah,11:30,30,1
+CS0485,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,5,Cuma,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0486,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,5,Cuma,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0487,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,5,Cuma,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0488,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,5,Cuma,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0489,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0490,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0491,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0492,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0493,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0494,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0495,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0496,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0497,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0498,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0499,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,7,Pazar,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0500,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,7,Pazar,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0501,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0502,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0503,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0504,P005,Kulak Burun Boğaz,D009,Dr. Selin Arslan,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0505,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,1,Pazartesi,Normal Poliklinik,Sabah,09:00,30,1
+CS0506,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,1,Pazartesi,Normal Poliklinik,Sabah,09:30,30,1
+CS0507,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,1,Pazartesi,Normal Poliklinik,Sabah,10:30,30,1
+CS0508,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,1,Pazartesi,Normal Poliklinik,Sabah,11:30,30,1
+CS0509,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0510,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0511,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0512,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0513,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,2,Salı,Normal Poliklinik,Sabah,09:00,30,1
+CS0514,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,2,Salı,Normal Poliklinik,Sabah,09:30,30,1
+CS0515,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,2,Salı,Normal Poliklinik,Sabah,10:30,30,1
+CS0516,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,2,Salı,Normal Poliklinik,Sabah,11:30,30,1
+CS0517,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,2,Salı,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0518,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,2,Salı,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0519,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,2,Salı,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0520,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,2,Salı,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0521,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,3,Çarşamba,Normal Poliklinik,Sabah,09:00,30,1
+CS0522,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,3,Çarşamba,Normal Poliklinik,Sabah,09:30,30,1
+CS0523,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,3,Çarşamba,Normal Poliklinik,Sabah,10:30,30,1
+CS0524,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,3,Çarşamba,Normal Poliklinik,Sabah,11:30,30,1
+CS0525,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0526,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0527,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0528,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0529,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,4,Perşembe,Normal Poliklinik,Sabah,09:00,30,1
+CS0530,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,4,Perşembe,Normal Poliklinik,Sabah,09:30,30,1
+CS0531,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,4,Perşembe,Normal Poliklinik,Sabah,10:30,30,1
+CS0532,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,4,Perşembe,Normal Poliklinik,Sabah,11:30,30,1
+CS0533,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,4,Perşembe,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0534,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,4,Perşembe,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0535,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,4,Perşembe,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0536,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,4,Perşembe,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0537,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,5,Cuma,Normal Poliklinik,Sabah,09:00,30,1
+CS0538,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,5,Cuma,Normal Poliklinik,Sabah,09:30,30,1
+CS0539,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,5,Cuma,Normal Poliklinik,Sabah,10:30,30,1
+CS0540,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,5,Cuma,Normal Poliklinik,Sabah,11:30,30,1
+CS0541,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,5,Cuma,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0542,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,5,Cuma,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0543,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,5,Cuma,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0544,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,5,Cuma,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0545,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0546,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0547,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0548,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0549,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0550,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0551,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0552,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0553,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0554,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0555,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,7,Pazar,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0556,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,7,Pazar,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0557,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0558,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0559,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0560,P005,Kulak Burun Boğaz,D010,Dr. Emre Koç,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0561,P006,Ortopedi,D011,Dr. Hakan Yıldız,1,Pazartesi,Normal Poliklinik,Sabah,09:00,30,1
+CS0562,P006,Ortopedi,D011,Dr. Hakan Yıldız,1,Pazartesi,Normal Poliklinik,Sabah,09:30,30,1
+CS0563,P006,Ortopedi,D011,Dr. Hakan Yıldız,1,Pazartesi,Normal Poliklinik,Sabah,10:30,30,1
+CS0564,P006,Ortopedi,D011,Dr. Hakan Yıldız,1,Pazartesi,Normal Poliklinik,Sabah,11:30,30,1
+CS0565,P006,Ortopedi,D011,Dr. Hakan Yıldız,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0566,P006,Ortopedi,D011,Dr. Hakan Yıldız,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0567,P006,Ortopedi,D011,Dr. Hakan Yıldız,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0568,P006,Ortopedi,D011,Dr. Hakan Yıldız,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0569,P006,Ortopedi,D011,Dr. Hakan Yıldız,2,Salı,Normal Poliklinik,Sabah,09:00,30,1
+CS0570,P006,Ortopedi,D011,Dr. Hakan Yıldız,2,Salı,Normal Poliklinik,Sabah,09:30,30,1
+CS0571,P006,Ortopedi,D011,Dr. Hakan Yıldız,2,Salı,Normal Poliklinik,Sabah,10:30,30,1
+CS0572,P006,Ortopedi,D011,Dr. Hakan Yıldız,2,Salı,Normal Poliklinik,Sabah,11:30,30,1
+CS0573,P006,Ortopedi,D011,Dr. Hakan Yıldız,2,Salı,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0574,P006,Ortopedi,D011,Dr. Hakan Yıldız,2,Salı,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0575,P006,Ortopedi,D011,Dr. Hakan Yıldız,2,Salı,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0576,P006,Ortopedi,D011,Dr. Hakan Yıldız,2,Salı,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0577,P006,Ortopedi,D011,Dr. Hakan Yıldız,3,Çarşamba,Normal Poliklinik,Sabah,09:00,30,1
+CS0578,P006,Ortopedi,D011,Dr. Hakan Yıldız,3,Çarşamba,Normal Poliklinik,Sabah,09:30,30,1
+CS0579,P006,Ortopedi,D011,Dr. Hakan Yıldız,3,Çarşamba,Normal Poliklinik,Sabah,10:30,30,1
+CS0580,P006,Ortopedi,D011,Dr. Hakan Yıldız,3,Çarşamba,Normal Poliklinik,Sabah,11:30,30,1
+CS0581,P006,Ortopedi,D011,Dr. Hakan Yıldız,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0582,P006,Ortopedi,D011,Dr. Hakan Yıldız,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0583,P006,Ortopedi,D011,Dr. Hakan Yıldız,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0584,P006,Ortopedi,D011,Dr. Hakan Yıldız,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0585,P006,Ortopedi,D011,Dr. Hakan Yıldız,4,Perşembe,Normal Poliklinik,Sabah,09:00,30,1
+CS0586,P006,Ortopedi,D011,Dr. Hakan Yıldız,4,Perşembe,Normal Poliklinik,Sabah,09:30,30,1
+CS0587,P006,Ortopedi,D011,Dr. Hakan Yıldız,4,Perşembe,Normal Poliklinik,Sabah,10:30,30,1
+CS0588,P006,Ortopedi,D011,Dr. Hakan Yıldız,4,Perşembe,Normal Poliklinik,Sabah,11:30,30,1
+CS0589,P006,Ortopedi,D011,Dr. Hakan Yıldız,4,Perşembe,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0590,P006,Ortopedi,D011,Dr. Hakan Yıldız,4,Perşembe,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0591,P006,Ortopedi,D011,Dr. Hakan Yıldız,4,Perşembe,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0592,P006,Ortopedi,D011,Dr. Hakan Yıldız,4,Perşembe,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0593,P006,Ortopedi,D011,Dr. Hakan Yıldız,5,Cuma,Normal Poliklinik,Sabah,09:00,30,1
+CS0594,P006,Ortopedi,D011,Dr. Hakan Yıldız,5,Cuma,Normal Poliklinik,Sabah,09:30,30,1
+CS0595,P006,Ortopedi,D011,Dr. Hakan Yıldız,5,Cuma,Normal Poliklinik,Sabah,10:30,30,1
+CS0596,P006,Ortopedi,D011,Dr. Hakan Yıldız,5,Cuma,Normal Poliklinik,Sabah,11:30,30,1
+CS0597,P006,Ortopedi,D011,Dr. Hakan Yıldız,5,Cuma,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0598,P006,Ortopedi,D011,Dr. Hakan Yıldız,5,Cuma,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0599,P006,Ortopedi,D011,Dr. Hakan Yıldız,5,Cuma,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0600,P006,Ortopedi,D011,Dr. Hakan Yıldız,5,Cuma,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0601,P006,Ortopedi,D011,Dr. Hakan Yıldız,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0602,P006,Ortopedi,D011,Dr. Hakan Yıldız,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0603,P006,Ortopedi,D011,Dr. Hakan Yıldız,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0604,P006,Ortopedi,D011,Dr. Hakan Yıldız,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0605,P006,Ortopedi,D011,Dr. Hakan Yıldız,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0606,P006,Ortopedi,D011,Dr. Hakan Yıldız,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0607,P006,Ortopedi,D011,Dr. Hakan Yıldız,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0608,P006,Ortopedi,D011,Dr. Hakan Yıldız,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0609,P006,Ortopedi,D011,Dr. Hakan Yıldız,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0610,P006,Ortopedi,D011,Dr. Hakan Yıldız,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0611,P006,Ortopedi,D011,Dr. Hakan Yıldız,7,Pazar,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0612,P006,Ortopedi,D011,Dr. Hakan Yıldız,7,Pazar,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0613,P006,Ortopedi,D011,Dr. Hakan Yıldız,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0614,P006,Ortopedi,D011,Dr. Hakan Yıldız,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0615,P006,Ortopedi,D011,Dr. Hakan Yıldız,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0616,P006,Ortopedi,D011,Dr. Hakan Yıldız,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0617,P006,Ortopedi,D012,Dr. Merve Özdemir,1,Pazartesi,Normal Poliklinik,Sabah,09:00,30,1
+CS0618,P006,Ortopedi,D012,Dr. Merve Özdemir,1,Pazartesi,Normal Poliklinik,Sabah,09:30,30,1
+CS0619,P006,Ortopedi,D012,Dr. Merve Özdemir,1,Pazartesi,Normal Poliklinik,Sabah,10:30,30,1
+CS0620,P006,Ortopedi,D012,Dr. Merve Özdemir,1,Pazartesi,Normal Poliklinik,Sabah,11:30,30,1
+CS0621,P006,Ortopedi,D012,Dr. Merve Özdemir,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0622,P006,Ortopedi,D012,Dr. Merve Özdemir,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0623,P006,Ortopedi,D012,Dr. Merve Özdemir,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0624,P006,Ortopedi,D012,Dr. Merve Özdemir,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0625,P006,Ortopedi,D012,Dr. Merve Özdemir,2,Salı,Normal Poliklinik,Sabah,09:00,30,1
+CS0626,P006,Ortopedi,D012,Dr. Merve Özdemir,2,Salı,Normal Poliklinik,Sabah,09:30,30,1
+CS0627,P006,Ortopedi,D012,Dr. Merve Özdemir,2,Salı,Normal Poliklinik,Sabah,10:30,30,1
+CS0628,P006,Ortopedi,D012,Dr. Merve Özdemir,2,Salı,Normal Poliklinik,Sabah,11:30,30,1
+CS0629,P006,Ortopedi,D012,Dr. Merve Özdemir,2,Salı,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0630,P006,Ortopedi,D012,Dr. Merve Özdemir,2,Salı,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0631,P006,Ortopedi,D012,Dr. Merve Özdemir,2,Salı,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0632,P006,Ortopedi,D012,Dr. Merve Özdemir,2,Salı,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0633,P006,Ortopedi,D012,Dr. Merve Özdemir,3,Çarşamba,Normal Poliklinik,Sabah,09:00,30,1
+CS0634,P006,Ortopedi,D012,Dr. Merve Özdemir,3,Çarşamba,Normal Poliklinik,Sabah,09:30,30,1
+CS0635,P006,Ortopedi,D012,Dr. Merve Özdemir,3,Çarşamba,Normal Poliklinik,Sabah,10:30,30,1
+CS0636,P006,Ortopedi,D012,Dr. Merve Özdemir,3,Çarşamba,Normal Poliklinik,Sabah,11:30,30,1
+CS0637,P006,Ortopedi,D012,Dr. Merve Özdemir,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0638,P006,Ortopedi,D012,Dr. Merve Özdemir,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0639,P006,Ortopedi,D012,Dr. Merve Özdemir,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0640,P006,Ortopedi,D012,Dr. Merve Özdemir,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0641,P006,Ortopedi,D012,Dr. Merve Özdemir,4,Perşembe,Normal Poliklinik,Sabah,09:00,30,1
+CS0642,P006,Ortopedi,D012,Dr. Merve Özdemir,4,Perşembe,Normal Poliklinik,Sabah,09:30,30,1
+CS0643,P006,Ortopedi,D012,Dr. Merve Özdemir,4,Perşembe,Normal Poliklinik,Sabah,10:30,30,1
+CS0644,P006,Ortopedi,D012,Dr. Merve Özdemir,4,Perşembe,Normal Poliklinik,Sabah,11:30,30,1
+CS0645,P006,Ortopedi,D012,Dr. Merve Özdemir,4,Perşembe,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0646,P006,Ortopedi,D012,Dr. Merve Özdemir,4,Perşembe,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0647,P006,Ortopedi,D012,Dr. Merve Özdemir,4,Perşembe,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0648,P006,Ortopedi,D012,Dr. Merve Özdemir,4,Perşembe,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0649,P006,Ortopedi,D012,Dr. Merve Özdemir,5,Cuma,Normal Poliklinik,Sabah,09:00,30,1
+CS0650,P006,Ortopedi,D012,Dr. Merve Özdemir,5,Cuma,Normal Poliklinik,Sabah,09:30,30,1
+CS0651,P006,Ortopedi,D012,Dr. Merve Özdemir,5,Cuma,Normal Poliklinik,Sabah,10:30,30,1
+CS0652,P006,Ortopedi,D012,Dr. Merve Özdemir,5,Cuma,Normal Poliklinik,Sabah,11:30,30,1
+CS0653,P006,Ortopedi,D012,Dr. Merve Özdemir,5,Cuma,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0654,P006,Ortopedi,D012,Dr. Merve Özdemir,5,Cuma,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0655,P006,Ortopedi,D012,Dr. Merve Özdemir,5,Cuma,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0656,P006,Ortopedi,D012,Dr. Merve Özdemir,5,Cuma,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0657,P006,Ortopedi,D012,Dr. Merve Özdemir,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0658,P006,Ortopedi,D012,Dr. Merve Özdemir,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0659,P006,Ortopedi,D012,Dr. Merve Özdemir,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0660,P006,Ortopedi,D012,Dr. Merve Özdemir,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0661,P006,Ortopedi,D012,Dr. Merve Özdemir,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0662,P006,Ortopedi,D012,Dr. Merve Özdemir,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0663,P006,Ortopedi,D012,Dr. Merve Özdemir,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0664,P006,Ortopedi,D012,Dr. Merve Özdemir,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0665,P006,Ortopedi,D012,Dr. Merve Özdemir,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0666,P006,Ortopedi,D012,Dr. Merve Özdemir,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0667,P006,Ortopedi,D012,Dr. Merve Özdemir,7,Pazar,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0668,P006,Ortopedi,D012,Dr. Merve Özdemir,7,Pazar,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0669,P006,Ortopedi,D012,Dr. Merve Özdemir,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0670,P006,Ortopedi,D012,Dr. Merve Özdemir,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0671,P006,Ortopedi,D012,Dr. Merve Özdemir,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0672,P006,Ortopedi,D012,Dr. Merve Özdemir,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0673,P007,Nöroloji,D013,Dr. Tarık Güneş,1,Pazartesi,Normal Poliklinik,Sabah,09:00,30,1
+CS0674,P007,Nöroloji,D013,Dr. Tarık Güneş,1,Pazartesi,Normal Poliklinik,Sabah,09:30,30,1
+CS0675,P007,Nöroloji,D013,Dr. Tarık Güneş,1,Pazartesi,Normal Poliklinik,Sabah,10:30,30,1
+CS0676,P007,Nöroloji,D013,Dr. Tarık Güneş,1,Pazartesi,Normal Poliklinik,Sabah,11:30,30,1
+CS0677,P007,Nöroloji,D013,Dr. Tarık Güneş,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0678,P007,Nöroloji,D013,Dr. Tarık Güneş,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0679,P007,Nöroloji,D013,Dr. Tarık Güneş,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0680,P007,Nöroloji,D013,Dr. Tarık Güneş,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0681,P007,Nöroloji,D013,Dr. Tarık Güneş,2,Salı,Normal Poliklinik,Sabah,09:00,30,1
+CS0682,P007,Nöroloji,D013,Dr. Tarık Güneş,2,Salı,Normal Poliklinik,Sabah,09:30,30,1
+CS0683,P007,Nöroloji,D013,Dr. Tarık Güneş,2,Salı,Normal Poliklinik,Sabah,10:30,30,1
+CS0684,P007,Nöroloji,D013,Dr. Tarık Güneş,2,Salı,Normal Poliklinik,Sabah,11:30,30,1
+CS0685,P007,Nöroloji,D013,Dr. Tarık Güneş,2,Salı,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0686,P007,Nöroloji,D013,Dr. Tarık Güneş,2,Salı,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0687,P007,Nöroloji,D013,Dr. Tarık Güneş,2,Salı,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0688,P007,Nöroloji,D013,Dr. Tarık Güneş,2,Salı,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0689,P007,Nöroloji,D013,Dr. Tarık Güneş,3,Çarşamba,Normal Poliklinik,Sabah,09:00,30,1
+CS0690,P007,Nöroloji,D013,Dr. Tarık Güneş,3,Çarşamba,Normal Poliklinik,Sabah,09:30,30,1
+CS0691,P007,Nöroloji,D013,Dr. Tarık Güneş,3,Çarşamba,Normal Poliklinik,Sabah,10:30,30,1
+CS0692,P007,Nöroloji,D013,Dr. Tarık Güneş,3,Çarşamba,Normal Poliklinik,Sabah,11:30,30,1
+CS0693,P007,Nöroloji,D013,Dr. Tarık Güneş,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0694,P007,Nöroloji,D013,Dr. Tarık Güneş,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0695,P007,Nöroloji,D013,Dr. Tarık Güneş,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0696,P007,Nöroloji,D013,Dr. Tarık Güneş,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0697,P007,Nöroloji,D013,Dr. Tarık Güneş,4,Perşembe,Normal Poliklinik,Sabah,09:00,30,1
+CS0698,P007,Nöroloji,D013,Dr. Tarık Güneş,4,Perşembe,Normal Poliklinik,Sabah,09:30,30,1
+CS0699,P007,Nöroloji,D013,Dr. Tarık Güneş,4,Perşembe,Normal Poliklinik,Sabah,10:30,30,1
+CS0700,P007,Nöroloji,D013,Dr. Tarık Güneş,4,Perşembe,Normal Poliklinik,Sabah,11:30,30,1
+CS0701,P007,Nöroloji,D013,Dr. Tarık Güneş,4,Perşembe,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0702,P007,Nöroloji,D013,Dr. Tarık Güneş,4,Perşembe,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0703,P007,Nöroloji,D013,Dr. Tarık Güneş,4,Perşembe,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0704,P007,Nöroloji,D013,Dr. Tarık Güneş,4,Perşembe,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0705,P007,Nöroloji,D013,Dr. Tarık Güneş,5,Cuma,Normal Poliklinik,Sabah,09:00,30,1
+CS0706,P007,Nöroloji,D013,Dr. Tarık Güneş,5,Cuma,Normal Poliklinik,Sabah,09:30,30,1
+CS0707,P007,Nöroloji,D013,Dr. Tarık Güneş,5,Cuma,Normal Poliklinik,Sabah,10:30,30,1
+CS0708,P007,Nöroloji,D013,Dr. Tarık Güneş,5,Cuma,Normal Poliklinik,Sabah,11:30,30,1
+CS0709,P007,Nöroloji,D013,Dr. Tarık Güneş,5,Cuma,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0710,P007,Nöroloji,D013,Dr. Tarık Güneş,5,Cuma,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0711,P007,Nöroloji,D013,Dr. Tarık Güneş,5,Cuma,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0712,P007,Nöroloji,D013,Dr. Tarık Güneş,5,Cuma,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0713,P007,Nöroloji,D013,Dr. Tarık Güneş,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0714,P007,Nöroloji,D013,Dr. Tarık Güneş,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0715,P007,Nöroloji,D013,Dr. Tarık Güneş,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0716,P007,Nöroloji,D013,Dr. Tarık Güneş,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0717,P007,Nöroloji,D013,Dr. Tarık Güneş,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0718,P007,Nöroloji,D013,Dr. Tarık Güneş,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0719,P007,Nöroloji,D013,Dr. Tarık Güneş,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0720,P007,Nöroloji,D013,Dr. Tarık Güneş,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0721,P007,Nöroloji,D013,Dr. Tarık Güneş,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0722,P007,Nöroloji,D013,Dr. Tarık Güneş,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0723,P007,Nöroloji,D013,Dr. Tarık Güneş,7,Pazar,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0724,P007,Nöroloji,D013,Dr. Tarık Güneş,7,Pazar,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0725,P007,Nöroloji,D013,Dr. Tarık Güneş,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0726,P007,Nöroloji,D013,Dr. Tarık Güneş,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0727,P007,Nöroloji,D013,Dr. Tarık Güneş,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0728,P007,Nöroloji,D013,Dr. Tarık Güneş,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0729,P007,Nöroloji,D014,Dr. Deniz Polat,1,Pazartesi,Normal Poliklinik,Sabah,09:00,30,1
+CS0730,P007,Nöroloji,D014,Dr. Deniz Polat,1,Pazartesi,Normal Poliklinik,Sabah,09:30,30,1
+CS0731,P007,Nöroloji,D014,Dr. Deniz Polat,1,Pazartesi,Normal Poliklinik,Sabah,10:30,30,1
+CS0732,P007,Nöroloji,D014,Dr. Deniz Polat,1,Pazartesi,Normal Poliklinik,Sabah,11:30,30,1
+CS0733,P007,Nöroloji,D014,Dr. Deniz Polat,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0734,P007,Nöroloji,D014,Dr. Deniz Polat,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0735,P007,Nöroloji,D014,Dr. Deniz Polat,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0736,P007,Nöroloji,D014,Dr. Deniz Polat,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0737,P007,Nöroloji,D014,Dr. Deniz Polat,2,Salı,Normal Poliklinik,Sabah,09:00,30,1
+CS0738,P007,Nöroloji,D014,Dr. Deniz Polat,2,Salı,Normal Poliklinik,Sabah,09:30,30,1
+CS0739,P007,Nöroloji,D014,Dr. Deniz Polat,2,Salı,Normal Poliklinik,Sabah,10:30,30,1
+CS0740,P007,Nöroloji,D014,Dr. Deniz Polat,2,Salı,Normal Poliklinik,Sabah,11:30,30,1
+CS0741,P007,Nöroloji,D014,Dr. Deniz Polat,2,Salı,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0742,P007,Nöroloji,D014,Dr. Deniz Polat,2,Salı,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0743,P007,Nöroloji,D014,Dr. Deniz Polat,2,Salı,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0744,P007,Nöroloji,D014,Dr. Deniz Polat,2,Salı,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0745,P007,Nöroloji,D014,Dr. Deniz Polat,3,Çarşamba,Normal Poliklinik,Sabah,09:00,30,1
+CS0746,P007,Nöroloji,D014,Dr. Deniz Polat,3,Çarşamba,Normal Poliklinik,Sabah,09:30,30,1
+CS0747,P007,Nöroloji,D014,Dr. Deniz Polat,3,Çarşamba,Normal Poliklinik,Sabah,10:30,30,1
+CS0748,P007,Nöroloji,D014,Dr. Deniz Polat,3,Çarşamba,Normal Poliklinik,Sabah,11:30,30,1
+CS0749,P007,Nöroloji,D014,Dr. Deniz Polat,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0750,P007,Nöroloji,D014,Dr. Deniz Polat,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0751,P007,Nöroloji,D014,Dr. Deniz Polat,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0752,P007,Nöroloji,D014,Dr. Deniz Polat,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0753,P007,Nöroloji,D014,Dr. Deniz Polat,4,Perşembe,Normal Poliklinik,Sabah,09:00,30,1
+CS0754,P007,Nöroloji,D014,Dr. Deniz Polat,4,Perşembe,Normal Poliklinik,Sabah,09:30,30,1
+CS0755,P007,Nöroloji,D014,Dr. Deniz Polat,4,Perşembe,Normal Poliklinik,Sabah,10:30,30,1
+CS0756,P007,Nöroloji,D014,Dr. Deniz Polat,4,Perşembe,Normal Poliklinik,Sabah,11:30,30,1
+CS0757,P007,Nöroloji,D014,Dr. Deniz Polat,4,Perşembe,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0758,P007,Nöroloji,D014,Dr. Deniz Polat,4,Perşembe,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0759,P007,Nöroloji,D014,Dr. Deniz Polat,4,Perşembe,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0760,P007,Nöroloji,D014,Dr. Deniz Polat,4,Perşembe,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0761,P007,Nöroloji,D014,Dr. Deniz Polat,5,Cuma,Normal Poliklinik,Sabah,09:00,30,1
+CS0762,P007,Nöroloji,D014,Dr. Deniz Polat,5,Cuma,Normal Poliklinik,Sabah,09:30,30,1
+CS0763,P007,Nöroloji,D014,Dr. Deniz Polat,5,Cuma,Normal Poliklinik,Sabah,10:30,30,1
+CS0764,P007,Nöroloji,D014,Dr. Deniz Polat,5,Cuma,Normal Poliklinik,Sabah,11:30,30,1
+CS0765,P007,Nöroloji,D014,Dr. Deniz Polat,5,Cuma,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0766,P007,Nöroloji,D014,Dr. Deniz Polat,5,Cuma,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0767,P007,Nöroloji,D014,Dr. Deniz Polat,5,Cuma,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0768,P007,Nöroloji,D014,Dr. Deniz Polat,5,Cuma,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0769,P007,Nöroloji,D014,Dr. Deniz Polat,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0770,P007,Nöroloji,D014,Dr. Deniz Polat,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0771,P007,Nöroloji,D014,Dr. Deniz Polat,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0772,P007,Nöroloji,D014,Dr. Deniz Polat,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0773,P007,Nöroloji,D014,Dr. Deniz Polat,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0774,P007,Nöroloji,D014,Dr. Deniz Polat,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0775,P007,Nöroloji,D014,Dr. Deniz Polat,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0776,P007,Nöroloji,D014,Dr. Deniz Polat,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0777,P007,Nöroloji,D014,Dr. Deniz Polat,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0778,P007,Nöroloji,D014,Dr. Deniz Polat,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0779,P007,Nöroloji,D014,Dr. Deniz Polat,7,Pazar,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0780,P007,Nöroloji,D014,Dr. Deniz Polat,7,Pazar,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0781,P007,Nöroloji,D014,Dr. Deniz Polat,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0782,P007,Nöroloji,D014,Dr. Deniz Polat,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0783,P007,Nöroloji,D014,Dr. Deniz Polat,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0784,P007,Nöroloji,D014,Dr. Deniz Polat,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0785,P008,Dermatoloji,D015,Dr. İrem Kılıç,1,Pazartesi,Normal Poliklinik,Sabah,09:00,30,1
+CS0786,P008,Dermatoloji,D015,Dr. İrem Kılıç,1,Pazartesi,Normal Poliklinik,Sabah,09:30,30,1
+CS0787,P008,Dermatoloji,D015,Dr. İrem Kılıç,1,Pazartesi,Normal Poliklinik,Sabah,10:30,30,1
+CS0788,P008,Dermatoloji,D015,Dr. İrem Kılıç,1,Pazartesi,Normal Poliklinik,Sabah,11:30,30,1
+CS0789,P008,Dermatoloji,D015,Dr. İrem Kılıç,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0790,P008,Dermatoloji,D015,Dr. İrem Kılıç,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0791,P008,Dermatoloji,D015,Dr. İrem Kılıç,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0792,P008,Dermatoloji,D015,Dr. İrem Kılıç,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0793,P008,Dermatoloji,D015,Dr. İrem Kılıç,2,Salı,Normal Poliklinik,Sabah,09:00,30,1
+CS0794,P008,Dermatoloji,D015,Dr. İrem Kılıç,2,Salı,Normal Poliklinik,Sabah,09:30,30,1
+CS0795,P008,Dermatoloji,D015,Dr. İrem Kılıç,2,Salı,Normal Poliklinik,Sabah,10:30,30,1
+CS0796,P008,Dermatoloji,D015,Dr. İrem Kılıç,2,Salı,Normal Poliklinik,Sabah,11:30,30,1
+CS0797,P008,Dermatoloji,D015,Dr. İrem Kılıç,2,Salı,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0798,P008,Dermatoloji,D015,Dr. İrem Kılıç,2,Salı,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0799,P008,Dermatoloji,D015,Dr. İrem Kılıç,2,Salı,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0800,P008,Dermatoloji,D015,Dr. İrem Kılıç,2,Salı,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0801,P008,Dermatoloji,D015,Dr. İrem Kılıç,3,Çarşamba,Normal Poliklinik,Sabah,09:00,30,1
+CS0802,P008,Dermatoloji,D015,Dr. İrem Kılıç,3,Çarşamba,Normal Poliklinik,Sabah,09:30,30,1
+CS0803,P008,Dermatoloji,D015,Dr. İrem Kılıç,3,Çarşamba,Normal Poliklinik,Sabah,10:30,30,1
+CS0804,P008,Dermatoloji,D015,Dr. İrem Kılıç,3,Çarşamba,Normal Poliklinik,Sabah,11:30,30,1
+CS0805,P008,Dermatoloji,D015,Dr. İrem Kılıç,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0806,P008,Dermatoloji,D015,Dr. İrem Kılıç,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0807,P008,Dermatoloji,D015,Dr. İrem Kılıç,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0808,P008,Dermatoloji,D015,Dr. İrem Kılıç,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0809,P008,Dermatoloji,D015,Dr. İrem Kılıç,4,Perşembe,Normal Poliklinik,Sabah,09:00,30,1
+CS0810,P008,Dermatoloji,D015,Dr. İrem Kılıç,4,Perşembe,Normal Poliklinik,Sabah,09:30,30,1
+CS0811,P008,Dermatoloji,D015,Dr. İrem Kılıç,4,Perşembe,Normal Poliklinik,Sabah,10:30,30,1
+CS0812,P008,Dermatoloji,D015,Dr. İrem Kılıç,4,Perşembe,Normal Poliklinik,Sabah,11:30,30,1
+CS0813,P008,Dermatoloji,D015,Dr. İrem Kılıç,4,Perşembe,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0814,P008,Dermatoloji,D015,Dr. İrem Kılıç,4,Perşembe,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0815,P008,Dermatoloji,D015,Dr. İrem Kılıç,4,Perşembe,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0816,P008,Dermatoloji,D015,Dr. İrem Kılıç,4,Perşembe,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0817,P008,Dermatoloji,D015,Dr. İrem Kılıç,5,Cuma,Normal Poliklinik,Sabah,09:00,30,1
+CS0818,P008,Dermatoloji,D015,Dr. İrem Kılıç,5,Cuma,Normal Poliklinik,Sabah,09:30,30,1
+CS0819,P008,Dermatoloji,D015,Dr. İrem Kılıç,5,Cuma,Normal Poliklinik,Sabah,10:30,30,1
+CS0820,P008,Dermatoloji,D015,Dr. İrem Kılıç,5,Cuma,Normal Poliklinik,Sabah,11:30,30,1
+CS0821,P008,Dermatoloji,D015,Dr. İrem Kılıç,5,Cuma,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0822,P008,Dermatoloji,D015,Dr. İrem Kılıç,5,Cuma,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0823,P008,Dermatoloji,D015,Dr. İrem Kılıç,5,Cuma,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0824,P008,Dermatoloji,D015,Dr. İrem Kılıç,5,Cuma,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0825,P008,Dermatoloji,D015,Dr. İrem Kılıç,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0826,P008,Dermatoloji,D015,Dr. İrem Kılıç,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0827,P008,Dermatoloji,D015,Dr. İrem Kılıç,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0828,P008,Dermatoloji,D015,Dr. İrem Kılıç,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0829,P008,Dermatoloji,D015,Dr. İrem Kılıç,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0830,P008,Dermatoloji,D015,Dr. İrem Kılıç,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0831,P008,Dermatoloji,D015,Dr. İrem Kılıç,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0832,P008,Dermatoloji,D015,Dr. İrem Kılıç,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0833,P008,Dermatoloji,D015,Dr. İrem Kılıç,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0834,P008,Dermatoloji,D015,Dr. İrem Kılıç,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0835,P008,Dermatoloji,D015,Dr. İrem Kılıç,7,Pazar,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0836,P008,Dermatoloji,D015,Dr. İrem Kılıç,7,Pazar,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0837,P008,Dermatoloji,D015,Dr. İrem Kılıç,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0838,P008,Dermatoloji,D015,Dr. İrem Kılıç,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0839,P008,Dermatoloji,D015,Dr. İrem Kılıç,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0840,P008,Dermatoloji,D015,Dr. İrem Kılıç,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0841,P008,Dermatoloji,D016,Dr. Ozan Kurt,1,Pazartesi,Normal Poliklinik,Sabah,09:00,30,1
+CS0842,P008,Dermatoloji,D016,Dr. Ozan Kurt,1,Pazartesi,Normal Poliklinik,Sabah,09:30,30,1
+CS0843,P008,Dermatoloji,D016,Dr. Ozan Kurt,1,Pazartesi,Normal Poliklinik,Sabah,10:30,30,1
+CS0844,P008,Dermatoloji,D016,Dr. Ozan Kurt,1,Pazartesi,Normal Poliklinik,Sabah,11:30,30,1
+CS0845,P008,Dermatoloji,D016,Dr. Ozan Kurt,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0846,P008,Dermatoloji,D016,Dr. Ozan Kurt,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0847,P008,Dermatoloji,D016,Dr. Ozan Kurt,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0848,P008,Dermatoloji,D016,Dr. Ozan Kurt,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0849,P008,Dermatoloji,D016,Dr. Ozan Kurt,2,Salı,Normal Poliklinik,Sabah,09:00,30,1
+CS0850,P008,Dermatoloji,D016,Dr. Ozan Kurt,2,Salı,Normal Poliklinik,Sabah,09:30,30,1
+CS0851,P008,Dermatoloji,D016,Dr. Ozan Kurt,2,Salı,Normal Poliklinik,Sabah,10:30,30,1
+CS0852,P008,Dermatoloji,D016,Dr. Ozan Kurt,2,Salı,Normal Poliklinik,Sabah,11:30,30,1
+CS0853,P008,Dermatoloji,D016,Dr. Ozan Kurt,2,Salı,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0854,P008,Dermatoloji,D016,Dr. Ozan Kurt,2,Salı,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0855,P008,Dermatoloji,D016,Dr. Ozan Kurt,2,Salı,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0856,P008,Dermatoloji,D016,Dr. Ozan Kurt,2,Salı,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0857,P008,Dermatoloji,D016,Dr. Ozan Kurt,3,Çarşamba,Normal Poliklinik,Sabah,09:00,30,1
+CS0858,P008,Dermatoloji,D016,Dr. Ozan Kurt,3,Çarşamba,Normal Poliklinik,Sabah,09:30,30,1
+CS0859,P008,Dermatoloji,D016,Dr. Ozan Kurt,3,Çarşamba,Normal Poliklinik,Sabah,10:30,30,1
+CS0860,P008,Dermatoloji,D016,Dr. Ozan Kurt,3,Çarşamba,Normal Poliklinik,Sabah,11:30,30,1
+CS0861,P008,Dermatoloji,D016,Dr. Ozan Kurt,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0862,P008,Dermatoloji,D016,Dr. Ozan Kurt,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0863,P008,Dermatoloji,D016,Dr. Ozan Kurt,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0864,P008,Dermatoloji,D016,Dr. Ozan Kurt,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0865,P008,Dermatoloji,D016,Dr. Ozan Kurt,4,Perşembe,Normal Poliklinik,Sabah,09:00,30,1
+CS0866,P008,Dermatoloji,D016,Dr. Ozan Kurt,4,Perşembe,Normal Poliklinik,Sabah,09:30,30,1
+CS0867,P008,Dermatoloji,D016,Dr. Ozan Kurt,4,Perşembe,Normal Poliklinik,Sabah,10:30,30,1
+CS0868,P008,Dermatoloji,D016,Dr. Ozan Kurt,4,Perşembe,Normal Poliklinik,Sabah,11:30,30,1
+CS0869,P008,Dermatoloji,D016,Dr. Ozan Kurt,4,Perşembe,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0870,P008,Dermatoloji,D016,Dr. Ozan Kurt,4,Perşembe,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0871,P008,Dermatoloji,D016,Dr. Ozan Kurt,4,Perşembe,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0872,P008,Dermatoloji,D016,Dr. Ozan Kurt,4,Perşembe,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0873,P008,Dermatoloji,D016,Dr. Ozan Kurt,5,Cuma,Normal Poliklinik,Sabah,09:00,30,1
+CS0874,P008,Dermatoloji,D016,Dr. Ozan Kurt,5,Cuma,Normal Poliklinik,Sabah,09:30,30,1
+CS0875,P008,Dermatoloji,D016,Dr. Ozan Kurt,5,Cuma,Normal Poliklinik,Sabah,10:30,30,1
+CS0876,P008,Dermatoloji,D016,Dr. Ozan Kurt,5,Cuma,Normal Poliklinik,Sabah,11:30,30,1
+CS0877,P008,Dermatoloji,D016,Dr. Ozan Kurt,5,Cuma,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0878,P008,Dermatoloji,D016,Dr. Ozan Kurt,5,Cuma,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0879,P008,Dermatoloji,D016,Dr. Ozan Kurt,5,Cuma,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0880,P008,Dermatoloji,D016,Dr. Ozan Kurt,5,Cuma,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0881,P008,Dermatoloji,D016,Dr. Ozan Kurt,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0882,P008,Dermatoloji,D016,Dr. Ozan Kurt,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0883,P008,Dermatoloji,D016,Dr. Ozan Kurt,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0884,P008,Dermatoloji,D016,Dr. Ozan Kurt,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0885,P008,Dermatoloji,D016,Dr. Ozan Kurt,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0886,P008,Dermatoloji,D016,Dr. Ozan Kurt,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0887,P008,Dermatoloji,D016,Dr. Ozan Kurt,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0888,P008,Dermatoloji,D016,Dr. Ozan Kurt,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0889,P008,Dermatoloji,D016,Dr. Ozan Kurt,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0890,P008,Dermatoloji,D016,Dr. Ozan Kurt,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0891,P008,Dermatoloji,D016,Dr. Ozan Kurt,7,Pazar,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0892,P008,Dermatoloji,D016,Dr. Ozan Kurt,7,Pazar,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0893,P008,Dermatoloji,D016,Dr. Ozan Kurt,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0894,P008,Dermatoloji,D016,Dr. Ozan Kurt,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0895,P008,Dermatoloji,D016,Dr. Ozan Kurt,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0896,P008,Dermatoloji,D016,Dr. Ozan Kurt,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0897,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,1,Pazartesi,Normal Poliklinik,Sabah,09:00,30,1
+CS0898,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,1,Pazartesi,Normal Poliklinik,Sabah,09:30,30,1
+CS0899,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,1,Pazartesi,Normal Poliklinik,Sabah,10:30,30,1
+CS0900,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,1,Pazartesi,Normal Poliklinik,Sabah,11:30,30,1
+CS0901,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0902,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0903,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0904,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0905,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,2,Salı,Normal Poliklinik,Sabah,09:00,30,1
+CS0906,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,2,Salı,Normal Poliklinik,Sabah,09:30,30,1
+CS0907,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,2,Salı,Normal Poliklinik,Sabah,10:30,30,1
+CS0908,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,2,Salı,Normal Poliklinik,Sabah,11:30,30,1
+CS0909,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,2,Salı,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0910,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,2,Salı,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0911,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,2,Salı,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0912,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,2,Salı,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0913,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,3,Çarşamba,Normal Poliklinik,Sabah,09:00,30,1
+CS0914,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,3,Çarşamba,Normal Poliklinik,Sabah,09:30,30,1
+CS0915,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,3,Çarşamba,Normal Poliklinik,Sabah,10:30,30,1
+CS0916,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,3,Çarşamba,Normal Poliklinik,Sabah,11:30,30,1
+CS0917,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0918,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0919,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0920,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0921,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,4,Perşembe,Normal Poliklinik,Sabah,09:00,30,1
+CS0922,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,4,Perşembe,Normal Poliklinik,Sabah,09:30,30,1
+CS0923,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,4,Perşembe,Normal Poliklinik,Sabah,10:30,30,1
+CS0924,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,4,Perşembe,Normal Poliklinik,Sabah,11:30,30,1
+CS0925,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,4,Perşembe,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0926,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,4,Perşembe,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0927,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,4,Perşembe,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0928,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,4,Perşembe,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0929,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,5,Cuma,Normal Poliklinik,Sabah,09:00,30,1
+CS0930,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,5,Cuma,Normal Poliklinik,Sabah,09:30,30,1
+CS0931,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,5,Cuma,Normal Poliklinik,Sabah,10:30,30,1
+CS0932,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,5,Cuma,Normal Poliklinik,Sabah,11:30,30,1
+CS0933,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,5,Cuma,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0934,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,5,Cuma,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0935,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,5,Cuma,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0936,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,5,Cuma,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0937,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0938,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0939,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0940,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0941,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0942,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0943,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0944,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0945,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0946,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0947,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,7,Pazar,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0948,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,7,Pazar,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0949,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0950,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0951,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS0952,P009,Göğüs Hastalıkları,D017,Dr. Murat Erdoğan,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS0953,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,1,Pazartesi,Normal Poliklinik,Sabah,09:00,30,1
+CS0954,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,1,Pazartesi,Normal Poliklinik,Sabah,09:30,30,1
+CS0955,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,1,Pazartesi,Normal Poliklinik,Sabah,10:30,30,1
+CS0956,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,1,Pazartesi,Normal Poliklinik,Sabah,11:30,30,1
+CS0957,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0958,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0959,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0960,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0961,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,2,Salı,Normal Poliklinik,Sabah,09:00,30,1
+CS0962,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,2,Salı,Normal Poliklinik,Sabah,09:30,30,1
+CS0963,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,2,Salı,Normal Poliklinik,Sabah,10:30,30,1
+CS0964,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,2,Salı,Normal Poliklinik,Sabah,11:30,30,1
+CS0965,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,2,Salı,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0966,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,2,Salı,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0967,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,2,Salı,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0968,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,2,Salı,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0969,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,3,Çarşamba,Normal Poliklinik,Sabah,09:00,30,1
+CS0970,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,3,Çarşamba,Normal Poliklinik,Sabah,09:30,30,1
+CS0971,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,3,Çarşamba,Normal Poliklinik,Sabah,10:30,30,1
+CS0972,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,3,Çarşamba,Normal Poliklinik,Sabah,11:30,30,1
+CS0973,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0974,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0975,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0976,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0977,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,4,Perşembe,Normal Poliklinik,Sabah,09:00,30,1
+CS0978,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,4,Perşembe,Normal Poliklinik,Sabah,09:30,30,1
+CS0979,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,4,Perşembe,Normal Poliklinik,Sabah,10:30,30,1
+CS0980,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,4,Perşembe,Normal Poliklinik,Sabah,11:30,30,1
+CS0981,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,4,Perşembe,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0982,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,4,Perşembe,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0983,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,4,Perşembe,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0984,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,4,Perşembe,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0985,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,5,Cuma,Normal Poliklinik,Sabah,09:00,30,1
+CS0986,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,5,Cuma,Normal Poliklinik,Sabah,09:30,30,1
+CS0987,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,5,Cuma,Normal Poliklinik,Sabah,10:30,30,1
+CS0988,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,5,Cuma,Normal Poliklinik,Sabah,11:30,30,1
+CS0989,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,5,Cuma,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS0990,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,5,Cuma,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS0991,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,5,Cuma,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS0992,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,5,Cuma,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS0993,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS0994,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS0995,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS0996,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS0997,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS0998,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS0999,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS1000,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS1001,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS1002,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS1003,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,7,Pazar,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS1004,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,7,Pazar,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS1005,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS1006,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS1007,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS1008,P009,Göğüs Hastalıkları,D018,Dr. Aslı Çetin,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS1009,P010,Üroloji,D019,Dr. Serkan Taş,1,Pazartesi,Normal Poliklinik,Sabah,09:00,30,1
+CS1010,P010,Üroloji,D019,Dr. Serkan Taş,1,Pazartesi,Normal Poliklinik,Sabah,09:30,30,1
+CS1011,P010,Üroloji,D019,Dr. Serkan Taş,1,Pazartesi,Normal Poliklinik,Sabah,10:30,30,1
+CS1012,P010,Üroloji,D019,Dr. Serkan Taş,1,Pazartesi,Normal Poliklinik,Sabah,11:30,30,1
+CS1013,P010,Üroloji,D019,Dr. Serkan Taş,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS1014,P010,Üroloji,D019,Dr. Serkan Taş,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS1015,P010,Üroloji,D019,Dr. Serkan Taş,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS1016,P010,Üroloji,D019,Dr. Serkan Taş,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS1017,P010,Üroloji,D019,Dr. Serkan Taş,2,Salı,Normal Poliklinik,Sabah,09:00,30,1
+CS1018,P010,Üroloji,D019,Dr. Serkan Taş,2,Salı,Normal Poliklinik,Sabah,09:30,30,1
+CS1019,P010,Üroloji,D019,Dr. Serkan Taş,2,Salı,Normal Poliklinik,Sabah,10:30,30,1
+CS1020,P010,Üroloji,D019,Dr. Serkan Taş,2,Salı,Normal Poliklinik,Sabah,11:30,30,1
+CS1021,P010,Üroloji,D019,Dr. Serkan Taş,2,Salı,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS1022,P010,Üroloji,D019,Dr. Serkan Taş,2,Salı,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS1023,P010,Üroloji,D019,Dr. Serkan Taş,2,Salı,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS1024,P010,Üroloji,D019,Dr. Serkan Taş,2,Salı,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS1025,P010,Üroloji,D019,Dr. Serkan Taş,3,Çarşamba,Normal Poliklinik,Sabah,09:00,30,1
+CS1026,P010,Üroloji,D019,Dr. Serkan Taş,3,Çarşamba,Normal Poliklinik,Sabah,09:30,30,1
+CS1027,P010,Üroloji,D019,Dr. Serkan Taş,3,Çarşamba,Normal Poliklinik,Sabah,10:30,30,1
+CS1028,P010,Üroloji,D019,Dr. Serkan Taş,3,Çarşamba,Normal Poliklinik,Sabah,11:30,30,1
+CS1029,P010,Üroloji,D019,Dr. Serkan Taş,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS1030,P010,Üroloji,D019,Dr. Serkan Taş,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS1031,P010,Üroloji,D019,Dr. Serkan Taş,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS1032,P010,Üroloji,D019,Dr. Serkan Taş,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS1033,P010,Üroloji,D019,Dr. Serkan Taş,4,Perşembe,Normal Poliklinik,Sabah,09:00,30,1
+CS1034,P010,Üroloji,D019,Dr. Serkan Taş,4,Perşembe,Normal Poliklinik,Sabah,09:30,30,1
+CS1035,P010,Üroloji,D019,Dr. Serkan Taş,4,Perşembe,Normal Poliklinik,Sabah,10:30,30,1
+CS1036,P010,Üroloji,D019,Dr. Serkan Taş,4,Perşembe,Normal Poliklinik,Sabah,11:30,30,1
+CS1037,P010,Üroloji,D019,Dr. Serkan Taş,4,Perşembe,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS1038,P010,Üroloji,D019,Dr. Serkan Taş,4,Perşembe,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS1039,P010,Üroloji,D019,Dr. Serkan Taş,4,Perşembe,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS1040,P010,Üroloji,D019,Dr. Serkan Taş,4,Perşembe,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS1041,P010,Üroloji,D019,Dr. Serkan Taş,5,Cuma,Normal Poliklinik,Sabah,09:00,30,1
+CS1042,P010,Üroloji,D019,Dr. Serkan Taş,5,Cuma,Normal Poliklinik,Sabah,09:30,30,1
+CS1043,P010,Üroloji,D019,Dr. Serkan Taş,5,Cuma,Normal Poliklinik,Sabah,10:30,30,1
+CS1044,P010,Üroloji,D019,Dr. Serkan Taş,5,Cuma,Normal Poliklinik,Sabah,11:30,30,1
+CS1045,P010,Üroloji,D019,Dr. Serkan Taş,5,Cuma,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS1046,P010,Üroloji,D019,Dr. Serkan Taş,5,Cuma,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS1047,P010,Üroloji,D019,Dr. Serkan Taş,5,Cuma,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS1048,P010,Üroloji,D019,Dr. Serkan Taş,5,Cuma,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS1049,P010,Üroloji,D019,Dr. Serkan Taş,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS1050,P010,Üroloji,D019,Dr. Serkan Taş,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS1051,P010,Üroloji,D019,Dr. Serkan Taş,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS1052,P010,Üroloji,D019,Dr. Serkan Taş,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS1053,P010,Üroloji,D019,Dr. Serkan Taş,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS1054,P010,Üroloji,D019,Dr. Serkan Taş,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS1055,P010,Üroloji,D019,Dr. Serkan Taş,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS1056,P010,Üroloji,D019,Dr. Serkan Taş,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS1057,P010,Üroloji,D019,Dr. Serkan Taş,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS1058,P010,Üroloji,D019,Dr. Serkan Taş,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS1059,P010,Üroloji,D019,Dr. Serkan Taş,7,Pazar,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS1060,P010,Üroloji,D019,Dr. Serkan Taş,7,Pazar,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS1061,P010,Üroloji,D019,Dr. Serkan Taş,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS1062,P010,Üroloji,D019,Dr. Serkan Taş,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS1063,P010,Üroloji,D019,Dr. Serkan Taş,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS1064,P010,Üroloji,D019,Dr. Serkan Taş,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS1065,P010,Üroloji,D020,Dr. Cenk Acar,1,Pazartesi,Normal Poliklinik,Sabah,09:00,30,1
+CS1066,P010,Üroloji,D020,Dr. Cenk Acar,1,Pazartesi,Normal Poliklinik,Sabah,09:30,30,1
+CS1067,P010,Üroloji,D020,Dr. Cenk Acar,1,Pazartesi,Normal Poliklinik,Sabah,10:30,30,1
+CS1068,P010,Üroloji,D020,Dr. Cenk Acar,1,Pazartesi,Normal Poliklinik,Sabah,11:30,30,1
+CS1069,P010,Üroloji,D020,Dr. Cenk Acar,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS1070,P010,Üroloji,D020,Dr. Cenk Acar,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS1071,P010,Üroloji,D020,Dr. Cenk Acar,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS1072,P010,Üroloji,D020,Dr. Cenk Acar,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS1073,P010,Üroloji,D020,Dr. Cenk Acar,2,Salı,Normal Poliklinik,Sabah,09:00,30,1
+CS1074,P010,Üroloji,D020,Dr. Cenk Acar,2,Salı,Normal Poliklinik,Sabah,09:30,30,1
+CS1075,P010,Üroloji,D020,Dr. Cenk Acar,2,Salı,Normal Poliklinik,Sabah,10:30,30,1
+CS1076,P010,Üroloji,D020,Dr. Cenk Acar,2,Salı,Normal Poliklinik,Sabah,11:30,30,1
+CS1077,P010,Üroloji,D020,Dr. Cenk Acar,2,Salı,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS1078,P010,Üroloji,D020,Dr. Cenk Acar,2,Salı,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS1079,P010,Üroloji,D020,Dr. Cenk Acar,2,Salı,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS1080,P010,Üroloji,D020,Dr. Cenk Acar,2,Salı,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS1081,P010,Üroloji,D020,Dr. Cenk Acar,3,Çarşamba,Normal Poliklinik,Sabah,09:00,30,1
+CS1082,P010,Üroloji,D020,Dr. Cenk Acar,3,Çarşamba,Normal Poliklinik,Sabah,09:30,30,1
+CS1083,P010,Üroloji,D020,Dr. Cenk Acar,3,Çarşamba,Normal Poliklinik,Sabah,10:30,30,1
+CS1084,P010,Üroloji,D020,Dr. Cenk Acar,3,Çarşamba,Normal Poliklinik,Sabah,11:30,30,1
+CS1085,P010,Üroloji,D020,Dr. Cenk Acar,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS1086,P010,Üroloji,D020,Dr. Cenk Acar,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS1087,P010,Üroloji,D020,Dr. Cenk Acar,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS1088,P010,Üroloji,D020,Dr. Cenk Acar,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS1089,P010,Üroloji,D020,Dr. Cenk Acar,4,Perşembe,Normal Poliklinik,Sabah,09:00,30,1
+CS1090,P010,Üroloji,D020,Dr. Cenk Acar,4,Perşembe,Normal Poliklinik,Sabah,09:30,30,1
+CS1091,P010,Üroloji,D020,Dr. Cenk Acar,4,Perşembe,Normal Poliklinik,Sabah,10:30,30,1
+CS1092,P010,Üroloji,D020,Dr. Cenk Acar,4,Perşembe,Normal Poliklinik,Sabah,11:30,30,1
+CS1093,P010,Üroloji,D020,Dr. Cenk Acar,4,Perşembe,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS1094,P010,Üroloji,D020,Dr. Cenk Acar,4,Perşembe,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS1095,P010,Üroloji,D020,Dr. Cenk Acar,4,Perşembe,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS1096,P010,Üroloji,D020,Dr. Cenk Acar,4,Perşembe,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS1097,P010,Üroloji,D020,Dr. Cenk Acar,5,Cuma,Normal Poliklinik,Sabah,09:00,30,1
+CS1098,P010,Üroloji,D020,Dr. Cenk Acar,5,Cuma,Normal Poliklinik,Sabah,09:30,30,1
+CS1099,P010,Üroloji,D020,Dr. Cenk Acar,5,Cuma,Normal Poliklinik,Sabah,10:30,30,1
+CS1100,P010,Üroloji,D020,Dr. Cenk Acar,5,Cuma,Normal Poliklinik,Sabah,11:30,30,1
+CS1101,P010,Üroloji,D020,Dr. Cenk Acar,5,Cuma,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS1102,P010,Üroloji,D020,Dr. Cenk Acar,5,Cuma,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS1103,P010,Üroloji,D020,Dr. Cenk Acar,5,Cuma,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS1104,P010,Üroloji,D020,Dr. Cenk Acar,5,Cuma,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS1105,P010,Üroloji,D020,Dr. Cenk Acar,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS1106,P010,Üroloji,D020,Dr. Cenk Acar,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS1107,P010,Üroloji,D020,Dr. Cenk Acar,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS1108,P010,Üroloji,D020,Dr. Cenk Acar,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS1109,P010,Üroloji,D020,Dr. Cenk Acar,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS1110,P010,Üroloji,D020,Dr. Cenk Acar,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS1111,P010,Üroloji,D020,Dr. Cenk Acar,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS1112,P010,Üroloji,D020,Dr. Cenk Acar,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS1113,P010,Üroloji,D020,Dr. Cenk Acar,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS1114,P010,Üroloji,D020,Dr. Cenk Acar,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS1115,P010,Üroloji,D020,Dr. Cenk Acar,7,Pazar,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS1116,P010,Üroloji,D020,Dr. Cenk Acar,7,Pazar,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS1117,P010,Üroloji,D020,Dr. Cenk Acar,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS1118,P010,Üroloji,D020,Dr. Cenk Acar,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS1119,P010,Üroloji,D020,Dr. Cenk Acar,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS1120,P010,Üroloji,D020,Dr. Cenk Acar,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS1121,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,1,Pazartesi,Normal Poliklinik,Sabah,09:00,30,1
+CS1122,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,1,Pazartesi,Normal Poliklinik,Sabah,09:30,30,1
+CS1123,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,1,Pazartesi,Normal Poliklinik,Sabah,10:30,30,1
+CS1124,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,1,Pazartesi,Normal Poliklinik,Sabah,11:30,30,1
+CS1125,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS1126,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS1127,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS1128,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS1129,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,2,Salı,Normal Poliklinik,Sabah,09:00,30,1
+CS1130,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,2,Salı,Normal Poliklinik,Sabah,09:30,30,1
+CS1131,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,2,Salı,Normal Poliklinik,Sabah,10:30,30,1
+CS1132,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,2,Salı,Normal Poliklinik,Sabah,11:30,30,1
+CS1133,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,2,Salı,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS1134,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,2,Salı,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS1135,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,2,Salı,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS1136,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,2,Salı,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS1137,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,3,Çarşamba,Normal Poliklinik,Sabah,09:00,30,1
+CS1138,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,3,Çarşamba,Normal Poliklinik,Sabah,09:30,30,1
+CS1139,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,3,Çarşamba,Normal Poliklinik,Sabah,10:30,30,1
+CS1140,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,3,Çarşamba,Normal Poliklinik,Sabah,11:30,30,1
+CS1141,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS1142,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS1143,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS1144,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS1145,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,4,Perşembe,Normal Poliklinik,Sabah,09:00,30,1
+CS1146,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,4,Perşembe,Normal Poliklinik,Sabah,09:30,30,1
+CS1147,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,4,Perşembe,Normal Poliklinik,Sabah,10:30,30,1
+CS1148,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,4,Perşembe,Normal Poliklinik,Sabah,11:30,30,1
+CS1149,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,4,Perşembe,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS1150,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,4,Perşembe,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS1151,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,4,Perşembe,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS1152,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,4,Perşembe,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS1153,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,5,Cuma,Normal Poliklinik,Sabah,09:00,30,1
+CS1154,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,5,Cuma,Normal Poliklinik,Sabah,09:30,30,1
+CS1155,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,5,Cuma,Normal Poliklinik,Sabah,10:30,30,1
+CS1156,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,5,Cuma,Normal Poliklinik,Sabah,11:30,30,1
+CS1157,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,5,Cuma,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS1158,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,5,Cuma,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS1159,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,5,Cuma,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS1160,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,5,Cuma,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS1161,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS1162,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS1163,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS1164,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS1165,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS1166,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS1167,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS1168,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS1169,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS1170,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS1171,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,7,Pazar,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS1172,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,7,Pazar,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS1173,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS1174,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS1175,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS1176,P011,Kadın Hastalıkları ve Doğum,D021,Dr. Yasemin Doğan,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS1177,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,1,Pazartesi,Normal Poliklinik,Sabah,09:00,30,1
+CS1178,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,1,Pazartesi,Normal Poliklinik,Sabah,09:30,30,1
+CS1179,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,1,Pazartesi,Normal Poliklinik,Sabah,10:30,30,1
+CS1180,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,1,Pazartesi,Normal Poliklinik,Sabah,11:30,30,1
+CS1181,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS1182,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS1183,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS1184,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS1185,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,2,Salı,Normal Poliklinik,Sabah,09:00,30,1
+CS1186,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,2,Salı,Normal Poliklinik,Sabah,09:30,30,1
+CS1187,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,2,Salı,Normal Poliklinik,Sabah,10:30,30,1
+CS1188,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,2,Salı,Normal Poliklinik,Sabah,11:30,30,1
+CS1189,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,2,Salı,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS1190,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,2,Salı,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS1191,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,2,Salı,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS1192,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,2,Salı,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS1193,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,3,Çarşamba,Normal Poliklinik,Sabah,09:00,30,1
+CS1194,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,3,Çarşamba,Normal Poliklinik,Sabah,09:30,30,1
+CS1195,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,3,Çarşamba,Normal Poliklinik,Sabah,10:30,30,1
+CS1196,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,3,Çarşamba,Normal Poliklinik,Sabah,11:30,30,1
+CS1197,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS1198,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS1199,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS1200,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS1201,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,4,Perşembe,Normal Poliklinik,Sabah,09:00,30,1
+CS1202,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,4,Perşembe,Normal Poliklinik,Sabah,09:30,30,1
+CS1203,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,4,Perşembe,Normal Poliklinik,Sabah,10:30,30,1
+CS1204,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,4,Perşembe,Normal Poliklinik,Sabah,11:30,30,1
+CS1205,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,4,Perşembe,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS1206,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,4,Perşembe,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS1207,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,4,Perşembe,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS1208,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,4,Perşembe,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS1209,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,5,Cuma,Normal Poliklinik,Sabah,09:00,30,1
+CS1210,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,5,Cuma,Normal Poliklinik,Sabah,09:30,30,1
+CS1211,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,5,Cuma,Normal Poliklinik,Sabah,10:30,30,1
+CS1212,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,5,Cuma,Normal Poliklinik,Sabah,11:30,30,1
+CS1213,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,5,Cuma,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS1214,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,5,Cuma,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS1215,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,5,Cuma,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS1216,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,5,Cuma,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS1217,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS1218,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS1219,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS1220,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS1221,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS1222,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS1223,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS1224,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS1225,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS1226,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS1227,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,7,Pazar,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS1228,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,7,Pazar,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS1229,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS1230,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS1231,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS1232,P011,Kadın Hastalıkları ve Doğum,D022,Dr. Pınar Bulut,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS1233,P012,Psikiyatri,D023,Dr. Barış Yüksel,1,Pazartesi,Normal Poliklinik,Sabah,09:00,30,1
+CS1234,P012,Psikiyatri,D023,Dr. Barış Yüksel,1,Pazartesi,Normal Poliklinik,Sabah,09:30,30,1
+CS1235,P012,Psikiyatri,D023,Dr. Barış Yüksel,1,Pazartesi,Normal Poliklinik,Sabah,10:30,30,1
+CS1236,P012,Psikiyatri,D023,Dr. Barış Yüksel,1,Pazartesi,Normal Poliklinik,Sabah,11:30,30,1
+CS1237,P012,Psikiyatri,D023,Dr. Barış Yüksel,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS1238,P012,Psikiyatri,D023,Dr. Barış Yüksel,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS1239,P012,Psikiyatri,D023,Dr. Barış Yüksel,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS1240,P012,Psikiyatri,D023,Dr. Barış Yüksel,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS1241,P012,Psikiyatri,D023,Dr. Barış Yüksel,2,Salı,Normal Poliklinik,Sabah,09:00,30,1
+CS1242,P012,Psikiyatri,D023,Dr. Barış Yüksel,2,Salı,Normal Poliklinik,Sabah,09:30,30,1
+CS1243,P012,Psikiyatri,D023,Dr. Barış Yüksel,2,Salı,Normal Poliklinik,Sabah,10:30,30,1
+CS1244,P012,Psikiyatri,D023,Dr. Barış Yüksel,2,Salı,Normal Poliklinik,Sabah,11:30,30,1
+CS1245,P012,Psikiyatri,D023,Dr. Barış Yüksel,2,Salı,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS1246,P012,Psikiyatri,D023,Dr. Barış Yüksel,2,Salı,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS1247,P012,Psikiyatri,D023,Dr. Barış Yüksel,2,Salı,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS1248,P012,Psikiyatri,D023,Dr. Barış Yüksel,2,Salı,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS1249,P012,Psikiyatri,D023,Dr. Barış Yüksel,3,Çarşamba,Normal Poliklinik,Sabah,09:00,30,1
+CS1250,P012,Psikiyatri,D023,Dr. Barış Yüksel,3,Çarşamba,Normal Poliklinik,Sabah,09:30,30,1
+CS1251,P012,Psikiyatri,D023,Dr. Barış Yüksel,3,Çarşamba,Normal Poliklinik,Sabah,10:30,30,1
+CS1252,P012,Psikiyatri,D023,Dr. Barış Yüksel,3,Çarşamba,Normal Poliklinik,Sabah,11:30,30,1
+CS1253,P012,Psikiyatri,D023,Dr. Barış Yüksel,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS1254,P012,Psikiyatri,D023,Dr. Barış Yüksel,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS1255,P012,Psikiyatri,D023,Dr. Barış Yüksel,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS1256,P012,Psikiyatri,D023,Dr. Barış Yüksel,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS1257,P012,Psikiyatri,D023,Dr. Barış Yüksel,4,Perşembe,Normal Poliklinik,Sabah,09:00,30,1
+CS1258,P012,Psikiyatri,D023,Dr. Barış Yüksel,4,Perşembe,Normal Poliklinik,Sabah,09:30,30,1
+CS1259,P012,Psikiyatri,D023,Dr. Barış Yüksel,4,Perşembe,Normal Poliklinik,Sabah,10:30,30,1
+CS1260,P012,Psikiyatri,D023,Dr. Barış Yüksel,4,Perşembe,Normal Poliklinik,Sabah,11:30,30,1
+CS1261,P012,Psikiyatri,D023,Dr. Barış Yüksel,4,Perşembe,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS1262,P012,Psikiyatri,D023,Dr. Barış Yüksel,4,Perşembe,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS1263,P012,Psikiyatri,D023,Dr. Barış Yüksel,4,Perşembe,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS1264,P012,Psikiyatri,D023,Dr. Barış Yüksel,4,Perşembe,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS1265,P012,Psikiyatri,D023,Dr. Barış Yüksel,5,Cuma,Normal Poliklinik,Sabah,09:00,30,1
+CS1266,P012,Psikiyatri,D023,Dr. Barış Yüksel,5,Cuma,Normal Poliklinik,Sabah,09:30,30,1
+CS1267,P012,Psikiyatri,D023,Dr. Barış Yüksel,5,Cuma,Normal Poliklinik,Sabah,10:30,30,1
+CS1268,P012,Psikiyatri,D023,Dr. Barış Yüksel,5,Cuma,Normal Poliklinik,Sabah,11:30,30,1
+CS1269,P012,Psikiyatri,D023,Dr. Barış Yüksel,5,Cuma,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS1270,P012,Psikiyatri,D023,Dr. Barış Yüksel,5,Cuma,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS1271,P012,Psikiyatri,D023,Dr. Barış Yüksel,5,Cuma,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS1272,P012,Psikiyatri,D023,Dr. Barış Yüksel,5,Cuma,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS1273,P012,Psikiyatri,D023,Dr. Barış Yüksel,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS1274,P012,Psikiyatri,D023,Dr. Barış Yüksel,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS1275,P012,Psikiyatri,D023,Dr. Barış Yüksel,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS1276,P012,Psikiyatri,D023,Dr. Barış Yüksel,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS1277,P012,Psikiyatri,D023,Dr. Barış Yüksel,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS1278,P012,Psikiyatri,D023,Dr. Barış Yüksel,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS1279,P012,Psikiyatri,D023,Dr. Barış Yüksel,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS1280,P012,Psikiyatri,D023,Dr. Barış Yüksel,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS1281,P012,Psikiyatri,D023,Dr. Barış Yüksel,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS1282,P012,Psikiyatri,D023,Dr. Barış Yüksel,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS1283,P012,Psikiyatri,D023,Dr. Barış Yüksel,7,Pazar,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS1284,P012,Psikiyatri,D023,Dr. Barış Yüksel,7,Pazar,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS1285,P012,Psikiyatri,D023,Dr. Barış Yüksel,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS1286,P012,Psikiyatri,D023,Dr. Barış Yüksel,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS1287,P012,Psikiyatri,D023,Dr. Barış Yüksel,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS1288,P012,Psikiyatri,D023,Dr. Barış Yüksel,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS1289,P012,Psikiyatri,D024,Dr. Meltem Eren,1,Pazartesi,Normal Poliklinik,Sabah,09:00,30,1
+CS1290,P012,Psikiyatri,D024,Dr. Meltem Eren,1,Pazartesi,Normal Poliklinik,Sabah,09:30,30,1
+CS1291,P012,Psikiyatri,D024,Dr. Meltem Eren,1,Pazartesi,Normal Poliklinik,Sabah,10:30,30,1
+CS1292,P012,Psikiyatri,D024,Dr. Meltem Eren,1,Pazartesi,Normal Poliklinik,Sabah,11:30,30,1
+CS1293,P012,Psikiyatri,D024,Dr. Meltem Eren,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS1294,P012,Psikiyatri,D024,Dr. Meltem Eren,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS1295,P012,Psikiyatri,D024,Dr. Meltem Eren,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS1296,P012,Psikiyatri,D024,Dr. Meltem Eren,1,Pazartesi,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS1297,P012,Psikiyatri,D024,Dr. Meltem Eren,2,Salı,Normal Poliklinik,Sabah,09:00,30,1
+CS1298,P012,Psikiyatri,D024,Dr. Meltem Eren,2,Salı,Normal Poliklinik,Sabah,09:30,30,1
+CS1299,P012,Psikiyatri,D024,Dr. Meltem Eren,2,Salı,Normal Poliklinik,Sabah,10:30,30,1
+CS1300,P012,Psikiyatri,D024,Dr. Meltem Eren,2,Salı,Normal Poliklinik,Sabah,11:30,30,1
+CS1301,P012,Psikiyatri,D024,Dr. Meltem Eren,2,Salı,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS1302,P012,Psikiyatri,D024,Dr. Meltem Eren,2,Salı,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS1303,P012,Psikiyatri,D024,Dr. Meltem Eren,2,Salı,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS1304,P012,Psikiyatri,D024,Dr. Meltem Eren,2,Salı,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS1305,P012,Psikiyatri,D024,Dr. Meltem Eren,3,Çarşamba,Normal Poliklinik,Sabah,09:00,30,1
+CS1306,P012,Psikiyatri,D024,Dr. Meltem Eren,3,Çarşamba,Normal Poliklinik,Sabah,09:30,30,1
+CS1307,P012,Psikiyatri,D024,Dr. Meltem Eren,3,Çarşamba,Normal Poliklinik,Sabah,10:30,30,1
+CS1308,P012,Psikiyatri,D024,Dr. Meltem Eren,3,Çarşamba,Normal Poliklinik,Sabah,11:30,30,1
+CS1309,P012,Psikiyatri,D024,Dr. Meltem Eren,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS1310,P012,Psikiyatri,D024,Dr. Meltem Eren,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS1311,P012,Psikiyatri,D024,Dr. Meltem Eren,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS1312,P012,Psikiyatri,D024,Dr. Meltem Eren,3,Çarşamba,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS1313,P012,Psikiyatri,D024,Dr. Meltem Eren,4,Perşembe,Normal Poliklinik,Sabah,09:00,30,1
+CS1314,P012,Psikiyatri,D024,Dr. Meltem Eren,4,Perşembe,Normal Poliklinik,Sabah,09:30,30,1
+CS1315,P012,Psikiyatri,D024,Dr. Meltem Eren,4,Perşembe,Normal Poliklinik,Sabah,10:30,30,1
+CS1316,P012,Psikiyatri,D024,Dr. Meltem Eren,4,Perşembe,Normal Poliklinik,Sabah,11:30,30,1
+CS1317,P012,Psikiyatri,D024,Dr. Meltem Eren,4,Perşembe,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS1318,P012,Psikiyatri,D024,Dr. Meltem Eren,4,Perşembe,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS1319,P012,Psikiyatri,D024,Dr. Meltem Eren,4,Perşembe,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS1320,P012,Psikiyatri,D024,Dr. Meltem Eren,4,Perşembe,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS1321,P012,Psikiyatri,D024,Dr. Meltem Eren,5,Cuma,Normal Poliklinik,Sabah,09:00,30,1
+CS1322,P012,Psikiyatri,D024,Dr. Meltem Eren,5,Cuma,Normal Poliklinik,Sabah,09:30,30,1
+CS1323,P012,Psikiyatri,D024,Dr. Meltem Eren,5,Cuma,Normal Poliklinik,Sabah,10:30,30,1
+CS1324,P012,Psikiyatri,D024,Dr. Meltem Eren,5,Cuma,Normal Poliklinik,Sabah,11:30,30,1
+CS1325,P012,Psikiyatri,D024,Dr. Meltem Eren,5,Cuma,Normal Poliklinik,Öğleden Sonra,13:30,30,1
+CS1326,P012,Psikiyatri,D024,Dr. Meltem Eren,5,Cuma,Normal Poliklinik,Öğleden Sonra,14:30,30,1
+CS1327,P012,Psikiyatri,D024,Dr. Meltem Eren,5,Cuma,Normal Poliklinik,Öğleden Sonra,15:30,30,1
+CS1328,P012,Psikiyatri,D024,Dr. Meltem Eren,5,Cuma,Normal Poliklinik,Öğleden Sonra,16:30,30,1
+CS1329,P012,Psikiyatri,D024,Dr. Meltem Eren,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS1330,P012,Psikiyatri,D024,Dr. Meltem Eren,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS1331,P012,Psikiyatri,D024,Dr. Meltem Eren,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS1332,P012,Psikiyatri,D024,Dr. Meltem Eren,6,Cumartesi,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS1333,P012,Psikiyatri,D024,Dr. Meltem Eren,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS1334,P012,Psikiyatri,D024,Dr. Meltem Eren,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS1335,P012,Psikiyatri,D024,Dr. Meltem Eren,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS1336,P012,Psikiyatri,D024,Dr. Meltem Eren,6,Cumartesi,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
+CS1337,P012,Psikiyatri,D024,Dr. Meltem Eren,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:00,30,0
+CS1338,P012,Psikiyatri,D024,Dr. Meltem Eren,7,Pazar,Hafta Sonu (Kapalı),Sabah,09:30,30,0
+CS1339,P012,Psikiyatri,D024,Dr. Meltem Eren,7,Pazar,Hafta Sonu (Kapalı),Sabah,10:30,30,0
+CS1340,P012,Psikiyatri,D024,Dr. Meltem Eren,7,Pazar,Hafta Sonu (Kapalı),Sabah,11:30,30,0
+CS1341,P012,Psikiyatri,D024,Dr. Meltem Eren,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,13:30,30,0
+CS1342,P012,Psikiyatri,D024,Dr. Meltem Eren,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,14:30,30,0
+CS1343,P012,Psikiyatri,D024,Dr. Meltem Eren,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,15:30,30,0
+CS1344,P012,Psikiyatri,D024,Dr. Meltem Eren,7,Pazar,Hafta Sonu (Kapalı),Öğleden Sonra,16:30,30,0
