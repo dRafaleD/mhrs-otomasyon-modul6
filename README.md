@@ -13,7 +13,7 @@ Bu proje, MHRS otomasyon sistemi için **KVKK uyumlu** sentetik hasta, doktor, p
 ### Çekirdek Görevler
 - `modul1_sabitler.py` — Ortak 81 il (nüfus ağırlıklı), 12 poliklinik, 24 normalize doktor (`D001`–`D024`) ve çalışma saat dilimleri.
 - `modul1_cekirdek1.py` — **Çekirdek 1:** Anonim hasta (`hastalar.csv`), doktor (`doktorlar.csv`) ve hafta içi çakışmasız randevu (`randevular.csv`, `mhrs_modul1.db`) tablolarını üretir.
-- `modul1_cekirdek2.py` — **Çekirdek 2:** Şikayet metinleri (`sikayetler.csv`) ve hasta bazlı geçmiş no-show verilerini (`hasta_noshow_gecmisi.csv`) üretir. Tek başına veya `--hastalar` / `--randevular` / `--db` ile Çekirdek 1'e bağlı çalışabilir.
+- `modul1_cekirdek2.py` — **Çekirdek 2:** Şikayet metinleri (`sikayetler.csv`) ve hasta bazlı geçmiş no-show verilerini (`hasta_noshow_gecmisi.csv`) üretir. Tek başına veya `--hastalar` / `--randevular` / `--db` ile Çekirdek 1'e bağlı çalışabilir...
 - `modul1_cekirdek3.py` — **Çekirdek 3:** Poliklinik (`poliklinikler.csv`) ve doktor çalışma saatleri (`doktor_calisma_saatleri.csv`) tablolarını `doktor_id` ilişkisiyle üretir (`WHERE aktif_mi = 1` ile aktif hafta içi slotlar filtrelenir).
 
 ### Tamamlayıcı (Bonus) Görevler & Çalıştırıcı
