@@ -292,16 +292,21 @@ def render(db_path: Path) -> None:
 
         # Randevu Onaylama veya Yedek Listeye Katılma
         if not musait_slotlar.empty:
-            secenekler = [
-                f"{row['saat']} — {row['doktor']} ({row['zaman_dilimi']})"
+            slot_anahtarlar = [
+                f"{row['doktor_id']}|{row['saat']}"
                 for _, row in musait_slotlar.iterrows()
             ]
-            secilen_idx = st.selectbox(
+            slot_etiketler = {
+                f"{row['doktor_id']}|{row['saat']}": f"{row['saat']} — {row['doktor']} ({row['zaman_dilimi']})"
+                for _, row in musait_slotlar.iterrows()
+            }
+            secilen_anahtar = st.selectbox(
                 "Uygun doktor ve saati seçin:",
-                options=list(range(len(secenekler))),
-                format_func=lambda i: secenekler[i],
-                key="akilli_slot_idx",
+                options=slot_anahtarlar,
+                format_func=lambda k: slot_etiketler[k],
+                key=f"akilli_slot_{poliklinik}_{secilen_tarih}_{len(slot_anahtarlar)}",
             )
+            secilen_idx = slot_anahtarlar.index(secilen_anahtar)
             secilen_satir = musait_slotlar.iloc[secilen_idx]
 
             b1, b2 = st.columns([1.4, 1])

@@ -56,26 +56,27 @@ def render(db_path: Path) -> None:
         st.markdown("#### 🛡️ Yapay Zekâ Otomasyon Etki Özeti *(Başhekim / Yönetici Görünümü)*")
         h1, h2, h3, h4 = st.columns(4)
         h1.metric(
-            "Bu Ay AI ile Boş Kalmaktan Kurtarılan Randevu",
+            "AI Kurtarılan Randevu",
             f"{toplam_kurtarilan:,}",
-            f"+{canli_ek} bu oturumda canlı" if canli_ek > 0 else "Canlı takip aktif",
+            f"+{canli_ek} canlı" if canli_ek > 0 else "Canlı aktif",
+            help="Bu ay yapay zekâ sayesinde boş kalmaktan kurtarılan toplam randevu sayısı",
         )
         h2.metric(
-            "Kazanılan Hekim Mesai Süresi",
-            f"{kurtarilan_saat:,.1f} saat",
+            "Kazanılan Hekim Süresi",
+            f"{kurtarilan_saat:,.1f} sa",
             "30 dk / slot",
             delta_color="off",
         )
         h3.metric(
-            "Canlı Yedek Liste Ataması (Modül 5)",
+            "Yedek Liste Ataması",
             f"{canli_yedek}",
-            f"{len(st.session_state.get('aktif_teklifler', []))} bekleyen teklif",
+            f"{len(st.session_state.get('aktif_teklifler', []))} bekleyen",
             delta_color="off",
         )
         h4.metric(
-            "Canlı Çifte Randevu / Overbooking (Modül 3)",
+            "Çifte Randevu (M3)",
             f"{canli_overbook}",
-            f"{st.session_state.get('canli_erken_iptal', 0)} chatbot erken iptal",
+            f"{st.session_state.get('canli_erken_iptal', 0)} erken iptal",
             delta_color="off",
         )
 

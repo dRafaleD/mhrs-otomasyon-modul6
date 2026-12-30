@@ -142,7 +142,7 @@ def kenar_cubugunu_ciz(db_path: Path) -> None:
         if col_b1.button("🔄 Yenile", width="stretch"):
             st.cache_data.clear()
             st.rerun()
-        if col_b2.button("♻️ Demoyu Sıfırla", width="stretch"):
+        if col_b2.button("♻️ Sıfırla", width="stretch"):
             st.session_state.clear()
             st.rerun()
 

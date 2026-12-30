@@ -298,29 +298,24 @@ def render(db_path: Path) -> None:
     if not aktif_df.empty:
         rid_listesi = aktif_df["randevu_id"].tolist()
         son_rid = st.session_state.get("son_olusturulan_randevu_id")
-        if son_rid and son_rid in rid_listesi and st.session_state.get("m4_son_senkron_rid") != son_rid:
-            st.session_state["m4_secili_rid"] = son_rid
-            st.session_state["m4_son_senkron_rid"] = son_rid
-        elif st.session_state.get("m4_secili_rid") not in rid_listesi:
-            st.session_state["m4_secili_rid"] = rid_listesi[0]
-        varsayilan_idx = rid_listesi.index(st.session_state["m4_secili_rid"])
+        varsayilan_idx = rid_listesi.index(son_rid) if son_rid in rid_listesi else 0
+        rid_etiket = {
+            str(r.randevu_id): (
+                f"{r.randevu_id} — {r.poliklinik} | {r.doktor} | "
+                f"{r.randevu_tarihi} {r.saat} ({r.hasta_id})"
+            )
+            for r in aktif_df.itertuples(index=False)
+        }
 
         with st.container(border=True):
             c1, c2, c3 = st.columns([2.2, 1, 1.1])
             with c1:
                 secili_rid = st.selectbox(
-                    "⏰ 24 Saat Teyit Gönderilecek Aktif Randevu *(Akıllı Randevu'dan aldıklarınız en üsttedir)*:",
+                    "⏰ 24 Saat Teyit Gönderilecek Aktif Randevu *(Yeni oluşturduklarınız otomatik seçilir)*:",
                     options=rid_listesi,
                     index=varsayilan_idx,
-                    format_func=lambda rid: (
-                        f"{rid} — "
-                        f"{aktif_df.loc[aktif_df['randevu_id'] == rid, 'poliklinik'].iloc[0]} | "
-                        f"{aktif_df.loc[aktif_df['randevu_id'] == rid, 'doktor'].iloc[0]} | "
-                        f"{aktif_df.loc[aktif_df['randevu_id'] == rid, 'randevu_tarihi'].iloc[0]} "
-                        f"{aktif_df.loc[aktif_df['randevu_id'] == rid, 'saat'].iloc[0]} "
-                        f"({aktif_df.loc[aktif_df['randevu_id'] == rid, 'hasta_id'].iloc[0]})"
-                    ),
-                    key="m4_secili_rid",
+                    format_func=lambda rid: rid_etiket.get(rid, rid),
+                    key=f"m4_secili_rid_{son_rid or 'init'}",
                 )
             aktif_kayit = aktif_df[aktif_df["randevu_id"] == secili_rid].iloc[0]
             with c2:
