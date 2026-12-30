@@ -1,12 +1,13 @@
-"""Modül 4 Sekmesi: İletişim ve Diyalog Otomasyonu (Chatbot).
+"""Modül 4 Sekmesi: İletişim ve Diyalog Otomasyonu (Chatbot & 24 Saat Teyit).
 
-İçerdiği Özellikler:
-- Çekirdek 1: Streamlit üzerinde mesajlaşma ekranı (`st.chat_input`) ve temel akış
-- Çekirdek 2: Kullanıcı mesajından 'Randevu Al', 'İptal Et', 'Teyit' niyetini anlama
-- Çekirdek 3: Mesaj içinden bölüm (poliklinik) ve saat bilgisini ayıklayıp işleme alma
+Ortak sistem motoruna (`sistem_motoru.py`) doğrudan bağlıdır:
+- Çekirdek 1: Streamlit mesajlaşma ekranı (`st.chat_input`) ve sohbet akışı
+- Çekirdek 2: Doğal dilden 'Randevu Al', 'İptal Et', 'Teyit (Evet/Hayır/Gelemeyeceğim)' niyeti anlama
+- Çekirdek 3: Mesaj içinden poliklinik ve saat (SS:DD) bilgisini ayıklayıp gerçek randevu oluşturma
 - Bonus 1: Randevuya 24 saat kala gönderilecek teyit mesajı simülasyonu
-- Bonus 2: Hastanın 'Evet/Hayır' teyit yanıtına göre randevu durumunu güncelleme
-- Bonus 3: Anlaşılmayan veya eksik mesajlarda kullanıcıyı yönlendiren diyaloglar
+- Bonus 2: Hastanın 'Evet / Gelemeyeceğim / İptal Et' yanıtına göre ortak randevu tablosunu
+           anında güncelleme ve iptalde Modül 5 Yedek Liste teklif motorunu otomatik tetikleme
+- Bonus 3: Anlaşılmayan veya eksik mesajlarda yönlendirici diyaloglar
 """
 
 from __future__ import annotations
@@ -19,9 +20,17 @@ import pandas as pd
 import streamlit as st
 
 from modules.db_utils import tablo_yukle
+from modules.sistem_motoru import (
+    AKTIF_DURUMLAR,
+    VARSAYILAN_TARIHLER,
+    durumu_baslat,
+    olay_kaydet,
+    randevu_iptal_ve_teklif_olustur,
+    randevu_olustur,
+)
 
 MODUL_DURUMU = "Aktif"
-MODUL_ACIKLAMA = "Doğal dil ile randevu alma, iptal etme, bölüm/saat ayıklama ve 24 saat teyit otomasyonu."
+MODUL_ACIKLAMA = "Doğal dil ile randevu alma, iptal etme, 24 saat teyit ve Modül 5 otomatik yedek tetikleme."
 
 BOLUM_ESANLAMLARI: dict[str, list[str]] = {
     "Kardiyoloji": ["kardiyoloji", "kalp"],
@@ -43,12 +52,21 @@ def niyet_analiz_et(mesaj: str) -> str:
     """Kullanıcı mesajından temel niyeti (intent) belirler (Çekirdek 2)."""
     kucuk = mesaj.lower().strip()
 
-    if kucuk in {"evet", "onaylıyorum", "onayla", "geleceğim", "gelecegim", "tamam", "tabii"}:
+    if kucuk in {"evet", "onaylıyorum", "onayla", "geleceğim", "gelecegim", "tamam", "tabii", "geliyorum"}:
         return "teyit_evet"
-    if kucuk in {"hayır", "hayir", "gelemeyeceğim", "gelemeyecegim", "iptal", "vazgeçtim"}:
+    if kucuk in {
+        "hayır",
+        "hayir",
+        "gelemeyeceğim",
+        "gelemeyecegim",
+        "iptal",
+        "iptal et",
+        "vazgeçtim",
+        "gelmeyeceğim",
+    }:
         return "teyit_hayir"
 
-    if any(k in kucuk for k in ["iptal", "vazgeç", "sildirmek", "sil", "gelemeyeceğim"]):
+    if any(k in kucuk for k in ["iptal", "vazgeç", "sildirmek", "sil", "gelemeyeceğim", "gelemeyecegim"]):
         return "iptal_et"
     if any(k in kucuk for k in ["randevu al", "randevu istiyorum", "muayene olmak", "randevu", "yer var mı", "almak istiyorum"]):
         return "randevu_al"
@@ -81,7 +99,8 @@ def bolum_ve_saat_ayikla(mesaj: str) -> tuple[str | None, str | None]:
     return bulunan_bolum, bulunan_saat
 
 
-def _state_hazirla(db_path: Path) -> None:
+def _chat_state_hazirla(db_path: Path) -> None:
+    durumu_baslat(db_path)
     if "m4_mesajlar" not in st.session_state:
         st.session_state["m4_mesajlar"] = [
             {
@@ -89,167 +108,213 @@ def _state_hazirla(db_path: Path) -> None:
                 "content": (
                     "Merhaba! Ben **MHRS Akıllı Randevu Asistanı** 👋\n\n"
                     "Bana doğal dille yazabilirsiniz:\n"
-                    "- *\"Kardiyoloji bölümüne saat 10:00'da randevu almak istiyorum\"*\n"
+                    "- *\"Kardiyoloji bölümüne saat 10:30'da randevu almak istiyorum\"*\n"
                     "- *\"Dahiliye randevumu iptal etmek istiyorum\"*\n"
-                    "- Yukarıdaki simülasyondan 24 saat teyit mesajı gönderip **Evet / Hayır** ile yanıtlayabilirsiniz."
+                    "- Yukarıdaki **24 Saat Teyit Gönder** butonuna basıp **`Evet`** veya **`Gelemeyeceğim`** yazarak "
+                    "**Modül 5 Yedek Liste** otomasyonunu anında tetikleyebilirsiniz."
                 ),
             }
         ]
-    if "m4_teyit_bekleyen" not in st.session_state:
-        df_r = tablo_yukle("randevular", str(db_path))
-        if not df_r.empty:
-            aday = df_r[df_r["durum"].isin(["Onaylandı", "Beklemede"])].head(1)
-            if not aday.empty:
-                r = aday.iloc[0]
-                st.session_state["m4_aktif_randevu"] = {
-                    "randevu_id": str(r["randevu_id"]),
-                    "hasta_id": str(r["hasta_id"]),
-                    "poliklinik": str(r["poliklinik"]),
-                    "doktor": str(r["doktor"]),
-                    "tarih": str(r["randevu_tarihi"]),
-                    "saat": str(r["saat"]),
-                    "durum": str(r["durum"]),
-                }
-        st.session_state["m4_teyit_bekleyen"] = False
-    if "m4_islemler" not in st.session_state:
-        st.session_state["m4_islemler"] = []
+    st.session_state.setdefault("m4_teyit_bekleyen_rid", None)
+    st.session_state.setdefault("m4_islemler", [])
 
 
-def _yanit_uret(kullanici_mesaji: str) -> str:
+def _aktif_randevu_getir(secili_rid: str | None) -> dict | None:
+    df_r: pd.DataFrame = st.session_state["canli_randevular"]
+    if df_r.empty:
+        return None
+    if secili_rid:
+        m = df_r[df_r["randevu_id"] == secili_rid]
+        if not m.empty:
+            return m.iloc[0].to_dict()
+    aktif = df_r[df_r["durum"].isin(AKTIF_DURUMLAR)]
+    return aktif.iloc[0].to_dict() if not aktif.empty else None
+
+
+def _yanit_uret(kullanici_mesaji: str, secili_rid: str | None, db_path: Path) -> str:
     niyet = niyet_analiz_et(kullanici_mesaji)
     bolum, saat = bolum_ve_saat_ayikla(kullanici_mesaji)
-    aktif = st.session_state.get("m4_aktif_randevu")
+    hedef_rid = st.session_state.get("m4_teyit_bekleyen_rid") or secili_rid
+    aktif = _aktif_randevu_getir(hedef_rid)
 
-    # Bonus 2: Teyit yanıtı (Evet / Hayır)
-    if st.session_state.get("m4_teyit_bekleyen") and niyet in {"teyit_evet", "teyit_hayir"} and aktif:
-        st.session_state["m4_teyit_bekleyen"] = False
+    # Bonus 2: 24 Saat Teyit Yanıtı (Evet / Gelemeyeceğim / Hayır / İptal Et)
+    if st.session_state.get("m4_teyit_bekleyen_rid") and niyet in {"teyit_evet", "teyit_hayir", "iptal_et"} and aktif:
+        rid = str(aktif["randevu_id"])
+        st.session_state["m4_teyit_bekleyen_rid"] = None
+
         if niyet == "teyit_evet":
-            aktif["durum"] = "Teyit Edildi (Gelecek)"
-            st.session_state["m4_islemler"].append(
+            df_r = st.session_state["canli_randevular"]
+            df_r.loc[df_r["randevu_id"] == rid, "durum"] = "Teyit Edildi (Gelecek)"
+            df_r.loc[df_r["randevu_id"] == rid, "onay_durumu"] = "Chatbot 24s Teyit Edildi"
+            st.session_state["canli_randevular"] = df_r
+            olay_kaydet("Modül 4 (Chatbot)", f"{rid} ({aktif['poliklinik']} {aktif['saat']}) 24 saat teyidiyle onaylandı.")
+            st.session_state["m4_islemler"].insert(
+                0,
                 {
                     "Zaman": datetime.now().strftime("%H:%M:%S"),
                     "İşlem": "24s Teyit → Evet",
-                    "Detay": f"{aktif['randevu_id']} ({aktif['poliklinik']} {aktif['saat']}) onaylandı",
-                }
+                    "Detay": f"{rid} ({aktif['poliklinik']} {aktif['saat']}) onaylandı",
+                },
             )
             return (
-                f"✅ Teşekkürler! **{aktif['randevu_id']}** numaralı "
-                f"**{aktif['poliklinik']}** ({aktif['tarih']} {aktif['saat']}) randevunuz "
-                "**Teyit Edildi (Gelecek)** olarak güncellendi."
-            )
-        else:
-            aktif["durum"] = "İptal Edildi"
-            st.session_state["m4_islemler"].append(
-                {
-                    "Zaman": datetime.now().strftime("%H:%M:%S"),
-                    "İşlem": "24s Teyit → Hayır",
-                    "Detay": f"{aktif['randevu_id']} ({aktif['poliklinik']} {aktif['saat']}) iptal edildi",
-                }
-            )
-            return (
-                f"🔄 Anlaşıldı. **{aktif['randevu_id']}** numaralı randevunuz "
-                "**İptal Edildi** olarak güncellendi ve boşalan slot yedek listeye aktarıldı."
+                f"✅ Teşekkürler! **{rid}** numaralı **{aktif['poliklinik']}** "
+                f"({aktif['randevu_tarihi']} {aktif['saat']}) randevunuz **Teyit Edildi (Gelecek)** olarak güncellendi."
             )
 
+        # Gelemeyeceğim / Hayır / İptal Et → GERÇEK İPTAL + MODÜL 5 TETİKLEME!
+        sonuc = randevu_iptal_ve_teklif_olustur(
+            rid, kaynak="Chatbot (Modül 4)", db_path=db_path, otomatik_ata=False
+        )
+        st.session_state["m4_islemler"].insert(
+            0,
+            {
+                "Zaman": datetime.now().strftime("%H:%M:%S"),
+                "İşlem": "24s Teyit → İptal",
+                "Detay": f"{rid} iptal edildi → Modül 5 tetiklendi",
+            },
+        )
+        return (
+            f"🔄 Anlaşıldı. **{rid}** numaralı **{aktif['poliklinik']}** ({aktif['randevu_tarihi']} {aktif['saat']}) "
+            "randevunuz **anında iptal edildi**.\n\n"
+            f"⚡ **Modül 5 (Yedek Liste) Otomatik Tetiklendi:**  \n{sonuc['mesaj']}\n\n"
+            "👉 **🔄 Modül 5: İptal & Yedek Liste** sekmesinden yedek hastanın onayını verebilirsiniz!"
+        )
+
     if niyet == "selamlama":
-        return "Merhaba! Size randevu **alma**, **iptal etme** veya **teyit** konularında yardımcı olabilirim. Hangi bölüm için işlem yapmak istersiniz?"
+        return "Merhaba! Size randevu **alma**, **iptal etme** veya **24 saat teyit** işlemlerinde yardımcı olabilirim. Hangi bölüm için işlem yapmak istersiniz?"
 
     if niyet == "yardim":
         return (
-            "Şu komutları kullanabilirsiniz:\n"
-            "- **Randevu almak için:** `Ortopedi için 14:00 randevu almak istiyorum`\n"
-            "- **İptal etmek için:** `Kardiyoloji 10:00 randevumu iptal et`\n"
-            "- **Teyit yanıtı için:** `Evet` veya `Hayır`"
+            "Şu doğal dil komutlarını kullanabilirsiniz:\n"
+            "- **Randevu almak için:** `Kardiyoloji için saat 10:30 randevu al`\n"
+            "- **İptal etmek için:** `Randevumu iptal et` veya `Gelemeyeceğim`\n"
+            "- **Teyit yanıtı için:** `Evet` veya `Gelemeyeceğim`"
         )
 
     if niyet == "randevu_al":
         if bolum and saat:
-            st.session_state["m4_islemler"].append(
+            df_dok = tablo_yukle("doktorlar", str(db_path))
+            dok_eslesme = df_dok[df_dok["poliklinik"] == bolum]
+            dok_id = str(dok_eslesme.iloc[0]["doktor_id"]) if not dok_eslesme.empty else "D001"
+            dok_adi = str(dok_eslesme.iloc[0]["doktor_adi"]) if not dok_eslesme.empty else "Dr. Nöbetçi"
+            kayit = randevu_olustur(
+                hasta_id="H00001",
+                poliklinik=bolum,
+                doktor_id=dok_id,
+                doktor_adi=dok_adi,
+                tarih_str=VARSAYILAN_TARIHLER[0],
+                saat=saat,
+                overbooking=False,
+                kaynak="Chatbot (Modül 4)",
+            )
+            st.session_state["m4_islemler"].insert(
+                0,
                 {
                     "Zaman": datetime.now().strftime("%H:%M:%S"),
                     "İşlem": "Randevu Al",
-                    "Detay": f"{bolum} — {saat}",
-                }
+                    "Detay": f"{kayit['randevu_id']} — {bolum} {saat}",
+                },
             )
             return (
                 f"✅ **Niyet:** `Randevu Al` | **Bölüm:** `{bolum}` | **Saat:** `{saat}`\n\n"
-                f"**{bolum}** polikliniğinde saat **{saat}** için ön randevu talebiniz oluşturuldu!"
+                f"**{kayit['randevu_id']}** numaralı randevunuz oluşturuldu: **{dok_adi}** — "
+                f"{kayit['randevu_tarihi']} **{saat}**!"
             )
+
         eksik = []
         if not bolum:
             eksik.append("**bölüm** (örn: Kardiyoloji, Dahiliye, Göz)")
         if not saat:
-            eksik.append("**saat** (örn: 10:00, 14:30)")
+            eksik.append("**saat** (örn: 10:30, 14:30)")
         return (
-            f"📝 Randevu almak istediğinizi anladım, ancak şu bilgiler eksik: {', '.join(eksik)}.\n\n"
-            "Örnek: *\"Göz Hastalıkları için 11:00'de randevu al\"*"
+            f"📝 Randevu almak istediğinizi anladım ancak şu bilgiler eksik: {', '.join(eksik)}.\n\n"
+            "Örnek: *\"Göz Hastalıkları için 11:30'da randevu al\"*"
         )
 
-    if niyet == "iptal_et":
-        hedef_bolum = bolum or (aktif["poliklinik"] if aktif else "Belirtilmedi")
-        hedef_saat = saat or (aktif["saat"] if aktif else "Belirtilmedi")
-        if aktif and (bolum is None or bolum == aktif["poliklinik"]):
-            aktif["durum"] = "İptal Edildi"
-        st.session_state["m4_islemler"].append(
-            {
-                "Zaman": datetime.now().strftime("%H:%M:%S"),
-                "İşlem": "İptal Et",
-                "Detay": f"{hedef_bolum} — {hedef_saat}",
-            }
-        )
-        return (
-            f"🗑️ **Niyet:** `İptal Et` | **Bölüm:** `{hedef_bolum}` | **Saat:** `{hedef_saat}`\n\n"
-            "Randevu iptal talebiniz işleme alındı. Boşalan kontenjan Modül 5 yedek listesine bildirildi."
-        )
+    if niyet in {"iptal_et", "teyit_hayir"}:
+        if aktif and str(aktif["durum"]) in AKTIF_DURUMLAR:
+            rid = str(aktif["randevu_id"])
+            sonuc = randevu_iptal_ve_teklif_olustur(
+                rid, kaynak="Chatbot (Modül 4)", db_path=db_path, otomatik_ata=False
+            )
+            st.session_state["m4_islemler"].insert(
+                0,
+                {
+                    "Zaman": datetime.now().strftime("%H:%M:%S"),
+                    "İşlem": "İptal Et → Modül 5",
+                    "Detay": f"{rid} ({aktif['poliklinik']} {aktif['saat']})",
+                },
+            )
+            return (
+                f"🗑️ **Niyet:** `İptal Et` — **{rid}** ({aktif['poliklinik']} • {aktif['randevu_tarihi']} {aktif['saat']}) iptal edildi.\n\n"
+                f"⚡ **Modül 5 (Yedek Liste) Otomatik Tetiklendi:**  \n{sonuc['mesaj']}"
+            )
+        return "Şu an iptal edilecek aktif bir randevu seçili değil. Yukarıdan aktif bir randevu seçebilirsiniz."
 
-    # Bonus 3: Anlaşılmayan mesajlarda yönlendirici diyalog
     return (
         "🤔 Mesajınızı tam olarak anlayamadım.\n\n"
         "Lütfen **yapmak istediğiniz işlemi**, **poliklinik adını** ve **saat bilgisini** yazın:\n"
-        "- *\"Dahiliye bölümüne saat 09:00 randevu al\"*\n"
-        "- *\"KBB 13:30 randevumu iptal et\"*"
+        "- *\"Dahiliye bölümüne saat 09:30 randevu al\"*\n"
+        "- *\"Randevumu iptal et\"* veya 24 saat teyit için *\"Evet\"* / *\"Gelemeyeceğim\"*"
     )
 
 
 def render(db_path: Path) -> None:
     """Modül 4 (Chatbot) sekmesini çizer."""
-    st.subheader("💬 Modül 4: İletişim ve Diyalog Otomasyonu (Chatbot)")
+    _chat_state_hazirla(db_path)
+
+    st.subheader("💬 Modül 4: İletişim ve Diyalog Otomasyonu (Chatbot & 24s Teyit)")
     st.caption(
-        "Doğal dil niyet analizi (Randevu Al / İptal Et), bölüm-saat ayıklama, "
-        "24 saat teyit simülasyonu ve Evet/Hayır durum güncelleme."
+        "Doğal dil niyet analizi, bölüm/saat ayıklama, 24 saat kala teyit simülasyonu ve "
+        "iptal anında Modül 5 Yedek Liste motorunu gerçek zamanlı tetikleme."
     )
 
-    _state_hazirla(db_path)
+    df_r: pd.DataFrame = st.session_state["canli_randevular"]
+    aktif_df = df_r[df_r["durum"].isin(AKTIF_DURUMLAR)].head(25)
 
-    # Bonus 1 & 2: 24 Saat Kala Teyit Simülasyonu Paneli
-    aktif = st.session_state.get("m4_aktif_randevu")
-    if aktif:
+    secili_rid = None
+    if not aktif_df.empty:
+        rid_listesi = aktif_df["randevu_id"].tolist()
+        son_rid = st.session_state.get("son_olusturulan_randevu_id")
+        varsayilan_idx = rid_listesi.index(son_rid) if son_rid in rid_listesi else 0
+
         with st.container(border=True):
-            c1, c2, c3 = st.columns([2, 1.2, 1])
+            c1, c2, c3 = st.columns([2.2, 1, 1.1])
             with c1:
-                st.markdown(
-                    f"**⏰ 24 Saat Kala Teyit Simülasyonu *(Bonus 1 & 2)***  \n"
-                    f"Aktif Randevu: `{aktif['randevu_id']}` • **{aktif['poliklinik']}** "
-                    f"({aktif['doktor']}) — {aktif['tarih']} {aktif['saat']}"
+                secili_rid = st.selectbox(
+                    "⏰ 24 Saat Teyit Gönderilecek Aktif Randevu *(Akıllı Randevu'dan aldıklarınız en üsttedir)*:",
+                    options=rid_listesi,
+                    index=varsayilan_idx,
+                    format_func=lambda rid: (
+                        f"{rid} — "
+                        f"{aktif_df.loc[aktif_df['randevu_id'] == rid, 'poliklinik'].iloc[0]} | "
+                        f"{aktif_df.loc[aktif_df['randevu_id'] == rid, 'doktor'].iloc[0]} | "
+                        f"{aktif_df.loc[aktif_df['randevu_id'] == rid, 'randevu_tarihi'].iloc[0]} "
+                        f"{aktif_df.loc[aktif_df['randevu_id'] == rid, 'saat'].iloc[0]} "
+                        f"({aktif_df.loc[aktif_df['randevu_id'] == rid, 'hasta_id'].iloc[0]})"
+                    ),
+                    key="m4_secili_rid",
                 )
+            aktif_kayit = aktif_df[aktif_df["randevu_id"] == secili_rid].iloc[0]
             with c2:
-                st.metric("Randevu Durumu", aktif["durum"])
+                st.metric("Mevcut Durum", str(aktif_kayit["durum"]))
             with c3:
-                if st.button("📨 Teyit Mesajı Gönder", width="stretch", key="m4_teyit_btn"):
-                    st.session_state["m4_teyit_bekleyen"] = True
+                st.write("")
+                if st.button("📨 24s Teyit Gönder", type="primary", width="stretch", key="m4_teyit_btn"):
+                    st.session_state["m4_teyit_bekleyen_rid"] = secili_rid
                     st.session_state["m4_mesajlar"].append(
                         {
                             "role": "assistant",
                             "content": (
-                                f"🔔 **24 Saat Hatırlatması:** {aktif['tarih']} günü saat **{aktif['saat']}**'daki "
-                                f"**{aktif['poliklinik']}** ({aktif['doktor']}) randevunuza gelecek misiniz?\n\n"
-                                "Lütfen sohbet kutusuna **`Evet`** veya **`Hayır`** yazın."
+                                f"🔔 **24 Saat Teyit Mesajı (`{secili_rid}`):**  \n"
+                                f"*\"{aktif_kayit['randevu_tarihi']} günü saat **{aktif_kayit['saat']}**'te "
+                                f"**{aktif_kayit['poliklinik']}** ({aktif_kayit['doktor']}) randevunuz var. "
+                                "Gelecek misiniz? (**Evet** / **Gelemeyeceğim**)\"*"
                             ),
                         }
                     )
                     st.rerun()
 
-    # Çekirdek 1: Sohbet Ekranı
     col_chat, col_log = st.columns([1.8, 1])
     with col_chat:
         st.markdown("#### Sohbet Akışı")
@@ -260,12 +325,12 @@ def render(db_path: Path) -> None:
                     st.markdown(msg["content"])
 
         kullanici_girisi = st.chat_input(
-            "Örn: Kardiyoloji bölümüne saat 10:00'da randevu al...",
+            "Örn: Kardiyoloji bölümüne saat 10:30'da randevu al veya Gelemeyeceğim...",
             key="m4_chat_input",
         )
         if kullanici_girisi:
             st.session_state["m4_mesajlar"].append({"role": "user", "content": kullanici_girisi})
-            cevap = _yanit_uret(kullanici_girisi)
+            cevap = _yanit_uret(kullanici_girisi, secili_rid, db_path)
             st.session_state["m4_mesajlar"].append({"role": "assistant", "content": cevap})
             st.rerun()
 
@@ -273,23 +338,25 @@ def render(db_path: Path) -> None:
         st.markdown("#### Hızlı Test Komutları")
         for idx, (etiket, komut) in enumerate(
             [
-                ("📅 Kardiyoloji 10:00 Al", "Kardiyoloji bölümüne saat 10:00'da randevu al"),
-                ("🗑️ KBB İptal Et", "KBB 13:30 randevumu iptal et"),
+                ("📅 Kardiyoloji 10:30 Al", "Kardiyoloji bölümüne saat 10:30'da randevu al"),
                 ("✅ Teyit: Evet", "Evet"),
-                ("❌ Teyit: Hayır", "Hayır"),
+                ("❌ Teyit: Gelemeyeceğim (İptal → Modül 5)", "Gelemeyeceğim"),
+                ("🗑️ Aktif Randevuyu İptal Et", "Randevumu iptal etmek istiyorum"),
             ]
         ):
             if st.button(etiket, width="stretch", key=f"m4_quick_{idx}"):
                 st.session_state["m4_mesajlar"].append({"role": "user", "content": komut})
-                st.session_state["m4_mesajlar"].append({"role": "assistant", "content": _yanit_uret(komut)})
+                st.session_state["m4_mesajlar"].append(
+                    {"role": "assistant", "content": _yanit_uret(komut, secili_rid, db_path)}
+                )
                 st.rerun()
 
         if st.button("🧹 Sohbeti Temizle", width="stretch", key="m4_clear"):
             st.session_state["m4_mesajlar"] = st.session_state["m4_mesajlar"][:1]
-            st.session_state["m4_teyit_bekleyen"] = False
+            st.session_state["m4_teyit_bekleyen_rid"] = None
             st.rerun()
 
-        st.markdown("#### İşlem Özeti")
+        st.markdown("#### Sohbet İşlem Özeti")
         if st.session_state["m4_islemler"]:
             st.dataframe(pd.DataFrame(st.session_state["m4_islemler"]), width="stretch", hide_index=True)
         else:

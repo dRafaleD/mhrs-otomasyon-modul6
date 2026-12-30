@@ -3,10 +3,10 @@
 Modül 6: Sistem Mimarisi, Entegrasyon ve Yönetim Paneli
 Çekirdek 1 Sorumlusu: Eren Erdoğan
 
-Bu dosya tüm 6 modülü tek bir Streamlit arayüzünde sekmeler (`st.tabs`)
-halinde toplar. Her sekme hata izolasyonu (`try/except`) ile çalıştırılır;
-böylece Bağımsızlık İlkesi gereği bir modüldeki hata diğer modülleri
-çökertmez.
+Bu dosya tüm 6 modülü ve uçtan uca entegre Akıllı Randevu (1→2→3→4→5)
+akışını tek bir Streamlit arayüzünde sekmeler (`st.tabs`) halinde toplar.
+Her sekme hata izolasyonu (`try/except`) ile çalıştırılır; böylece
+Bağımsızlık İlkesi gereği bir modüldeki hata diğer modülleri çökertmez.
 
 Çalıştırma:
     streamlit run app.py
@@ -21,6 +21,7 @@ from typing import Callable
 import streamlit as st
 
 from modules import (
+    akilli_randevu_tab,
     modul1_tab,
     modul2_tab,
     modul3_tab,
@@ -29,6 +30,7 @@ from modules import (
     modul6_tab,
 )
 from modules.db_utils import get_db_path, sistem_ozeti_getir
+from modules.sistem_motoru import durumu_baslat
 
 # ---------------------------------------------------------------------------
 # Sayfa Yapılandırması
@@ -40,8 +42,14 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-# Modül kayıt defteri: Sekme etiketi, modül nesnesi ve entegrasyon sorumlusu
+# Modül kayıt defteri: İlk sekme uçtan uca Akıllı Randevu akışı, ardından Modül 1–6
 MODUL_KAYITLARI = [
+    {
+        "etiket": "🎯 Akıllı Randevu (1→2→3)",
+        "kisa_ad": "Uçtan Uca Akış",
+        "modul": akilli_randevu_tab,
+        "entegrasyon": "Tüm Modüller (Entegre)",
+    },
     {
         "etiket": "📊 Modül 1: Veri Yönetimi",
         "kisa_ad": "Modül 1 (Veri)",
@@ -99,7 +107,7 @@ def guvenli_modul_calistir(
 
 
 def kenar_cubugunu_ciz(db_path: Path) -> None:
-    """Sol kenar çubuğunda sistem ve modül entegrasyon durumunu gösterir."""
+    """Sol kenar çubuğunda sistem, canlı otomasyon ve modül durumlarını gösterir."""
     with st.sidebar:
         st.markdown("## 🏥 MHRS Otomasyon")
         st.caption("Yapay Zeka Destekli Otomasyon Dersi")
@@ -109,18 +117,33 @@ def kenar_cubugunu_ciz(db_path: Path) -> None:
         st.markdown("### 🗄️ Veri Altyapısı")
         if ozet["db_var"]:
             sayilar = ozet["tablo_sayilari"]
+            canli_r_sayisi = len(st.session_state.get("canli_randevular", []))
             st.success("SQLite veritabanı bağlı (`mhrs_modul1.db`)")
             st.caption(
                 f"Hasta: **{sayilar.get('hastalar', 0):,}** • "
-                f"Randevu: **{sayilar.get('randevular', 0):,}** • "
+                f"Randevu: **{canli_r_sayisi:,}** • "
                 f"Şikayet: **{sayilar.get('sikayetler', 0):,}**"
             )
             st.caption("🔒 KVKK Uyumlu (Anonim ID)")
         else:
             st.error("`mhrs_modul1.db` bulunamadı!")
 
-        if st.button("🔄 Veriyi Yenile", width="stretch"):
+        bekleyen_teklif = len(st.session_state.get("aktif_teklifler", []))
+        kurtarilan = (
+            st.session_state.get("canli_kurtarilan_yedek", 0)
+            + st.session_state.get("canli_kurtarilan_overbooking", 0)
+        )
+        if bekleyen_teklif > 0:
+            st.warning(f"📲 Modül 5'te **{bekleyen_teklif}** onay bekleyen yedek teklif var!")
+        if kurtarilan > 0:
+            st.info(f"🛡️ Bu oturumda **+{kurtarilan}** randevu AI ile kurtarıldı!")
+
+        col_b1, col_b2 = st.columns(2)
+        if col_b1.button("🔄 Yenile", width="stretch"):
             st.cache_data.clear()
+            st.rerun()
+        if col_b2.button("♻️ Demoyu Sıfırla", width="stretch"):
+            st.session_state.clear()
             st.rerun()
 
         st.divider()
@@ -144,16 +167,15 @@ def kenar_cubugunu_ciz(db_path: Path) -> None:
 def main() -> None:
     """Ana Streamlit uygulamasını başlatır."""
     db_path = get_db_path()
+    durumu_baslat(db_path)
     kenar_cubugunu_ciz(db_path)
 
-    # Üst Başlık
     st.title("🏥 MHRS Akıllı Randevu ve Otomasyon Sistemi")
     st.markdown(
-        "Tüm modülleri tek bir çatı altında toplayan merkezi yönetim ve "
-        "entegrasyon arayüzü *(Modül 6 — Çekirdek 1)*."
+        "Şikayet analizinden uygun randevuya yönlendirme, no-show tahmini, chatbot teyit, "
+        "akıllı yedek liste ve başhekim yönetim panelini tek çatıda birleştiren entegre otomasyon."
     )
 
-    # Tüm Modüller Sekmeler Halinde (st.tabs)
     sekme_etiketleri = [kayit["etiket"] for kayit in MODUL_KAYITLARI]
     sekmeler = st.tabs(sekme_etiketleri)
 

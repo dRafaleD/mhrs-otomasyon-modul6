@@ -2,10 +2,10 @@
 
 İçerdiği Özellikler:
 - Çekirdek 1: RandomForest ve Logistic Regression modellerini eğitip karşılaştırma
-- Çekirdek 2: Seçilen hasta için %0–100 arası 'Gelmeme Riski' yazdırma
-- Çekirdek 3: Risk puanı hesaplama ekranı (Streamlit arayüzü)
-- Bonus 1: Riski %70 üzeri olan saatlere otomatik yedek kontenjan açma kuralı
-- Bonus 2: Model tahmin başarısı (Accuracy, Precision, Recall, F1) grafikleri ve Confusion Matrix
+- Çekirdek 2: Seçilen hasta için %0–100 'Gelmeme Riski' ve 'Gelme Olasılığı' yazdırma
+- Çekirdek 3: Risk puanı hesaplama ekranı + PDF Somut Senaryo Simülatörü
+- Bonus 1: Gelmeme riski %70+ (Gelme olasılığı <= %30) saatlere otomatik çifte randevu (overbooking) kuralı
+- Bonus 2: Model tahmin başarısı (Accuracy, Precision, Recall, F1) grafikleri ve Karmaşıklık Matrisi
 - Bonus 3: Hava durumu ve haftanın gününe göre risk puanını dinamik güncelleme
 """
 
@@ -32,16 +32,17 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 
 from modules.db_utils import tablo_yukle
+from modules.sistem_motoru import durumu_baslat
 
 MODUL_DURUMU = "Aktif"
-MODUL_ACIKLAMA = "RandomForest/LogReg ile %0–100 no-show risk tahmini, yedek kontenjan kuralı ve metrik grafikleri."
+MODUL_ACIKLAMA = "RandomForest/LogReg ile gelme olasılığı tahmini, çifte randevu (overbooking) kuralı ve metrik grafikleri."
 
 HAVA_CARPANLARI: dict[str, int] = {
     "☀️ Açık / Güneşli": 0,
     "⛅ Parçalı Bulutlu": 2,
-    "🌧️ Yağmurlu": 9,
-    "❄️ Karlı / Buzlanma": 16,
-    "🌬️ Fırtına / Aşırı Rüzgar": 13,
+    "🌧️ Yağmurlu": 12,
+    "❄️ Karlı / Buzlanma": 18,
+    "🌬️ Fırtına / Aşırı Rüzgar": 14,
 }
 
 GUN_CARPANLARI: dict[str, int] = {
@@ -65,7 +66,7 @@ FEATURE_COLS = [
 
 
 @st.cache_resource(show_spinner=False)
-def _noshow_modelleri_egit(db_path_str: str) -> dict[str, Any]:
+def noshow_modelleri_getir(db_path_str: str) -> dict[str, Any]:
     """`randevular`, `hasta_noshow_gecmisi` ve `hastalar` verisiyle 2 model eğitir."""
     df_randevu = tablo_yukle("randevular", db_path_str)
     df_ns = tablo_yukle("hasta_noshow_gecmisi", db_path_str)
@@ -147,23 +148,55 @@ def _noshow_modelleri_egit(db_path_str: str) -> dict[str, Any]:
     }
 
 
+# Geriye dönük uyumluluk
+_noshow_modelleri_egit = noshow_modelleri_getir
+
+
+def noshow_tahmin_et(
+    ozellik_sozlugu: dict[str, float],
+    model_adi: str,
+    hava: str,
+    gun: str,
+    db_path_str: str,
+) -> dict[str, Any]:
+    """Tek bir hasta profili için Gelmeme Riski, Gelme Olasılığı ve Overbooking kararı döndürür."""
+    paket = noshow_modelleri_getir(db_path_str)
+    model = paket["modeller"][model_adi]
+    ozellik_df = pd.DataFrame([{col: float(ozellik_sozlugu.get(col, 0)) for col in FEATURE_COLS}])
+
+    ham_risk = float(model.predict_proba(ozellik_df)[0][1]) * 100
+    dinamik_ek = HAVA_CARPANLARI.get(hava, 0) + GUN_CARPANLARI.get(gun, 0)
+    gelmeme_riski = round(float(np.clip(ham_risk + dinamik_ek, 0, 100)), 1)
+    gelme_olasiligi = round(100.0 - gelmeme_riski, 1)
+    overbooking_gerekli = gelmeme_riski >= 70.0
+
+    return {
+        "ham_risk": round(ham_risk, 1),
+        "dinamik_ek": dinamik_ek,
+        "gelmeme_riski": gelmeme_riski,
+        "gelme_olasiligi": gelme_olasiligi,
+        "overbooking": overbooking_gerekli,
+    }
+
+
 def _risk_etiketi(risk: float) -> tuple[str, str]:
     if risk >= 70:
-        return "Yüksek Risk (Yedek Kontenjan Önerilir)", "error"
+        return "Yüksek No-Show Riski → Çifte Randevu (Overbooking) Önerilir", "error"
     if risk >= 40:
-        return "Orta Risk (SMS / Teyit Hatırlatması)", "warning"
-    return "Düşük Risk (Standart Randevu)", "success"
+        return "Orta Risk → 24 Saat Önce Teyit Mesajı Gerekli", "warning"
+    return "Düşük Risk → Standart Randevu Onayı", "success"
 
 
 def render(db_path: Path) -> None:
     """Modül 3 (No-Show Tahmini) sekmesini çizer."""
+    durumu_baslat(db_path)
     st.subheader("📈 Modül 3: Akıllı Randevu Çizelgeleme ve No-Show Tahmini")
     st.caption(
-        "RandomForest / LogisticRegression ile %0–100 gelmeme riski tahmini, "
-        "%70 üzeri otomatik yedek kontenjan kuralı, hava durumu/gün ayarı ve model başarı grafikleri."
+        "RandomForest / LogisticRegression ile gelme olasılığı & gelmeme riski tahmini, "
+        "%70+ riskli saatlerde esnek yedek / çifte randevu (overbooking) kuralı ve model başarı grafikleri."
     )
 
-    paket = _noshow_modelleri_egit(str(db_path))
+    paket = noshow_modelleri_getir(str(db_path))
     if not paket:
         st.error("Model eğitimi için yeterli veri bulunamadı (`mhrs_modul1.db`).")
         return
@@ -181,69 +214,120 @@ def render(db_path: Path) -> None:
 
     st.divider()
 
-    # Çekirdek 2 & 3 + Bonus 1 & 3: Canlı Risk Hesaplama Ekranı
-    st.markdown("#### 🎯 Hasta Bazlı Gelmeme (No-Show) Riski Hesaplama")
-    col_a, col_b, col_c, col_d = st.columns([1.3, 1, 1.2, 1])
-    with col_a:
-        hasta_id = st.selectbox("Hasta Seçin:", options=df_ns["hasta_id"].tolist(), key="m3_hasta")
-    with col_b:
+    # İki mod: Kayıtlı Hasta Seçimi vs PDF Özel Senaryo Simülatörü
+    mod = st.radio(
+        "Analiz Modu:",
+        options=[
+            "👤 Veritabanından Kayıtlı Hasta Seç (Modül 1)",
+            "🌧️ Özel Senaryo Simülatörü (Örn: Yağmurlu Gün + 2 Kez Gelmemiş Hasta)",
+        ],
+        horizontal=True,
+        key="m3_mod",
+    )
+
+    col_m, col_h, col_g = st.columns(3)
+    with col_m:
         model_adi = st.selectbox("Tahmin Modeli:", options=list(modeller.keys()), key="m3_model")
-    with col_c:
-        hava = st.selectbox("Hava Durumu (Bonus 3):", options=list(HAVA_CARPANLARI.keys()), key="m3_hava")
-    with col_d:
+    with col_h:
+        varsayilan_hava = 2 if "Simülatör" in mod else 0
+        hava = st.selectbox(
+            "Hava Durumu (Bonus 3):",
+            options=list(HAVA_CARPANLARI.keys()),
+            index=varsayilan_hava,
+            key="m3_hava",
+        )
+    with col_g:
         gun = st.selectbox("Randevu Günü (Bonus 3):", options=list(GUN_CARPANLARI.keys()), key="m3_gun")
 
-    satir_ns = df_ns[df_ns["hasta_id"] == hasta_id].iloc[0]
-    satir_h = df_hasta[df_hasta["hasta_id"] == hasta_id].iloc[0]
+    if "Kayıtlı Hasta" in mod:
+        # Yüksek riskli hastaları kolayca görmek için özet etiketle listele
+        hasta_id = st.selectbox(
+            "Hasta Seçin (Modül 1 Profili):",
+            options=df_ns["hasta_id"].tolist(),
+            format_func=lambda hid: (
+                f"{hid} — "
+                f"{int(df_ns.loc[df_ns['hasta_id'] == hid, 'yas'].iloc[0])} yaş, "
+                f"{df_ns.loc[df_ns['hasta_id'] == hid, 'cinsiyet'].iloc[0]} | "
+                f"No-Show: {int(df_ns.loc[df_ns['hasta_id'] == hid, 'no_show_sayisi'].iloc[0])}/"
+                f"{int(df_ns.loc[df_ns['hasta_id'] == hid, 'toplam_randevu_24ay'].iloc[0])} "
+                f"({df_ns.loc[df_ns['hasta_id'] == hid, 'no_show_risk_sinifi'].iloc[0]})"
+            ),
+            key="m3_hasta",
+        )
+        satir_ns = df_ns[df_ns["hasta_id"] == hasta_id].iloc[0]
+        satir_h = df_hasta[df_hasta["hasta_id"] == hasta_id].iloc[0]
+        ozellik = {
+            "yas": float(satir_ns["yas"]),
+            "cinsiyet_kod": 1.0 if satir_ns["cinsiyet"] == "K" else 0.0,
+            "toplam_randevu_24ay": float(satir_ns["toplam_randevu_24ay"]),
+            "zamaninda_iptal": float(satir_ns["zamaninda_iptal"]),
+            "no_show_sayisi": float(satir_ns["no_show_sayisi"]),
+            "son_12_ay_no_show": float(satir_ns["son_12_ay_no_show"]),
+            "no_show_orani": float(satir_ns["no_show_orani"]),
+            "kronik_hastalik_sayisi": float(satir_h["kronik_hastalik_sayisi"]),
+        }
+        profil_ozeti = (
+            f"Hasta `{hasta_id}` ({satir_h['sehir']}): Son 24 ayda **{int(satir_ns['toplam_randevu_24ay'])}** randevudan "
+            f"**{int(satir_ns['no_show_sayisi'])}** tanesine gelmedi • Kronik: **{satir_h['kronik_hastalik']}**"
+        )
+    else:
+        s1, s2, s3, s4 = st.columns(4)
+        with s1:
+            sim_yas = st.slider("Yaş", 18, 90, 45, key="m3_sim_yas")
+        with s2:
+            sim_toplam = st.slider("24 Ay Toplam Randevu", 1, 15, 5, key="m3_sim_top")
+        with s3:
+            sim_ns = st.slider("Geçmiş No-Show Sayısı", 0, sim_toplam, min(2, sim_toplam), key="m3_sim_ns")
+        with s4:
+            sim_kronik = st.slider("Kronik Hastalık Sayısı", 0, 4, 0, key="m3_sim_kr")
 
-    ozellik = pd.DataFrame(
-        [
-            {
-                "yas": float(satir_ns["yas"]),
-                "cinsiyet_kod": 1 if satir_ns["cinsiyet"] == "K" else 0,
-                "toplam_randevu_24ay": float(satir_ns["toplam_randevu_24ay"]),
-                "zamaninda_iptal": float(satir_ns["zamaninda_iptal"]),
-                "no_show_sayisi": float(satir_ns["no_show_sayisi"]),
-                "son_12_ay_no_show": float(satir_ns["son_12_ay_no_show"]),
-                "no_show_orani": float(satir_ns["no_show_orani"]),
-                "kronik_hastalik_sayisi": float(satir_h["kronik_hastalik_sayisi"]),
-            }
-        ]
-    )
+        ozellik = {
+            "yas": float(sim_yas),
+            "cinsiyet_kod": 0.0,
+            "toplam_randevu_24ay": float(sim_toplam),
+            "zamaninda_iptal": 1.0,
+            "no_show_sayisi": float(sim_ns),
+            "son_12_ay_no_show": float(sim_ns),
+            "no_show_orani": round(sim_ns / max(sim_toplam, 1), 3),
+            "kronik_hastalik_sayisi": float(sim_kronik),
+        }
+        profil_ozeti = (
+            f"Simülasyon Profili: **{sim_yas}** yaş • Geçmişte **{sim_ns}/{sim_toplam}** kez randevuya gelmedi • "
+            f"Hava: **{hava}** • Gün: **{gun}**"
+        )
 
-    secili_model = modeller[model_adi]
-    ham_risk = float(secili_model.predict_proba(ozellik)[0][1]) * 100
-    dinamik_ek = HAVA_CARPANLARI[hava] + GUN_CARPANLARI[gun]
-    guncel_risk = float(np.clip(ham_risk + dinamik_ek, 0, 100))
+    tahmin = noshow_tahmin_et(ozellik, model_adi, hava, gun, str(db_path))
+    etiket, durum_tipi = _risk_etiketi(tahmin["gelmeme_riski"])
 
-    etiket, durum_tipi = _risk_etiketi(guncel_risk)
-
-    r1, r2, r3 = st.columns([1.2, 1.2, 1.6])
-    r1.metric("Ham Model Riski", f"%{ham_risk:.1f}")
+    r1, r2, r3, r4 = st.columns(4)
+    r1.metric("Gelme Olasılığı", f"%{tahmin['gelme_olasiligi']}")
     r2.metric(
-        "Dinamik Güncel Risk",
-        f"%{guncel_risk:.1f}",
-        f"{dinamik_ek:+d} puan ({gun} / {hava.split()[1]})",
+        "Gelmeme (No-Show) Riski",
+        f"%{tahmin['gelmeme_riski']}",
+        f"{tahmin['dinamik_ek']:+d} puan ({gun} / {hava.split()[1]})",
+        delta_color="inverse",
     )
-    with r3:
-        st.markdown("**Risk Seviyesi Barı**")
-        st.progress(int(round(guncel_risk)))
-        st.caption(f"Hasta geçmişi: **{int(satir_ns['no_show_sayisi'])}** no-show / **{int(satir_ns['toplam_randevu_24ay'])}** randevu • Kronik: **{satir_h['kronik_hastalik']}**")
+    r3.metric("Ham Model Riski", f"%{tahmin['ham_risk']}")
+    r4.metric("Çizelgeleme Kararı", "Çifte Randevu" if tahmin["overbooking"] else "Standart Slot")
+
+    st.progress(int(round(tahmin["gelmeme_riski"])))
+    st.caption(profil_ozeti)
 
     if durum_tipi == "error":
         st.error(
-            f"🚨 **{etiket}** — Risk **%70 eşiğini aştı**! "
-            "*(Bonus 1 Kuralı)* Bu saat dilimi için otomatik **+1 yedek kontenjan** açılması tetiklendi."
+            f"🚨 **{etiket}**\n\n"
+            f"Gelme olasılığı **%{tahmin['gelme_olasiligi']}** (gelmeme riski **%{tahmin['gelmeme_riski']} ≥ %70**). "
+            "Doktorun zamanı boş kalmasın diye bu saat dilimine otomatik **esnek yedek randevu (çifte randevu / overbooking)** açılır."
         )
     elif durum_tipi == "warning":
-        st.warning(f"⚠️ **{etiket}** — Hastaya randevudan 24 saat önce teyit mesajı gönderilmesi önerilir.")
+        st.warning(f"⚠️ **{etiket}** — Modül 4 Chatbot üzerinden 24 saat önce teyit mesajı gönderilmesi önerilir.")
     else:
-        st.success(f"✅ **{etiket}** — Hasta randevuya gelme eğilimi yüksek.")
+        st.success(f"✅ **{etiket}** — Hastanın randevuya gelme olasılığı yüksek (**%{tahmin['gelme_olasiligi']}**).")
 
     st.divider()
 
-    # Bonus 1: Riski %70 üzeri olan aktif randevular için otomatik yedek kontenjan listesi
-    df_randevu = tablo_yukle("randevular", str(db_path))
+    # Bonus 1: Canlı randevular içinde %70+ riskli otomatik overbooking saatleri
+    df_randevu = st.session_state["canli_randevular"]
     if not df_randevu.empty:
         aktif_r = df_randevu[df_randevu["durum"].isin(["Onaylandı", "Beklemede"])].copy()
         if not aktif_r.empty:
@@ -265,33 +349,56 @@ def render(db_path: Path) -> None:
             ).merge(df_hasta[["hasta_id", "kronik_hastalik_sayisi"]], on="hasta_id", how="left")
             birlesik["cinsiyet_kod"] = (birlesik["cinsiyet"] == "K").astype(int)
             birlesik[FEATURE_COLS] = birlesik[FEATURE_COLS].fillna(0)
+            secili_model = modeller[model_adi]
+            dinamik_ek = HAVA_CARPANLARI[hava] + GUN_CARPANLARI[gun]
             birlesik["risk_yuzde"] = np.clip(
                 secili_model.predict_proba(birlesik[FEATURE_COLS])[:, 1] * 100 + dinamik_ek,
                 0,
                 100,
             ).round(1)
+            birlesik["gelme_olasiligi"] = (100 - birlesik["risk_yuzde"]).round(1)
             yuksek_riskli = birlesik[birlesik["risk_yuzde"] >= 70].sort_values("risk_yuzde", ascending=False)
 
             with st.expander(
-                f"🟡 Otomatik Yedek Kontenjan Önerilen Saatler — {len(yuksek_riskli)} Randevu (Bonus 1)",
+                f"🟡 Otomatik Çifte Randevu (Overbooking) Açılan Saatler — {len(yuksek_riskli)} Randevu (Bonus 1)",
                 expanded=False,
             ):
                 if yuksek_riskli.empty:
                     st.info("Seçili hava/gün koşullarında %70 üzeri riskli aktif randevu bulunamadı.")
                 else:
                     goster = yuksek_riskli[
-                        ["randevu_id", "hasta_id", "poliklinik", "doktor", "randevu_tarihi", "saat", "risk_yuzde"]
+                        [
+                            "randevu_id",
+                            "hasta_id",
+                            "poliklinik",
+                            "doktor",
+                            "randevu_tarihi",
+                            "saat",
+                            "gelme_olasiligi",
+                            "risk_yuzde",
+                        ]
                     ].copy()
-                    goster["Aksiyon"] = "🔄 +1 Yedek Kontenjan Aç"
-                    goster.columns = ["Randevu", "Hasta", "Poliklinik", "Doktor", "Tarih", "Saat", "Risk (%)", "Aksiyon"]
+                    goster["Aksiyon"] = "⚡ +1 Esnek Yedek Kontenjan (Overbooking)"
+                    goster.columns = [
+                        "Randevu",
+                        "Hasta",
+                        "Poliklinik",
+                        "Doktor",
+                        "Tarih",
+                        "Saat",
+                        "Gelme (%)",
+                        "No-Show (%)",
+                        "Aksiyon",
+                    ]
                     st.dataframe(goster.head(30), width="stretch", hide_index=True)
 
-    # Bonus 2: Model Tahmin Başarısı Grafikleri (Accuracy / Precision / Recall / F1)
+    # Bonus 2: Model Performans Grafikleri
     st.markdown("#### 📊 Model Performans Karşılaştırması *(Bonus 2)*")
-    grafik_satirlari = []
-    for ad, m_sozluk in metrikler.items():
-        for metrik_adi, deger in m_sozluk.items():
-            grafik_satirlari.append({"Model": ad, "Metrik": metrik_adi, "Skor (%)": deger})
+    grafik_satirlari = [
+        {"Model": ad, "Metrik": metrik_adi, "Skor (%)": deger}
+        for ad, m_sozluk in metrikler.items()
+        for metrik_adi, deger in m_sozluk.items()
+    ]
     grafik_df = pd.DataFrame(grafik_satirlari)
 
     col_g1, col_g2 = st.columns([1.4, 1])
@@ -319,6 +426,4 @@ def render(db_path: Path) -> None:
             columns=["Tahmin: Geldi", "Tahmin: Gelmedi"],
         )
         st.dataframe(cm_df, width="stretch")
-        st.caption(
-            f"Test setindeki toplam **{int(cm.sum())}** randevu üzerinde değerlendirildi."
-        )
+        st.caption(f"Test setindeki toplam **{int(cm.sum())}** randevu üzerinde değerlendirildi.")
