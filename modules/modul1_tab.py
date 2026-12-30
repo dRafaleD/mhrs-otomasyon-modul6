@@ -66,7 +66,10 @@ def render(db_path: Path) -> None:
             key="m1_satir_sayisi",
         )
 
-    df = tablo_yukle(secilen_tablo, str(db_path))
+    if secilen_tablo == "randevular" and "canli_randevular" in st.session_state:
+        df = st.session_state["canli_randevular"]
+    else:
+        df = tablo_yukle(secilen_tablo, str(db_path))
     if df.empty:
         st.warning(f"`{secilen_tablo}` tablosu boş.")
     else:

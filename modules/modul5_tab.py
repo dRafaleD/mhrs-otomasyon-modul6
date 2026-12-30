@@ -101,7 +101,12 @@ def render(db_path: Path) -> None:
     if not aktif_df.empty:
         rid_listesi = aktif_df["randevu_id"].tolist()
         son_rid = st.session_state.get("son_olusturulan_randevu_id")
-        varsayilan_idx = rid_listesi.index(son_rid) if son_rid in rid_listesi else 0
+        if son_rid and son_rid in rid_listesi and st.session_state.get("m5_son_senkron_rid") != son_rid:
+            st.session_state["m5_secilen_rid"] = son_rid
+            st.session_state["m5_son_senkron_rid"] = son_rid
+        elif st.session_state.get("m5_secilen_rid") not in rid_listesi:
+            st.session_state["m5_secilen_rid"] = rid_listesi[0]
+        varsayilan_idx = rid_listesi.index(st.session_state["m5_secilen_rid"])
 
         c_sol, c_mod, c_btn = st.columns([2.2, 1.1, 1.1])
         with c_sol:

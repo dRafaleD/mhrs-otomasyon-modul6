@@ -193,17 +193,39 @@ def _yanit_uret(kullanici_mesaji: str, secili_rid: str | None, db_path: Path) ->
 
     if niyet == "randevu_al":
         if bolum and saat:
-            df_dok = tablo_yukle("doktorlar", str(db_path))
-            dok_eslesme = df_dok[df_dok["poliklinik"] == bolum]
-            dok_id = str(dok_eslesme.iloc[0]["doktor_id"]) if not dok_eslesme.empty else "D001"
-            dok_adi = str(dok_eslesme.iloc[0]["doktor_adi"]) if not dok_eslesme.empty else "Dr. Nöbetçi"
+            from modules.sistem_motoru import bos_slotlari_getir
+
+            slotlar = bos_slotlari_getir(bolum, VARSAYILAN_TARIHLER[0], db_path)
+            musait = slotlar[slotlar["musait_mi"]] if not slotlar.empty else pd.DataFrame()
+            saat_eslesme = musait[musait["saat"] == saat] if not musait.empty else pd.DataFrame()
+
+            if not saat_eslesme.empty:
+                secilen = saat_eslesme.iloc[0]
+                dok_id = str(secilen["doktor_id"])
+                dok_adi = str(secilen["doktor"])
+                secilen_saat = saat
+                ek_bilgi = ""
+            elif not musait.empty:
+                secilen = musait.iloc[0]
+                dok_id = str(secilen["doktor_id"])
+                dok_adi = str(secilen["doktor"])
+                secilen_saat = str(secilen["saat"])
+                ek_bilgi = f" *(İstediğiniz {saat} saati dolu/mesai dışı olduğu için en yakın boş saat olan **{secilen_saat}** seçildi.)*"
+            else:
+                df_dok = tablo_yukle("doktorlar", str(db_path))
+                dok_eslesme = df_dok[df_dok["poliklinik"] == bolum]
+                dok_id = str(dok_eslesme.iloc[0]["doktor_id"]) if not dok_eslesme.empty else "D001"
+                dok_adi = str(dok_eslesme.iloc[0]["doktor_adi"]) if not dok_eslesme.empty else "Dr. Nöbetçi"
+                secilen_saat = saat
+                ek_bilgi = ""
+
             kayit = randevu_olustur(
                 hasta_id="H00001",
                 poliklinik=bolum,
                 doktor_id=dok_id,
                 doktor_adi=dok_adi,
                 tarih_str=VARSAYILAN_TARIHLER[0],
-                saat=saat,
+                saat=secilen_saat,
                 overbooking=False,
                 kaynak="Chatbot (Modül 4)",
             )
@@ -212,13 +234,13 @@ def _yanit_uret(kullanici_mesaji: str, secili_rid: str | None, db_path: Path) ->
                 {
                     "Zaman": datetime.now().strftime("%H:%M:%S"),
                     "İşlem": "Randevu Al",
-                    "Detay": f"{kayit['randevu_id']} — {bolum} {saat}",
+                    "Detay": f"{kayit['randevu_id']} — {bolum} {secilen_saat}",
                 },
             )
             return (
-                f"✅ **Niyet:** `Randevu Al` | **Bölüm:** `{bolum}` | **Saat:** `{saat}`\n\n"
+                f"✅ **Niyet:** `Randevu Al` | **Bölüm:** `{bolum}` | **Saat:** `{secilen_saat}`\n\n"
                 f"**{kayit['randevu_id']}** numaralı randevunuz oluşturuldu: **{dok_adi}** — "
-                f"{kayit['randevu_tarihi']} **{saat}**!"
+                f"{kayit['randevu_tarihi']} **{secilen_saat}**!{ek_bilgi}"
             )
 
         eksik = []
@@ -276,7 +298,12 @@ def render(db_path: Path) -> None:
     if not aktif_df.empty:
         rid_listesi = aktif_df["randevu_id"].tolist()
         son_rid = st.session_state.get("son_olusturulan_randevu_id")
-        varsayilan_idx = rid_listesi.index(son_rid) if son_rid in rid_listesi else 0
+        if son_rid and son_rid in rid_listesi and st.session_state.get("m4_son_senkron_rid") != son_rid:
+            st.session_state["m4_secili_rid"] = son_rid
+            st.session_state["m4_son_senkron_rid"] = son_rid
+        elif st.session_state.get("m4_secili_rid") not in rid_listesi:
+            st.session_state["m4_secili_rid"] = rid_listesi[0]
+        varsayilan_idx = rid_listesi.index(st.session_state["m4_secili_rid"])
 
         with st.container(border=True):
             c1, c2, c3 = st.columns([2.2, 1, 1.1])
