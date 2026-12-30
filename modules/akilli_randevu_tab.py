@@ -53,6 +53,25 @@ HIZLI_SIKAYETLER = [
 ]
 
 
+@st.cache_data(ttl=120, show_spinner=False)
+def _hasta_secenekleri_hazirla(db_str: str) -> tuple[list[str], dict[str, str]]:
+    """1.000 hasta için selectbox etiketlerini bir kez O(1) sözlük olarak hazırlar."""
+    df_ns = tablo_yukle("hasta_noshow_gecmisi", db_str)
+    if df_ns.empty:
+        return [], {}
+    yuksek = df_ns[df_ns["no_show_sayisi"] >= 2]["hasta_id"].head(5).tolist()
+    diger = [h for h in df_ns["hasta_id"].tolist() if h not in yuksek]
+    sirali = yuksek + diger
+    etiketler = {
+        str(r.hasta_id): (
+            f"{r.hasta_id} • {int(r.yas)} yaş, {r.cinsiyet} | "
+            f"No-Show: {int(r.no_show_sayisi)}/{int(r.toplam_randevu_24ay)} ({r.no_show_risk_sinifi})"
+        )
+        for r in df_ns.itertuples(index=False)
+    }
+    return sirali, etiketler
+
+
 def render(db_path: Path) -> None:
     """Uçtan uca 1 → 2 → 3 → 4/5 Akıllı Randevu Yönlendirme akışını çizer."""
     durumu_baslat(db_path)
@@ -64,8 +83,8 @@ def render(db_path: Path) -> None:
         "no-show riskine göre akıllı randevu oluşturan merkezi otomasyon akışı."
     )
 
-    df_ns = tablo_yukle("hasta_noshow_gecmisi", db_str)
-    if df_ns.empty:
+    sirali_hastalar, hasta_etiketleri = _hasta_secenekleri_hazirla(db_str)
+    if not sirali_hastalar:
         st.error("Veritabanı tabloları okunamadı (`mhrs_modul1.db`).")
         return
 
@@ -75,24 +94,12 @@ def render(db_path: Path) -> None:
     with st.container(border=True):
         st.markdown("### 1️⃣ Adım — Hasta Profili *(Modül 1: Veri Altyapısı)*")
 
-        # Sunumda kolaylık: Yüksek riskli (no-show geçmişi olan) hastalar üstte görünsün
-        yuksek_riskliler = df_ns[df_ns["no_show_sayisi"] >= 2]["hasta_id"].head(5).tolist()
-        digerleri = [h for h in df_ns["hasta_id"].tolist() if h not in yuksek_riskliler]
-        sirali_hastalar = yuksek_riskliler + digerleri
-
         col_h1, col_h2 = st.columns([1.4, 2.2])
         with col_h1:
             secilen_hasta = st.selectbox(
                 "Hasta Seçin (KVKK Anonim ID):",
                 options=sirali_hastalar,
-                format_func=lambda hid: (
-                    f"{hid} • "
-                    f"{int(df_ns.loc[df_ns['hasta_id'] == hid, 'yas'].iloc[0])} yaş, "
-                    f"{df_ns.loc[df_ns['hasta_id'] == hid, 'cinsiyet'].iloc[0]} | "
-                    f"No-Show: {int(df_ns.loc[df_ns['hasta_id'] == hid, 'no_show_sayisi'].iloc[0])}/"
-                    f"{int(df_ns.loc[df_ns['hasta_id'] == hid, 'toplam_randevu_24ay'].iloc[0])} "
-                    f"({df_ns.loc[df_ns['hasta_id'] == hid, 'no_show_risk_sinifi'].iloc[0]})"
-                ),
+                format_func=lambda hid: hasta_etiketleri.get(hid, hid),
                 key="akilli_hasta_id",
             )
 

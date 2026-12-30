@@ -223,6 +223,35 @@ def triyaj_analiz_et(
     }
 
 
+@st.cache_data(ttl=300, show_spinner=False)
+def _dogruluk_tablosu_hesapla(db_path_str: str, test_sayisi: int = 40) -> tuple[pd.DataFrame, int]:
+    """40 örnek şikayet doğruluk tablosunu bir kez hesaplayıp önbelleğe alır."""
+    df_sikayet = tablo_yukle("sikayetler", db_path_str)
+    model, _ = triyaj_modeli_getir(db_path_str)
+    ornek_df = df_sikayet.tail(test_sayisi).copy().reset_index(drop=True)
+    sonuclar = []
+    dogru_sayisi = 0
+    for row in ornek_df.itertuples(index=False):
+        gercek = str(row.hedef_poliklinik)
+        metin = str(row.sikayet_metni)
+        analiz = triyaj_analiz_et(metin, model, 40, "K")
+        tahmin = analiz["oneri_poliklinik"]
+        eslesti = tahmin == gercek
+        if eslesti:
+            dogru_sayisi += 1
+        sonuclar.append(
+            {
+                "Şikayet ID": row.sikayet_id,
+                "Şikayet Özeti": (metin[:65] + "...") if len(metin) > 65 else metin,
+                "Gerçek Branş": gercek,
+                "Tahmin": tahmin,
+                "Güven (%)": analiz["guven_yuzde"],
+                "Sonuç": "✅ Doğru" if eslesti else "❌ Farklı",
+            }
+        )
+    return pd.DataFrame(sonuclar), dogru_sayisi
+
+
 def render(db_path: Path) -> None:
     """Modül 2 (AI Triyaj) sekmesini çizer."""
     durumu_baslat(db_path)
@@ -326,30 +355,10 @@ def render(db_path: Path) -> None:
 
     with st.expander("📋 Doğruluk Testi Tablosu — 40 Örnek Şikayet (Bonus 2)"):
         test_sayisi = 40
-        ornek_df = df_sikayet.tail(test_sayisi).copy().reset_index(drop=True)
-        sonuclar = []
-        dogru_sayisi = 0
-        for _, row in ornek_df.iterrows():
-            gercek = str(row["hedef_poliklinik"])
-            metin = str(row["sikayet_metni"])
-            analiz = triyaj_analiz_et(metin, model, 40, "K")
-            tahmin = analiz["oneri_poliklinik"]
-            eslesti = tahmin == gercek
-            if eslesti:
-                dogru_sayisi += 1
-            sonuclar.append(
-                {
-                    "Şikayet ID": row["sikayet_id"],
-                    "Şikayet Özeti": (metin[:65] + "...") if len(metin) > 65 else metin,
-                    "Gerçek Branş": gercek,
-                    "Tahmin": tahmin,
-                    "Güven (%)": analiz["guven_yuzde"],
-                    "Sonuç": "✅ Doğru" if eslesti else "❌ Farklı",
-                }
-            )
+        tablo_df, dogru_sayisi = _dogruluk_tablosu_hesapla(str(db_path), test_sayisi)
         st.metric(
             "40 Örnek Üzerinde Doğruluk Oranı",
             f"%{round((dogru_sayisi / test_sayisi) * 100, 1)}",
             f"{dogru_sayisi}/{test_sayisi} doğru",
         )
-        st.dataframe(pd.DataFrame(sonuclar), width="stretch", hide_index=True)
+        st.dataframe(tablo_df, width="stretch", hide_index=True)

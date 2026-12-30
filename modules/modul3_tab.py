@@ -114,7 +114,7 @@ def noshow_modelleri_getir(db_path_str: str) -> dict[str, Any]:
 
     modeller = {
         "RandomForest": RandomForestClassifier(
-            n_estimators=120, max_depth=6, random_state=42, class_weight="balanced"
+            n_estimators=60, max_depth=6, random_state=42, class_weight="balanced"
         ),
         "LogisticRegression": Pipeline(
             [
@@ -187,6 +187,94 @@ def _risk_etiketi(risk: float) -> tuple[str, str]:
     return "Düşük Risk → Standart Randevu Onayı", "success"
 
 
+@st.cache_data(ttl=120, show_spinner=False)
+def _m3_hasta_etiketleri(db_path_str: str) -> tuple[list[str], dict[str, str]]:
+    """Modül 3 selectbox için O(1) hasta etiket sözlüğü."""
+    df_ns = tablo_yukle("hasta_noshow_gecmisi", db_path_str)
+    if df_ns.empty:
+        return [], {}
+    id_list = df_ns["hasta_id"].tolist()
+    etiket = {
+        str(r.hasta_id): (
+            f"{r.hasta_id} — {int(r.yas)} yaş, {r.cinsiyet} | "
+            f"No-Show: {int(r.no_show_sayisi)}/{int(r.toplam_randevu_24ay)} ({r.no_show_risk_sinifi})"
+        )
+        for r in df_ns.itertuples(index=False)
+    }
+    return id_list, etiket
+
+
+@st.cache_data(ttl=120, show_spinner=False)
+def _overbooking_listesi_hesapla(
+    db_path_str: str, model_adi: str, hava: str, gun: str
+) -> pd.DataFrame:
+    """Riski %70+ olan aktif randevuları önbellekli hesaplar (her tıklamada tekrar çalışmaz)."""
+    paket = noshow_modelleri_getir(db_path_str)
+    df_randevu = tablo_yukle("randevular", db_path_str)
+    if not paket or df_randevu.empty:
+        return pd.DataFrame()
+    aktif_r = df_randevu[df_randevu["durum"].isin(["Onaylandı", "Beklemede"])].copy()
+    if aktif_r.empty:
+        return pd.DataFrame()
+
+    df_ns = paket["df_ns"]
+    df_hasta = paket["df_hasta"]
+    birlesik = aktif_r.merge(
+        df_ns[
+            [
+                "hasta_id",
+                "yas",
+                "cinsiyet",
+                "toplam_randevu_24ay",
+                "zamaninda_iptal",
+                "no_show_sayisi",
+                "son_12_ay_no_show",
+                "no_show_orani",
+            ]
+        ],
+        on="hasta_id",
+        how="left",
+    ).merge(df_hasta[["hasta_id", "kronik_hastalik_sayisi"]], on="hasta_id", how="left")
+    birlesik["cinsiyet_kod"] = (birlesik["cinsiyet"] == "K").astype(int)
+    birlesik[FEATURE_COLS] = birlesik[FEATURE_COLS].fillna(0)
+    secili_model = paket["modeller"][model_adi]
+    dinamik_ek = HAVA_CARPANLARI[hava] + GUN_CARPANLARI[gun]
+    birlesik["risk_yuzde"] = np.clip(
+        secili_model.predict_proba(birlesik[FEATURE_COLS])[:, 1] * 100 + dinamik_ek,
+        0,
+        100,
+    ).round(1)
+    birlesik["gelme_olasiligi"] = (100 - birlesik["risk_yuzde"]).round(1)
+    yuksek_riskli = birlesik[birlesik["risk_yuzde"] >= 70].sort_values("risk_yuzde", ascending=False)
+    if yuksek_riskli.empty:
+        return pd.DataFrame()
+    goster = yuksek_riskli[
+        [
+            "randevu_id",
+            "hasta_id",
+            "poliklinik",
+            "doktor",
+            "randevu_tarihi",
+            "saat",
+            "gelme_olasiligi",
+            "risk_yuzde",
+        ]
+    ].copy()
+    goster["Aksiyon"] = "⚡ +1 Esnek Yedek Kontenjan (Overbooking)"
+    goster.columns = [
+        "Randevu",
+        "Hasta",
+        "Poliklinik",
+        "Doktor",
+        "Tarih",
+        "Saat",
+        "Gelme (%)",
+        "No-Show (%)",
+        "Aksiyon",
+    ]
+    return goster.head(30)
+
+
 def render(db_path: Path) -> None:
     """Modül 3 (No-Show Tahmini) sekmesini çizer."""
     durumu_baslat(db_path)
@@ -240,18 +328,11 @@ def render(db_path: Path) -> None:
         gun = st.selectbox("Randevu Günü (Bonus 3):", options=list(GUN_CARPANLARI.keys()), key="m3_gun")
 
     if "Kayıtlı Hasta" in mod:
-        # Yüksek riskli hastaları kolayca görmek için özet etiketle listele
+        hasta_idleri, hasta_etiket = _m3_hasta_etiketleri(str(db_path))
         hasta_id = st.selectbox(
             "Hasta Seçin (Modül 1 Profili):",
-            options=df_ns["hasta_id"].tolist(),
-            format_func=lambda hid: (
-                f"{hid} — "
-                f"{int(df_ns.loc[df_ns['hasta_id'] == hid, 'yas'].iloc[0])} yaş, "
-                f"{df_ns.loc[df_ns['hasta_id'] == hid, 'cinsiyet'].iloc[0]} | "
-                f"No-Show: {int(df_ns.loc[df_ns['hasta_id'] == hid, 'no_show_sayisi'].iloc[0])}/"
-                f"{int(df_ns.loc[df_ns['hasta_id'] == hid, 'toplam_randevu_24ay'].iloc[0])} "
-                f"({df_ns.loc[df_ns['hasta_id'] == hid, 'no_show_risk_sinifi'].iloc[0]})"
-            ),
+            options=hasta_idleri,
+            format_func=lambda hid: hasta_etiket.get(hid, hid),
             key="m3_hasta",
         )
         satir_ns = df_ns[df_ns["hasta_id"] == hasta_id].iloc[0]
@@ -326,71 +407,16 @@ def render(db_path: Path) -> None:
 
     st.divider()
 
-    # Bonus 1: Canlı randevular içinde %70+ riskli otomatik overbooking saatleri
-    df_randevu = st.session_state["canli_randevular"]
-    if not df_randevu.empty:
-        aktif_r = df_randevu[df_randevu["durum"].isin(["Onaylandı", "Beklemede"])].copy()
-        if not aktif_r.empty:
-            birlesik = aktif_r.merge(
-                df_ns[
-                    [
-                        "hasta_id",
-                        "yas",
-                        "cinsiyet",
-                        "toplam_randevu_24ay",
-                        "zamaninda_iptal",
-                        "no_show_sayisi",
-                        "son_12_ay_no_show",
-                        "no_show_orani",
-                    ]
-                ],
-                on="hasta_id",
-                how="left",
-            ).merge(df_hasta[["hasta_id", "kronik_hastalik_sayisi"]], on="hasta_id", how="left")
-            birlesik["cinsiyet_kod"] = (birlesik["cinsiyet"] == "K").astype(int)
-            birlesik[FEATURE_COLS] = birlesik[FEATURE_COLS].fillna(0)
-            secili_model = modeller[model_adi]
-            dinamik_ek = HAVA_CARPANLARI[hava] + GUN_CARPANLARI[gun]
-            birlesik["risk_yuzde"] = np.clip(
-                secili_model.predict_proba(birlesik[FEATURE_COLS])[:, 1] * 100 + dinamik_ek,
-                0,
-                100,
-            ).round(1)
-            birlesik["gelme_olasiligi"] = (100 - birlesik["risk_yuzde"]).round(1)
-            yuksek_riskli = birlesik[birlesik["risk_yuzde"] >= 70].sort_values("risk_yuzde", ascending=False)
-
-            with st.expander(
-                f"🟡 Otomatik Çifte Randevu (Overbooking) Açılan Saatler — {len(yuksek_riskli)} Randevu (Bonus 1)",
-                expanded=False,
-            ):
-                if yuksek_riskli.empty:
-                    st.info("Seçili hava/gün koşullarında %70 üzeri riskli aktif randevu bulunamadı.")
-                else:
-                    goster = yuksek_riskli[
-                        [
-                            "randevu_id",
-                            "hasta_id",
-                            "poliklinik",
-                            "doktor",
-                            "randevu_tarihi",
-                            "saat",
-                            "gelme_olasiligi",
-                            "risk_yuzde",
-                        ]
-                    ].copy()
-                    goster["Aksiyon"] = "⚡ +1 Esnek Yedek Kontenjan (Overbooking)"
-                    goster.columns = [
-                        "Randevu",
-                        "Hasta",
-                        "Poliklinik",
-                        "Doktor",
-                        "Tarih",
-                        "Saat",
-                        "Gelme (%)",
-                        "No-Show (%)",
-                        "Aksiyon",
-                    ]
-                    st.dataframe(goster.head(30), width="stretch", hide_index=True)
+    # Bonus 1: Önbellekli %70+ riskli otomatik overbooking listesi
+    goster_overbook = _overbooking_listesi_hesapla(str(db_path), model_adi, hava, gun)
+    with st.expander(
+        f"🟡 Otomatik Çifte Randevu (Overbooking) Açılan Saatler — {len(goster_overbook)} Randevu (Bonus 1)",
+        expanded=False,
+    ):
+        if goster_overbook.empty:
+            st.info("Seçili hava/gün koşullarında %70 üzeri riskli aktif randevu bulunamadı.")
+        else:
+            st.dataframe(goster_overbook, width="stretch", hide_index=True)
 
     # Bonus 2: Model Performans Grafikleri
     st.markdown("#### 📊 Model Performans Karşılaştırması *(Bonus 2)*")
